@@ -32,12 +32,14 @@ interface FavoriteManga {
 
 const MangaDetails: React.FC = () => {
   const { source, slug } = useParams<{ source: string; slug: string }>();
-  const { data, status, error, startPolling } = useTaskPolling<MangaDetailsData>();
+  const initializedRef = useRef(false);
+  const { data, status, error, startPolling, stopPolling } = useTaskPolling<MangaDetailsData>();
   const [favorites, setFavorites] = useLocalStorage<FavoriteManga[]>('asura_favorites', []);
   const navigate = useNavigate();
 
   useEffect(() => {
-    if (source && slug) {
+    if (source && slug && !initializedRef.current && status === 'IDLE') {
+      initializedRef.current = true;
       startPolling(async () => {
         const res = await fetch('/api/details', {
           method: 'POST',
@@ -47,7 +49,8 @@ const MangaDetails: React.FC = () => {
         return res.json();
       }, '/api/tasks');
     }
-  }, [source, slug, startPolling]);
+    return () => stopPolling();
+  }, [source, slug, startPolling, stopPolling, status]);
 
   const isFavorite = favorites.some(f => f.slug === slug && f.source === source);
 

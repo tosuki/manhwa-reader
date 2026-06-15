@@ -9,8 +9,8 @@
 			"parentId": null,
 			"modified": 1686787200000,
 			"created": 1686787200000,
-			"name": "Asura Downloader API v2.2",
-			"description": "Orchestrated Crawler API with Dynamic Chaining",
+			"name": "Asura Downloader API v2.3",
+			"description": "Multi-Source Orchestrated Crawler API (Asura & Hive)",
 			"scope": "collection",
 			"_type": "workspace"
 		},
@@ -69,10 +69,10 @@
 			"_type": "request_group"
 		},
 		{
-			"_id": "req_get_details",
+			"_id": "req_details_asura",
 			"parentId": "fld_details",
 			"url": "{{ _.base_url }}/api/details",
-			"name": "Get Manga Info",
+			"name": "Asura: Get Info",
 			"method": "POST",
 			"body": {
 				"mimeType": "application/json",
@@ -82,10 +82,24 @@
 			"_type": "request"
 		},
 		{
+			"_id": "req_details_hive",
+			"parentId": "fld_details",
+			"url": "{{ _.base_url }}/api/details",
+			"name": "Hive: Get Info",
+			"method": "POST",
+			"body": {
+				"mimeType": "application/json",
+				"text": "{\n  \"source\": \"hivescans\",\n  \"slug\": \"{% response 'body', 'req_get_search_result', '$.results.hivescans.data[0].slug', 'never' %}\"\n}"
+			},
+			"headers": [{ "name": "Content-Type", "value": "application/json" }],
+			"_type": "request"
+		},
+		{
 			"_id": "req_poll_details",
 			"parentId": "fld_details",
-			"url": "{{ _.base_url }}/api/tasks/{% response 'body', 'req_get_details', '$.id', 'never' %}",
-			"name": "Poll Details Result",
+			"url": "{{ _.base_url }}/api/tasks/{% response 'body', 'req_details_asura', '$.id', 'never' %}",
+			"name": "Poll Details Result (Generic)",
+			"description": "Poll for result. Note: Configured to chain from Asura request by default, change manually for Hive.",
 			"method": "GET",
 			"_type": "request"
 		},
@@ -97,10 +111,10 @@
 			"_type": "request_group"
 		},
 		{
-			"_id": "req_get_chapter",
+			"_id": "req_chapter_asura",
 			"parentId": "fld_chapters",
 			"url": "{{ _.base_url }}/api/chapters",
-			"name": "Get Chapter Images",
+			"name": "Asura: Get Images",
 			"method": "POST",
 			"body": {
 				"mimeType": "application/json",
@@ -110,10 +124,51 @@
 			"_type": "request"
 		},
 		{
+			"_id": "req_chapter_hive",
+			"parentId": "fld_chapters",
+			"url": "{{ _.base_url }}/api/chapters",
+			"name": "Hive: Get Images",
+			"method": "POST",
+			"body": {
+				"mimeType": "application/json",
+				"text": "{\n  \"source\": \"hivescans\",\n  \"mangaSlug\": \"{% response 'body', 'req_get_search_result', '$.results.hivescans.data[0].slug', 'never' %}\",\n  \"chapter\": \"1\"\n}"
+			},
+			"headers": [{ "name": "Content-Type", "value": "application/json" }],
+			"_type": "request"
+		},
+		{
 			"_id": "req_poll_chapter",
 			"parentId": "fld_chapters",
-			"url": "{{ _.base_url }}/api/tasks/{% response 'body', 'req_get_chapter', '$.id', 'never' %}",
-			"name": "Poll Chapter Result",
+			"url": "{{ _.base_url }}/api/tasks/{% response 'body', 'req_chapter_asura', '$.id', 'never' %}",
+			"name": "Poll Chapter Result (Generic)",
+			"method": "GET",
+			"_type": "request"
+		},
+		{
+			"_id": "fld_latest",
+			"parentId": "wrk_asura_downloader",
+			"name": "4. Latest Updates",
+			"metaSortKey": -70,
+			"_type": "request_group"
+		},
+		{
+			"_id": "req_latest",
+			"parentId": "fld_latest",
+			"url": "{{ _.base_url }}/api/latest",
+			"name": "Start Latest Updates Task",
+			"method": "POST",
+			"body": {
+				"mimeType": "application/json",
+				"text": "{}"
+			},
+			"headers": [{ "name": "Content-Type", "value": "application/json" }],
+			"_type": "request"
+		},
+		{
+			"_id": "req_get_latest_result",
+			"parentId": "fld_latest",
+			"url": "{{ _.base_url }}/api/latest/{% response 'body', 'req_latest', '$.id', 'never' %}",
+			"name": "Get Latest Results",
 			"method": "GET",
 			"_type": "request"
 		},

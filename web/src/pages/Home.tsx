@@ -38,9 +38,9 @@ interface FavoriteManga {
 
 const Home: React.FC = () => {
   const [query, setQuery] = useState('');
-  const [isLatestPolling, setIsLatestPolling] = useState(false);
+  const initializedRef = useRef(false);
   const { data: searchData, status: searchStatus, error: searchError, progress, startPolling: startSearchPolling } = useTaskPolling<SearchResponse>();
-  const { data: latestData, status: latestStatus, startPolling: startLatestPolling } = useTaskPolling<SearchResponse>();
+  const { data: latestData, status: latestStatus, startPolling: startLatestPolling, stopPolling: stopLatestPolling } = useTaskPolling<SearchResponse>();
   
   const [continueReading] = useLocalStorage<ContinueReading | null>('asura_continue_reading', null);
   const [favorites] = useLocalStorage<FavoriteManga[]>('asura_favorites', []);
@@ -49,8 +49,8 @@ const Home: React.FC = () => {
 
   // Load latest updates on mount
   useEffect(() => {
-    if (!isLatestPolling) {
-        setIsLatestPolling(true);
+    if (!initializedRef.current && latestStatus === 'IDLE') {
+        initializedRef.current = true;
         startLatestPolling(async () => {
             const res = await fetch('/api/latest', {
                 method: 'POST',
@@ -60,7 +60,8 @@ const Home: React.FC = () => {
             return res.json();
         }, '/api/latest', true);
     }
-  }, [startLatestPolling]);
+    return () => stopLatestPolling();
+  }, [startLatestPolling, stopLatestPolling, latestStatus]);
 
   const handleSearch = (e: React.FormEvent) => {
     e.preventDefault();

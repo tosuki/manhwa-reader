@@ -48,11 +48,16 @@ export const useTaskPolling = <T,>() => {
         });
         stopPolling();
       } else {
-        setResult(prev => ({
-          ...prev,
-          status: isSearch ? 'PROCESSING' : 'RUNNING',
-          progress: data.progress
-        }));
+        // Only update if progress or status changed to avoid unnecessary re-renders
+        setResult(prev => {
+            const nextStatus = isSearch ? 'PROCESSING' : 'RUNNING';
+            if (prev.status === nextStatus && prev.progress === data.progress) return prev;
+            return {
+                ...prev,
+                status: nextStatus,
+                progress: data.progress
+            };
+        });
       }
     } catch (err: any) {
       setResult({
@@ -69,8 +74,8 @@ export const useTaskPolling = <T,>() => {
     endpoint: string,
     isSearch: boolean = false
   ) => {
-    setResult({ data: null, status: 'RUNNING', error: null });
     stopPolling();
+    setResult({ data: null, status: 'RUNNING', error: null });
 
     try {
       const initData = await initiateFn();
@@ -85,6 +90,11 @@ export const useTaskPolling = <T,>() => {
       setResult({ data: null, status: 'FAILED', error: err.message });
     }
   }, [poll, stopPolling]);
+
+  // Clean up on unmount
+  useEffect(() => {
+    return () => stopPolling();
+  }, [stopPolling]);
 
   return { ...result, startPolling, stopPolling };
 };
