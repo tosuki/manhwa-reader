@@ -1,6 +1,7 @@
 import fastify from "fastify"
 import cors from "@fastify/cors"
 import { z } from "zod"
+import NodeCache from "node-cache"
 import { queue } from "../queue/queue"
 import { sourceRegistry } from "../sources/registry"
 
@@ -12,6 +13,9 @@ const app = fastify({
         }
     }
 })
+
+// Initialize Cache (1 hour default TTL)
+const appCache = new NodeCache({ stdTTL: 3600 });
 
 app.register(cors, {
     origin: ["http://localhost:5173", "http://127.0.0.1:5173"],
@@ -35,7 +39,7 @@ const ChapterSchema = z.object({
 })
 
 // Routes
-app.get("/", async () => ({ ok: true, version: "2.1.0 (Extended Orchestrator)" }))
+app.get("/", async () => ({ ok: true, version: "2.2.0 (Cached & Optimized)" }))
 
 /**
  * Global Search Endpoint
@@ -51,6 +55,8 @@ app.post("/api/search", async (request, reply) => {
     }
 
     const { query } = result.data
+    const cacheKey = `search:${query.toLowerCase()}`;
+    const cachedData = appCache.get(cacheKey);
 
     // 1. Create Parent Task
     const parentTask = queue.create({
@@ -60,6 +66,12 @@ app.post("/api/search", async (request, reply) => {
         url: "",
         source: "orchestrator"
     })
+
+    if (cachedData) {
+        app.log.info(`[Cache] Hit for search: ${query}`);
+        queue.updateStatus(parentTask.id, { state: "COMPLETED", data: cachedData });
+        return reply.status(202).send({ id: parentTask.id, type: "search", status: "ACCEPTED" })
+    }
 
     // 2. Spawn Child Tasks for each registered source
     sourceRegistry.forEach(source => {
@@ -81,6 +93,45 @@ app.post("/api/search", async (request, reply) => {
 })
 
 /**
+ * Latest Updates Endpoint (Orchestrated)
+ */
+app.post("/api/latest", async (request, reply) => {
+    const cacheKey = "latest_updates";
+    const cachedData = appCache.get(cacheKey);
+
+    const parentTask = queue.create({
+        name: `Latest Updates`,
+        description: `Fetching latest releases across all sources`,
+        type: "group",
+        url: "",
+        source: "orchestrator"
+    })
+
+    if (cachedData) {
+        app.log.info(`[Cache] Hit for latest updates`);
+        queue.updateStatus(parentTask.id, { state: "COMPLETED", data: cachedData });
+        return reply.status(202).send({ id: parentTask.id, type: "latest", status: "ACCEPTED" })
+    }
+
+    sourceRegistry.forEach(source => {
+        queue.create({
+            name: `${source.name} Latest`,
+            description: `Child latest task for ${source.name}`,
+            type: "latest",
+            url: source.buildLatestUrl(),
+            source: source.id,
+            parentId: parentTask.id
+        })
+    })
+
+    return reply.status(202).send({ 
+        id: parentTask.id,
+        type: "latest",
+        status: "ACCEPTED"
+    })
+})
+
+/**
  * Manga Details Endpoint
  */
 app.post("/api/details", async (request, reply) => {
@@ -88,8 +139,22 @@ app.post("/api/details", async (request, reply) => {
     if (!result.success) return reply.status(400).send({ error: "Validation Error", details: result.error.issues })
 
     const { source: sourceId, slug } = result.data
+    const cacheKey = `details:${sourceId}:${slug}`;
+    const cachedData = appCache.get(cacheKey);
+
+    if (cachedData) {
+        const task = queue.create({
+            name: `Details: ${slug}`,
+            description: `Extracting metadata for ${slug}`,
+            type: "details",
+            url: "",
+            source: sourceId
+        })
+        queue.updateStatus(task.id, { state: "COMPLETED", data: { error: false, data: cachedData } });
+        return reply.status(202).send({ id: task.id, status: "ACCEPTED" })
+    }
+
     const source = sourceRegistry.find(s => s.id === sourceId)
-    
     if (!source) return reply.status(404).send({ error: `Source '${sourceId}' not found` })
 
     const task = queue.create({
@@ -111,8 +176,22 @@ app.post("/api/chapters", async (request, reply) => {
     if (!result.success) return reply.status(400).send({ error: "Validation Error", details: result.error.issues })
 
     const { source: sourceId, mangaSlug, chapter } = result.data
+    const cacheKey = `chapter:${sourceId}:${mangaSlug}:${chapter}`;
+    const cachedData = appCache.get(cacheKey);
+
+    if (cachedData) {
+        const task = queue.create({
+            name: `Chapter: ${mangaSlug} - ${chapter}`,
+            description: `Extracting images`,
+            type: "chapter",
+            url: "",
+            source: sourceId
+        })
+        queue.updateStatus(task.id, { state: "COMPLETED", data: { error: false, data: cachedData } });
+        return reply.status(202).send({ id: task.id, status: "ACCEPTED" })
+    }
+
     const source = sourceRegistry.find(s => s.id === sourceId)
-    
     if (!source) return reply.status(404).send({ error: `Source '${sourceId}' not found` })
 
     const task = queue.create({
@@ -135,9 +214,19 @@ app.get("/api/tasks/:id", async (request, reply) => {
 
     if (!task) return reply.status(404).send({ error: "Task not found" })
     
-    // If it's a group task, redirect or suggest using the search endpoint
     if (task.type === "group") {
-        return reply.status(400).send({ error: "This is a global search task. Use /api/search/:id instead." })
+        return reply.status(400).send({ error: "This is a global task. Use /api/search/:id or /api/latest/:id instead." })
+    }
+
+    // Cache specific task result when completed
+    if (task.state === "COMPLETED") {
+        if (task.type === "details") appCache.set(`details:${task.source}:${task.url.split('/').pop()}`, (task.data as any)?.data, 21600); // 6h
+        if (task.type === "chapter") {
+            const parts = task.url.split('/');
+            const chap = parts.pop();
+            const slug = parts[parts.length - 2] === 'chapter' ? parts[parts.length - 3] : parts.pop();
+            appCache.set(`chapter:${task.source}:${slug}:${chap}`, (task.data as any)?.data, 86400); // 24h
+        }
     }
 
     return {
@@ -150,27 +239,28 @@ app.get("/api/tasks/:id", async (request, reply) => {
 })
 
 /**
- * Aggregated Result Endpoint (Search only)
+ * Aggregated Result Endpoint (Search and Latest)
  */
 app.get("/api/search/:id", async (request, reply) => {
+    return aggregateGroupTask(request, reply, "search");
+})
+
+app.get("/api/latest/:id", async (request, reply) => {
+    return aggregateGroupTask(request, reply, "latest");
+})
+
+async function aggregateGroupTask(request: any, reply: any, type: "search" | "latest") {
     const { id } = request.params as { id: string }
     const parent = queue.findById(id)
 
     if (!parent || parent.type !== "group") {
-        return reply.status(404).send({ error: "Search session not found" })
+        return reply.status(404).send({ error: "Session not found" })
     }
 
     const children = queue.findChildren(id)
     
-    if (children.length === 0) {
-        return {
-            id: parent.id,
-            query: parent.name.replace("Global Search: ", ""),
-            status: "ERROR",
-            progress: "0/0",
-            message: "No child tasks found for this search session",
-            results: {}
-        }
+    if (children.length === 0 && parent.state !== "COMPLETED") {
+        return { id: parent.id, status: "ERROR", results: {} }
     }
 
     const results: Record<string, any> = {}
@@ -191,16 +281,21 @@ app.get("/api/search/:id", async (request, reply) => {
     
     if (allDone && parent.state !== "COMPLETED") {
         queue.updateStatus(parent.id, { state: "COMPLETED", data: results })
+        
+        // Cache global results
+        if (type === "search") appCache.set(`search:${parent.name.replace("Global Search: ", "").toLowerCase()}`, results, 3600);
+        if (type === "latest") appCache.set("latest_updates", results, 1800); // 30 mins
     }
 
     return {
         id: parent.id,
-        query: parent.name.replace("Global Search: ", ""),
-        status: allDone ? "COMPLETED" : "PROCESSING",
+        query: type === "search" ? parent.name.replace("Global Search: ", "") : "Latest Updates",
+        status: (allDone || parent.state === "COMPLETED") ? "COMPLETED" : "PROCESSING",
         progress: `${completedCount}/${children.length}`,
-        results
+        results: parent.state === "COMPLETED" ? parent.data : results
     }
-})
+}
+
 
 // Keep raw tasks access for debugging
 app.get("/admin/tasks", async () => queue.getAll())

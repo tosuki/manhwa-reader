@@ -48,6 +48,33 @@
   border-radius: var(--border-radius);
   overflow: hidden;
   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  position: relative;
+}
+
+.favoriteBtn {
+  position: absolute;
+  top: var(--spacing-sm);
+  right: var(--spacing-sm);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: rgba(15, 17, 26, 0.6);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-primary);
+  transition: var(--transition-fast);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.favoriteBtn:hover {
+  background-color: rgba(15, 17, 26, 0.9);
+  transform: scale(1.1);
+}
+
+.favoriteBtn.active {
+  color: var(--accent-color);
 }
 
 .coverWrapper img {

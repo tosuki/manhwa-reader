@@ -13,7 +13,7 @@ export type Task = TaskState & {
     name: string
     description: string
     url: string
-    type: "download" | "search" | "details" | "chapter" | "group"
+    type: "download" | "search" | "details" | "chapter" | "group" | "latest"
     source: string
     parentId?: string
 }

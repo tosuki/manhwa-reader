@@ -108,6 +108,7 @@ const execute_hivescans_task = async (task: Task): Promise<void> => {
         let resultData: any;
         switch (task.type) {
             case "search":
+            case "latest":
                 resultData = await search_hivescans_task(task, page);
                 break;
             case "details":

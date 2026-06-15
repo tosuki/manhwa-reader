@@ -1,7 +1,8 @@
 import React, { useEffect } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
-import { Loader2, AlertCircle, Calendar, User, Palette, Tag, Info } from 'lucide-react';
+import { Loader2, AlertCircle, Calendar, User, Palette, Tag, Info, Star } from 'lucide-react';
 import { useTaskPolling } from '../hooks/useTaskPolling';
+import { useLocalStorage } from '../hooks/useLocalStorage';
 import styles from './MangaDetails.module.css';
 
 interface Chapter {
@@ -22,9 +23,17 @@ interface MangaDetailsData {
   chapters: Chapter[];
 }
 
+interface FavoriteManga {
+  name: string;
+  slug: string;
+  source: string;
+  image: string;
+}
+
 const MangaDetails: React.FC = () => {
   const { source, slug } = useParams<{ source: string; slug: string }>();
   const { data, status, error, startPolling } = useTaskPolling<MangaDetailsData>();
+  const [favorites, setFavorites] = useLocalStorage<FavoriteManga[]>('asura_favorites', []);
   const navigate = useNavigate();
 
   useEffect(() => {
@@ -39,6 +48,23 @@ const MangaDetails: React.FC = () => {
       }, '/api/tasks');
     }
   }, [source, slug, startPolling]);
+
+  const isFavorite = favorites.some(f => f.slug === slug && f.source === source);
+
+  const toggleFavorite = () => {
+    if (!data || !source || !slug) return;
+    
+    if (isFavorite) {
+      setFavorites(favorites.filter(f => !(f.slug === slug && f.source === source)));
+    } else {
+      setFavorites([...favorites, {
+        name: data.name,
+        slug,
+        source,
+        image: data.image
+      }]);
+    }
+  };
 
   if (status === 'RUNNING' || status === 'IDLE') {
     return (
@@ -68,6 +94,13 @@ const MangaDetails: React.FC = () => {
       <div className={styles.header}>
         <div className={styles.coverWrapper}>
           <img src={manga.image} alt={manga.name} />
+          <button 
+            className={`${styles.favoriteBtn} ${isFavorite ? styles.active : ''}`}
+            onClick={toggleFavorite}
+            title={isFavorite ? "Remove from Favorites" : "Add to Favorites"}
+          >
+            <Star size={24} fill={isFavorite ? "var(--accent-color)" : "none"} />
+          </button>
         </div>
         <div className={styles.mainInfo}>
           <div className={styles.badgeRow}>
@@ -78,14 +111,18 @@ const MangaDetails: React.FC = () => {
           <h1>{manga.name}</h1>
           
           <div className={styles.meta}>
-            <div className={styles.metaItem}>
-              <User size={16} />
-              <span>{manga.author}</span>
-            </div>
-            <div className={styles.metaItem}>
-              <Palette size={16} />
-              <span>{manga.artist}</span>
-            </div>
+            {manga.author && (
+              <div className={styles.metaItem}>
+                <User size={16} />
+                <span>{manga.author}</span>
+              </div>
+            )}
+            {manga.artist && (
+              <div className={styles.metaItem}>
+                <Palette size={16} />
+                <span>{manga.artist}</span>
+              </div>
+            )}
           </div>
 
           <div className={styles.genres}>
@@ -99,7 +136,7 @@ const MangaDetails: React.FC = () => {
 
           <div className={styles.synopsis}>
             <div className={styles.synopsisTitle}>
-              <Info size={18} />
+              <div className={styles.synopsisIcon}><Info size={18} /></div>
               Synopsis
             </div>
             <p>{manga.description}</p>
@@ -114,7 +151,6 @@ const MangaDetails: React.FC = () => {
         
         <div className={styles.chapterList}>
           {manga.chapters.map((chapter) => {
-            // Extract chapter number from URL /chapter/X
             const chapterNum = chapter.url.split('/').pop();
             return (
               <div 

@@ -1,12 +1,22 @@
 import React, { useEffect, useState } from 'react';
 import { useParams, useNavigate, Link } from 'react-router-dom';
-import { Loader2, ArrowLeft, ArrowRight, Settings, Maximize, Home } from 'lucide-react';
+import { Loader2, ArrowLeft, ArrowRight, Maximize, Home } from 'lucide-react';
 import { useTaskPolling } from '../hooks/useTaskPolling';
+import { useLocalStorage } from '../hooks/useLocalStorage';
 import styles from './Reader.module.css';
+
+interface ContinueReading {
+  mangaName: string;
+  chapterNum: string;
+  source: string;
+  slug: string;
+  image: string;
+}
 
 const Reader: React.FC = () => {
   const { source, mangaSlug, chapter } = useParams<{ source: string; mangaSlug: string; chapter: string }>();
   const { data: images, status, error, startPolling } = useTaskPolling<string[]>();
+  const [, setContinueReading] = useLocalStorage<ContinueReading | null>('asura_continue_reading', null);
   const navigate = useNavigate();
   const [maxWidth, setMaxWidth] = useState<number>(900);
 
@@ -25,6 +35,21 @@ const Reader: React.FC = () => {
     window.scrollTo(0, 0);
   }, [source, mangaSlug, chapter, startPolling]);
 
+  // Effect to update "Continue Reading" once images are loaded or at least task is running
+  useEffect(() => {
+    if (status === 'COMPLETED' && source && mangaSlug && chapter) {
+      // We don't have the manga name here easily unless we passed it or fetched it.
+      // For now, let's just save what we have.
+      setContinueReading({
+        mangaName: mangaSlug.split('-').map(word => word.charAt(0).toUpperCase() + word.slice(1)).join(' '),
+        chapterNum: chapter,
+        source,
+        slug: mangaSlug,
+        image: images && images.length > 0 ? images[0] : ''
+      });
+    }
+  }, [status, source, mangaSlug, chapter, images, setContinueReading]);
+
   const handlePrev = () => {
     const prev = parseInt(chapter || '0') - 1;
     if (prev >= 0) navigate(`/read/${source}/${mangaSlug}/${prev}`);
@@ -42,6 +67,16 @@ const Reader: React.FC = () => {
         <p>Fetching chapter images...</p>
       </div>
     );
+  }
+
+  if (error) {
+      return (
+        <div className={styles.errorContainer}>
+            <AlertCircle size={48} color="var(--error-color)" />
+            <p>Error: {error}</p>
+            <button onClick={() => navigate(-1)}>Go Back</button>
+        </div>
+      )
   }
 
   return (
@@ -104,5 +139,10 @@ const Reader: React.FC = () => {
     </div>
   );
 };
+
+// Simple AlertCircle fallback if lucide-react export is missed
+const AlertCircle = ({ size, color }: any) => (
+    <svg xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+);
 
 export default Reader;

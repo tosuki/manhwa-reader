@@ -104,6 +104,7 @@ const execute_asurascans_task = async (task: Task): Promise<void> => {
         let resultData: any;
         switch (task.type) {
             case "search":
+            case "latest":
                 resultData = await search_asurascans_task(task, page);
                 break;
             case "details":

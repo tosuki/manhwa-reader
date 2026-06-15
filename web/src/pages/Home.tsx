@@ -1,7 +1,8 @@
-import React, { useState } from 'react';
-import { Search, Loader2, AlertCircle } from 'lucide-react';
+import React, { useState, useEffect } from 'react';
+import { Search, Loader2, AlertCircle, Clock, Star, Zap, ArrowRight } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 import { useTaskPolling } from '../hooks/useTaskPolling';
+import { useLocalStorage } from '../hooks/useLocalStorage';
 import styles from './Home.module.css';
 
 interface MangaResult {
@@ -20,16 +21,51 @@ interface SearchResponse {
   }>;
 }
 
+interface ContinueReading {
+  mangaName: string;
+  chapterNum: string;
+  source: string;
+  slug: string;
+  image: string;
+}
+
+interface FavoriteManga {
+  name: string;
+  slug: string;
+  source: string;
+  image: string;
+}
+
 const Home: React.FC = () => {
   const [query, setQuery] = useState('');
-  const { data, status, error, progress, startPolling } = useTaskPolling<SearchResponse>();
+  const [isLatestPolling, setIsLatestPolling] = useState(false);
+  const { data: searchData, status: searchStatus, error: searchError, progress, startPolling: startSearchPolling } = useTaskPolling<SearchResponse>();
+  const { data: latestData, status: latestStatus, startPolling: startLatestPolling } = useTaskPolling<SearchResponse>();
+  
+  const [continueReading] = useLocalStorage<ContinueReading | null>('asura_continue_reading', null);
+  const [favorites] = useLocalStorage<FavoriteManga[]>('asura_favorites', []);
+  
   const navigate = useNavigate();
+
+  // Load latest updates on mount
+  useEffect(() => {
+    if (!isLatestPolling) {
+        setIsLatestPolling(true);
+        startLatestPolling(async () => {
+            const res = await fetch('/api/latest', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+            });
+            return res.json();
+        }, '/api/latest', true);
+    }
+  }, [startLatestPolling]);
 
   const handleSearch = (e: React.FormEvent) => {
     e.preventDefault();
     if (!query.trim()) return;
 
-    startPolling(async () => {
+    startSearchPolling(async () => {
       const res = await fetch('/api/search', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -39,67 +75,131 @@ const Home: React.FC = () => {
     }, '/api/search', true);
   };
 
-  const allResults = data ? Object.entries(data.results).flatMap(([source, res]) => 
+  const searchResults = searchData ? Object.entries(searchData.results).flatMap(([source, res]) => 
     (res.data || []).map(m => ({ ...m, source }))
+  ) : [];
+
+  const latestResults = latestData ? Object.entries(latestData.results).flatMap(([source, res]) => 
+    (res.data || []).slice(0, 10).map(m => ({ ...m, source }))
   ) : [];
 
   return (
     <div className={styles.home}>
+      {/* Hero Search Section */}
       <section className={styles.hero}>
-        <h1>Find your next <span>Adventure</span></h1>
-        <p>Global search across all your favorite manhwa sources.</p>
-        
+        <h1>Your Personal <span>Manhwa</span> Portal</h1>
         <form className={styles.searchBar} onSubmit={handleSearch}>
           <Search className={styles.searchIcon} size={20} />
           <input 
             type="text" 
-            placeholder="Search for manga, manhwa..." 
+            placeholder="Global search across all sources..." 
             value={query}
             onChange={(e) => setQuery(e.target.value)}
           />
-          <button type="submit" disabled={status === 'PROCESSING' || status === 'RUNNING'}>
-            {status === 'PROCESSING' ? <Loader2 className={styles.spin} size={20} /> : 'Search'}
+          <button type="submit" disabled={searchStatus === 'PROCESSING' || searchStatus === 'RUNNING'}>
+            {searchStatus === 'PROCESSING' ? <Loader2 className={styles.spin} size={20} /> : 'Search'}
           </button>
         </form>
       </section>
 
-      {status === 'PROCESSING' && (
-        <div className={styles.status}>
-          <Loader2 className={styles.spin} size={24} />
-          <span>Searching sources... {progress}</span>
-        </div>
-      )}
-
-      {error && (
-        <div className={styles.error}>
-          <AlertCircle size={20} />
-          <span>{error}</span>
-        </div>
-      )}
-
-      <div className={styles.grid}>
-        {allResults.map((manga, idx) => (
-          <div 
-            key={`${manga.source}-${manga.slug}-${idx}`} 
-            className={styles.card}
-            onClick={() => navigate(`/manga/${manga.source}/${manga.slug}`)}
-          >
-            <div className={styles.imageWrapper}>
-              <img src={manga.image} alt={manga.name} loading="lazy" />
-              <div className={styles.sourceBadge}>{manga.source}</div>
-            </div>
-            <div className={styles.cardInfo}>
-              <h3>{manga.name}</h3>
+      {/* Search Results (Conditional) */}
+      {searchStatus !== 'IDLE' && (
+        <section className={styles.section}>
+          <div className={styles.sectionHeader}>
+            <div className={styles.sectionTitle}>
+              <Search size={20} className={styles.iconSearch} />
+              <h2>Search Results {progress && <span className={styles.progressBadge}>{progress}</span>}</h2>
             </div>
           </div>
-        ))}
-      </div>
-
-      {status === 'COMPLETED' && allResults.length === 0 && (
-        <p className={styles.noResults}>No results found for "{query}"</p>
+          {searchStatus === 'PROCESSING' && searchResults.length === 0 && (
+            <div className={styles.loadingPlaceholder}>
+              <Loader2 className={styles.spin} size={32} />
+              <p>Searching all sources... this might take a moment.</p>
+            </div>
+          )}
+          {searchError && <div className={styles.error}><AlertCircle size={20} /> {searchError}</div>}
+          <div className={styles.grid}>
+            {searchResults.map((manga, idx) => (
+              <MangaCard key={`search-${manga.source}-${manga.slug}-${idx}`} manga={manga} onClick={() => navigate(`/manga/${manga.source}/${manga.slug}`)} />
+            ))}
+          </div>
+        </section>
       )}
+
+      {/* Continue Reading Section */}
+      {continueReading && (
+        <section className={styles.section}>
+          <div className={styles.sectionHeader}>
+            <div className={styles.sectionTitle}>
+              <Clock size={20} className={styles.iconClock} />
+              <h2>Continue Reading</h2>
+            </div>
+          </div>
+          <div className={styles.continueCard} onClick={() => navigate(`/read/${continueReading.source}/${continueReading.slug}/${continueReading.chapterNum}`)}>
+            <div className={styles.continueImage}>
+              <img src={continueReading.image} alt={continueReading.mangaName} />
+            </div>
+            <div className={styles.continueInfo}>
+              <h3>{continueReading.mangaName}</h3>
+              <p>Chapter {continueReading.chapterNum} • {continueReading.source}</p>
+              <div className={styles.resumeBtn}>
+                Resume <ArrowRight size={16} />
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* Favorites Section */}
+      {favorites.length > 0 && (
+        <section className={styles.section}>
+          <div className={styles.sectionHeader}>
+            <div className={styles.sectionTitle}>
+              <Star size={20} className={styles.iconStar} />
+              <h2>My Favorites</h2>
+            </div>
+          </div>
+          <div className={styles.grid}>
+            {favorites.map((manga) => (
+              <MangaCard key={`fav-${manga.source}-${manga.slug}`} manga={manga} onClick={() => navigate(`/manga/${manga.source}/${manga.slug}`)} />
+            ))}
+          </div>
+        </section>
+      )}
+
+      {/* Latest Updates Section */}
+      <section className={styles.section}>
+        <div className={styles.sectionHeader}>
+          <div className={styles.sectionTitle}>
+            <Zap size={20} className={styles.iconZap} />
+            <h2>Latest Updates</h2>
+          </div>
+        </div>
+        {latestStatus === 'PROCESSING' && latestResults.length === 0 && (
+           <div className={styles.grid}>
+             {[...Array(6)].map((_, i) => <div key={i} className={`${styles.card} skeleton`} style={{ height: '280px' }}></div>)}
+           </div>
+        )}
+        <div className={styles.grid}>
+          {latestResults.map((manga, idx) => (
+            <MangaCard key={`latest-${manga.source}-${manga.slug}-${idx}`} manga={manga} onClick={() => navigate(`/manga/${manga.source}/${manga.slug}`)} />
+          ))}
+        </div>
+      </section>
     </div>
   );
 };
+
+const MangaCard = ({ manga, onClick }: { manga: any, onClick: () => void }) => (
+  <div className={styles.card} onClick={onClick}>
+    <div className={styles.imageWrapper}>
+      <img src={manga.image} alt={manga.name} loading="lazy" />
+      <div className={styles.sourceBadge}>{manga.source}</div>
+    </div>
+    <div className={styles.cardInfo}>
+      <h3>{manga.name}</h3>
+    </div>
+  </div>
+);
 
 export default Home;
