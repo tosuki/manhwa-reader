@@ -1,0 +1,1217 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - link "Hive Toon" [ref=e5] [cursor=pointer]:
+          - /url: /
+          - img "Hive Toon logo" [ref=e7]
+          - generic [ref=e8]: Hive Toon
+        - navigation [ref=e9]:
+          - link "series" [ref=e10] [cursor=pointer]:
+            - /url: /series
+            - generic [ref=e11]: series
+          - link "Redeem" [ref=e13] [cursor=pointer]:
+            - /url: /redeem
+            - generic [ref=e14]: Redeem
+          - link "Memberships" [ref=e15] [cursor=pointer]:
+            - /url: /memberships
+            - generic [ref=e16]: Memberships
+          - link "Store" [ref=e17] [cursor=pointer]:
+            - /url: https://store.hivetoon.com
+            - generic [ref=e18]: Store
+          - link "Bookmarks" [ref=e19] [cursor=pointer]:
+            - /url: /bookmarks
+            - generic [ref=e20]: Bookmarks
+      - generic [ref=e22]:
+        - link "Discord" [ref=e23] [cursor=pointer]:
+          - /url: https://discord.gg/WSqKKQQ9R8
+          - img [ref=e25]
+        - button "Search" [ref=e27]:
+          - img [ref=e28]
+        - button "Switch to light mode" [ref=e32] [cursor=pointer]:
+          - img [ref=e34]
+        - button "Open user menu" [ref=e37]:
+          - img [ref=e39]
+  - main [ref=e41]:
+    - generic [ref=e44]:
+      - generic [ref=e45]:
+        - heading "Series Page Title Icon Series" [level=1] [ref=e46]:
+          - img "Series Page Title Icon" [ref=e47]
+          - text: Series
+        - paragraph [ref=e48]: Explore a vast array of distinctive and exclusive works on our platform
+      - generic [ref=e50]:
+        - generic [ref=e52]:
+          - img
+          - searchbox "Search" [ref=e53]
+        - generic [ref=e54]:
+          - generic [ref=e55]:
+            - paragraph [ref=e56]: Genres
+            - button "Any" [ref=e57]:
+              - generic [ref=e58]: Any
+              - img [ref=e59]
+          - generic [ref=e61]:
+            - paragraph [ref=e62]: Status
+            - combobox "Status" [ref=e64]:
+              - option "All" [selected]
+              - option "Ongoing"
+              - option "Completed"
+              - option "Cancelled"
+              - option "Dropped"
+              - option "Mass Released"
+              - option "Coming Soon"
+              - option "Ongoing"
+              - option "Hiatus"
+          - generic [ref=e65]:
+            - paragraph [ref=e66]: Type
+            - combobox "Type" [ref=e68]:
+              - option "All" [selected]
+              - option "Manhwa"
+              - option "Manhua"
+              - option "Manga"
+              - option "Spanish"
+              - option "Russian"
+              - option "Novel"
+          - generic [ref=e69]:
+            - paragraph [ref=e70]: Sort By
+            - button "Latest Chapters Descending" [ref=e71]:
+              - generic [ref=e72]:
+                - img [ref=e73]
+                - generic [ref=e76]: Latest Chapters Descending
+              - img [ref=e77]
+        - button "Show Advanced Filters" [ref=e79]:
+          - img [ref=e80]
+          - text: Show Advanced Filters
+        - button "Search..." [ref=e83]
+      - generic [ref=e84]: Found 248 series
+      - generic [ref=e86]:
+        - generic [ref=e87]:
+          - generic [ref=e88]:
+            - link "Cover of Attacking The Boss" [ref=e89] [cursor=pointer]:
+              - /url: /series/attacking-the-boss
+              - img "Cover of Attacking The Boss" [ref=e91]
+            - generic [ref=e92]: Manhwa
+            - img [ref=e94]
+          - generic [ref=e96]:
+            - generic [ref=e97]:
+              - generic [ref=e98]: "10"
+              - img [ref=e99]
+            - paragraph [ref=e103]: Ongoing
+          - link "Attacking The Boss" [ref=e105] [cursor=pointer]:
+            - /url: /series/attacking-the-boss
+            - heading "Attacking The Boss" [level=1] [ref=e106]
+          - generic [ref=e107]:
+            - link "Chapter 18 New" [ref=e108] [cursor=pointer]:
+              - /url: /series/attacking-the-boss/chapter-18
+              - generic [ref=e109]:
+                - img [ref=e110]
+                - paragraph [ref=e112]: Chapter 18
+              - generic [ref=e114]:
+                - img [ref=e115]
+                - generic [ref=e117]: New
+            - link "Chapter 17 4 days" [ref=e118] [cursor=pointer]:
+              - /url: /series/attacking-the-boss/chapter-17
+              - generic [ref=e119]:
+                - img [ref=e120]
+                - paragraph [ref=e122]: Chapter 17
+              - time [ref=e124]: 4 days
+        - generic [ref=e125]:
+          - generic [ref=e126]:
+            - link "Cover of Money Keeps Piling Up No Matter How Much I Spend" [ref=e127] [cursor=pointer]:
+              - /url: /series/money-keeps-piling-up-no-matter-how-much-i-spend
+              - img "Cover of Money Keeps Piling Up No Matter How Much I Spend" [ref=e129]
+            - generic [ref=e130]: Manhwa
+          - generic [ref=e131]:
+            - generic [ref=e132]:
+              - generic [ref=e133]: "10"
+              - img [ref=e134]
+            - paragraph [ref=e138]: Ongoing
+          - link "Money Keeps Piling Up No Matter How Much I Spend" [ref=e140] [cursor=pointer]:
+            - /url: /series/money-keeps-piling-up-no-matter-how-much-i-spend
+            - heading "Money Keeps Piling Up No Matter How Much I Spend" [level=1] [ref=e141]
+          - link "Chapter 1 New" [ref=e143] [cursor=pointer]:
+            - /url: /series/money-keeps-piling-up-no-matter-how-much-i-spend/chapter-1
+            - paragraph [ref=e145]: Chapter 1
+            - generic [ref=e147]:
+              - img [ref=e148]
+              - generic [ref=e150]: New
+        - generic [ref=e151]:
+          - generic [ref=e152]:
+            - link "Cover of The Yaksha of Joseon" [ref=e153] [cursor=pointer]:
+              - /url: /series/the-yacha-of-joseon
+              - img "Cover of The Yaksha of Joseon" [ref=e155]
+            - generic [ref=e156]: Manhwa
+          - generic [ref=e157]:
+            - generic [ref=e158]:
+              - generic [ref=e159]: "10"
+              - img [ref=e160]
+            - paragraph [ref=e164]: Ongoing
+          - link "The Yaksha of Joseon" [ref=e166] [cursor=pointer]:
+            - /url: /series/the-yacha-of-joseon
+            - heading "The Yaksha of Joseon" [level=1] [ref=e167]
+          - generic [ref=e168]:
+            - link "Chapter 12 New" [ref=e169] [cursor=pointer]:
+              - /url: /series/the-yacha-of-joseon/chapter-12
+              - generic [ref=e170]:
+                - img [ref=e171]
+                - paragraph [ref=e173]: Chapter 12
+              - generic [ref=e175]:
+                - img [ref=e176]
+                - generic [ref=e178]: New
+            - link "Chapter 11 5 days" [ref=e179] [cursor=pointer]:
+              - /url: /series/the-yacha-of-joseon/chapter-11
+              - generic [ref=e180]:
+                - img [ref=e181]
+                - paragraph [ref=e183]: Chapter 11
+              - time [ref=e185]: 5 days
+        - generic [ref=e186]:
+          - generic [ref=e187]:
+            - link "Cover of The Margrave’s 10th-Class Scoundrel" [ref=e188] [cursor=pointer]:
+              - /url: /series/the-margrave's-10th-class-scoundrel
+              - img "Cover of The Margrave’s 10th-Class Scoundrel" [ref=e190]
+            - generic [ref=e191]: Manhwa
+          - generic [ref=e192]:
+            - generic [ref=e193]:
+              - generic [ref=e194]: "10"
+              - img [ref=e195]
+            - paragraph [ref=e199]: Ongoing
+          - link "The Margrave’s 10th-Class Scoundrel" [ref=e201] [cursor=pointer]:
+            - /url: /series/the-margrave's-10th-class-scoundrel
+            - heading "The Margrave’s 10th-Class Scoundrel" [level=1] [ref=e202]
+          - generic [ref=e203]:
+            - link "Chapter 15 New" [ref=e204] [cursor=pointer]:
+              - /url: /series/the-margrave's-10th-class-scoundrel/chapter-15
+              - generic [ref=e205]:
+                - img [ref=e206]
+                - paragraph [ref=e208]: Chapter 15
+              - generic [ref=e210]:
+                - img [ref=e211]
+                - generic [ref=e213]: New
+            - link "Chapter 14 6 days" [ref=e214] [cursor=pointer]:
+              - /url: /series/the-margrave's-10th-class-scoundrel/chapter-14
+              - paragraph [ref=e216]: Chapter 14
+              - time [ref=e218]: 6 days
+        - generic [ref=e219]:
+          - generic [ref=e220]:
+            - link "Cover of The Gwichon Village Mystery" [ref=e221] [cursor=pointer]:
+              - /url: /series/gwichon-village-mystery
+              - img "Cover of The Gwichon Village Mystery" [ref=e223]
+            - generic [ref=e224]: Manhwa
+          - generic [ref=e225]:
+            - generic [ref=e226]:
+              - generic [ref=e227]: "10"
+              - img [ref=e228]
+            - paragraph [ref=e232]: Ongoing
+          - link "The Gwichon Village Mystery" [ref=e234] [cursor=pointer]:
+            - /url: /series/gwichon-village-mystery
+            - heading "The Gwichon Village Mystery" [level=1] [ref=e235]
+          - generic [ref=e236]:
+            - link "Chapter 95 New" [ref=e237] [cursor=pointer]:
+              - /url: /series/gwichon-village-mystery/chapter-95
+              - generic [ref=e238]:
+                - img [ref=e239]
+                - paragraph [ref=e241]: Chapter 95
+              - generic [ref=e243]:
+                - img [ref=e244]
+                - generic [ref=e246]: New
+            - link "Chapter 94 7 days" [ref=e247] [cursor=pointer]:
+              - /url: /series/gwichon-village-mystery/chapter-94
+              - paragraph [ref=e249]: Chapter 94
+              - time [ref=e251]: 7 days
+        - generic [ref=e252]:
+          - generic [ref=e253]:
+            - link "Cover of Sword Devouring Swordmaster" [ref=e254] [cursor=pointer]:
+              - /url: /series/sword-devouring-swordmaster
+              - img "Cover of Sword Devouring Swordmaster" [ref=e256]
+            - generic [ref=e257]: Manhwa
+          - generic [ref=e258]:
+            - generic [ref=e259]:
+              - generic [ref=e260]: "10"
+              - img [ref=e261]
+            - paragraph [ref=e265]: Ongoing
+          - link "Sword Devouring Swordmaster" [ref=e267] [cursor=pointer]:
+            - /url: /series/sword-devouring-swordmaster
+            - heading "Sword Devouring Swordmaster" [level=1] [ref=e268]
+          - generic [ref=e269]:
+            - link "Chapter 33 New" [ref=e270] [cursor=pointer]:
+              - /url: /series/sword-devouring-swordmaster/chapter-33
+              - generic [ref=e271]:
+                - img [ref=e272]
+                - paragraph [ref=e274]: Chapter 33
+              - generic [ref=e276]:
+                - img [ref=e277]
+                - generic [ref=e279]: New
+            - link "Chapter 32 7 days" [ref=e280] [cursor=pointer]:
+              - /url: /series/sword-devouring-swordmaster/chapter-32
+              - paragraph [ref=e282]: Chapter 32
+              - time [ref=e284]: 7 days
+        - generic [ref=e285]:
+          - generic [ref=e286]:
+            - link "Cover of There is no “what if”." [ref=e287] [cursor=pointer]:
+              - /url: /series/there-is-no-"what-if".
+              - img "Cover of There is no “what if”." [ref=e289]
+            - generic [ref=e290]: Manhwa
+          - generic [ref=e291]:
+            - generic [ref=e292]:
+              - generic [ref=e293]: "10"
+              - img [ref=e294]
+            - paragraph [ref=e298]: Ongoing
+          - link "There is no “what if”." [ref=e300] [cursor=pointer]:
+            - /url: /series/there-is-no-%22what-if%22.
+            - heading "There is no “what if”." [level=1] [ref=e301]
+          - generic [ref=e302]:
+            - link "Chapter 10 New" [ref=e303] [cursor=pointer]:
+              - /url: /series/there-is-no-%22what-if%22./chapter-10
+              - generic [ref=e304]:
+                - img [ref=e305]
+                - paragraph [ref=e307]: Chapter 10
+              - generic [ref=e309]:
+                - img [ref=e310]
+                - generic [ref=e312]: New
+            - link "Chapter 9 7 days" [ref=e313] [cursor=pointer]:
+              - /url: /series/there-is-no-%22what-if%22./chapter-9
+              - paragraph [ref=e315]: Chapter 9
+              - time [ref=e317]: 7 days
+        - generic [ref=e318]:
+          - generic [ref=e319]:
+            - link "Cover of The Necromancer of a Swordsmanship Family" [ref=e320] [cursor=pointer]:
+              - /url: /series/the-necromancer-of-a-swordsmanship-family
+              - img "Cover of The Necromancer of a Swordsmanship Family" [ref=e322]
+            - generic [ref=e323]: Manhwa
+          - generic [ref=e324]:
+            - generic [ref=e325]:
+              - generic [ref=e326]: "10"
+              - img [ref=e327]
+            - paragraph [ref=e331]: Ongoing
+          - link "The Necromancer of a Swordsmanship Family" [ref=e333] [cursor=pointer]:
+            - /url: /series/the-necromancer-of-a-swordsmanship-family
+            - heading "The Necromancer of a Swordsmanship Family" [level=1] [ref=e334]
+          - generic [ref=e335]:
+            - link "Chapter 13 New" [ref=e336] [cursor=pointer]:
+              - /url: /series/the-necromancer-of-a-swordsmanship-family/chapter-13
+              - paragraph [ref=e338]: Chapter 13
+              - generic [ref=e340]:
+                - img [ref=e341]
+                - generic [ref=e343]: New
+            - link "Chapter 12 10 days" [ref=e344] [cursor=pointer]:
+              - /url: /series/the-necromancer-of-a-swordsmanship-family/chapter-12
+              - paragraph [ref=e346]: Chapter 12
+              - time [ref=e348]: 10 days
+        - generic [ref=e349]:
+          - generic [ref=e350]:
+            - link "Cover of Silent Transfer Student" [ref=e351] [cursor=pointer]:
+              - /url: /series/silent-transfer-student
+              - img "Cover of Silent Transfer Student" [ref=e353]
+            - generic [ref=e354]: Manhwa
+            - generic [ref=e356]: 25% OFF
+          - generic [ref=e357]:
+            - generic [ref=e358]:
+              - generic [ref=e359]: "9"
+              - img [ref=e360]
+            - paragraph [ref=e364]: Ongoing
+          - link "Silent Transfer Student" [ref=e366] [cursor=pointer]:
+            - /url: /series/silent-transfer-student
+            - heading "Silent Transfer Student" [level=1] [ref=e367]
+          - generic [ref=e368]:
+            - link "Chapter 56 New" [ref=e369] [cursor=pointer]:
+              - /url: /series/silent-transfer-student/chapter-56
+              - generic [ref=e370]:
+                - img [ref=e371]
+                - paragraph [ref=e373]: Chapter 56
+              - generic [ref=e375]:
+                - img [ref=e376]
+                - generic [ref=e378]: New
+            - link "Chapter 55 8 days" [ref=e379] [cursor=pointer]:
+              - /url: /series/silent-transfer-student/chapter-55
+              - paragraph [ref=e381]: Chapter 55
+              - time [ref=e383]: 8 days
+        - generic [ref=e384]:
+          - generic [ref=e385]:
+            - link "Cover of Got Dropped into a Ghost Story, Still Gotta Work" [ref=e386] [cursor=pointer]:
+              - /url: /series/got-dropped-into-a-ghost-story-still-gotta-work1
+              - img "Cover of Got Dropped into a Ghost Story, Still Gotta Work" [ref=e388]
+            - generic [ref=e389]: Manhwa
+          - generic [ref=e390]:
+            - generic [ref=e391]:
+              - generic [ref=e392]: "10"
+              - img [ref=e393]
+            - paragraph [ref=e397]: Ongoing
+          - link "Got Dropped into a Ghost Story, Still Gotta Work" [ref=e399] [cursor=pointer]:
+            - /url: /series/got-dropped-into-a-ghost-story-still-gotta-work1
+            - heading "Got Dropped into a Ghost Story, Still Gotta Work" [level=1] [ref=e400]
+          - generic [ref=e401]:
+            - link "Chapter 10 New" [ref=e402] [cursor=pointer]:
+              - /url: /series/got-dropped-into-a-ghost-story-still-gotta-work1/chapter-10
+              - paragraph [ref=e404]: Chapter 10
+              - generic [ref=e406]:
+                - img [ref=e407]
+                - generic [ref=e409]: New
+            - link "Chapter 9 New" [ref=e410] [cursor=pointer]:
+              - /url: /series/got-dropped-into-a-ghost-story-still-gotta-work1/chapter-9
+              - paragraph [ref=e412]: Chapter 9
+              - generic [ref=e414]:
+                - img [ref=e415]
+                - generic [ref=e417]: New
+        - generic [ref=e418]:
+          - generic [ref=e419]:
+            - link "Cover of Bizarre Restaurant" [ref=e420] [cursor=pointer]:
+              - /url: /series/bizarre-restaurant
+              - img "Cover of Bizarre Restaurant" [ref=e422]
+            - generic [ref=e423]: Manhwa
+          - generic [ref=e424]:
+            - generic [ref=e425]:
+              - generic [ref=e426]: "10"
+              - img [ref=e427]
+            - paragraph [ref=e431]: Ongoing
+          - link "Bizarre Restaurant" [ref=e433] [cursor=pointer]:
+            - /url: /series/bizarre-restaurant
+            - heading "Bizarre Restaurant" [level=1] [ref=e434]
+          - generic [ref=e435]:
+            - link "Chapter 88 New" [ref=e436] [cursor=pointer]:
+              - /url: /series/bizarre-restaurant/chapter-88
+              - generic [ref=e437]:
+                - img [ref=e438]
+                - paragraph [ref=e440]: Chapter 88
+              - generic [ref=e442]:
+                - img [ref=e443]
+                - generic [ref=e445]: New
+            - link "Chapter 87 8 days" [ref=e446] [cursor=pointer]:
+              - /url: /series/bizarre-restaurant/chapter-87
+              - paragraph [ref=e448]: Chapter 87
+              - time [ref=e450]: 8 days
+        - generic [ref=e451]:
+          - generic [ref=e452]:
+            - link "Cover of Reincarnated as the Archduke's Third Son" [ref=e453] [cursor=pointer]:
+              - /url: /series/reincarnated-as-the-archduke's-third-son
+              - img "Cover of Reincarnated as the Archduke's Third Son" [ref=e455]
+            - generic [ref=e456]: Manhwa
+          - generic [ref=e457]:
+            - generic [ref=e458]:
+              - generic [ref=e459]: "9.5"
+              - img [ref=e460]
+            - paragraph [ref=e464]: Ongoing
+          - link "Reincarnated as the Archduke's Third Son" [ref=e466] [cursor=pointer]:
+            - /url: /series/reincarnated-as-the-archduke's-third-son
+            - heading "Reincarnated as the Archduke's Third Son" [level=1] [ref=e467]
+          - generic [ref=e468]:
+            - link "Chapter 36 New" [ref=e469] [cursor=pointer]:
+              - /url: /series/reincarnated-as-the-archduke's-third-son/chapter-36
+              - generic [ref=e470]:
+                - img [ref=e471]
+                - paragraph [ref=e473]: Chapter 36
+              - generic [ref=e475]:
+                - img [ref=e476]
+                - generic [ref=e478]: New
+            - link "Chapter 35 8 days" [ref=e479] [cursor=pointer]:
+              - /url: /series/reincarnated-as-the-archduke's-third-son/chapter-35
+              - paragraph [ref=e481]: Chapter 35
+              - time [ref=e483]: 8 days
+        - generic [ref=e484]:
+          - generic [ref=e485]:
+            - link "Cover of I Was Mistaken As a Monstrous Genius Actor" [ref=e486] [cursor=pointer]:
+              - /url: /series/i-was-mistaken-as-a-monstrous-genius-actor
+              - img "Cover of I Was Mistaken As a Monstrous Genius Actor" [ref=e488]
+            - generic [ref=e489]: Manhwa
+          - generic [ref=e490]:
+            - generic [ref=e491]:
+              - generic [ref=e492]: "9.82"
+              - img [ref=e493]
+            - paragraph [ref=e497]: Ongoing
+          - link "I Was Mistaken As a Monstrous Genius Actor" [ref=e499] [cursor=pointer]:
+            - /url: /series/i-was-mistaken-as-a-monstrous-genius-actor
+            - heading "I Was Mistaken As a Monstrous Genius Actor" [level=1] [ref=e500]
+          - generic [ref=e501]:
+            - link "Chapter 104 New" [ref=e502] [cursor=pointer]:
+              - /url: /series/i-was-mistaken-as-a-monstrous-genius-actor/chapter-104
+              - paragraph [ref=e505]: Chapter 104
+              - generic [ref=e507]:
+                - img [ref=e508]
+                - generic [ref=e510]: New
+            - link "Chapter 103 8 days" [ref=e511] [cursor=pointer]:
+              - /url: /series/i-was-mistaken-as-a-monstrous-genius-actor/chapter-103
+              - paragraph [ref=e513]: Chapter 103
+              - time [ref=e515]: 8 days
+        - generic [ref=e516]:
+          - generic [ref=e517]:
+            - link "Cover of Sand Mage of the Scorched Desert" [ref=e518] [cursor=pointer]:
+              - /url: /series/sand-mage-of-the-burnt-desert
+              - img "Cover of Sand Mage of the Scorched Desert" [ref=e520]
+            - generic [ref=e521]: Manhwa
+          - generic [ref=e522]:
+            - generic [ref=e523]:
+              - generic [ref=e524]: "10"
+              - img [ref=e525]
+            - paragraph [ref=e529]: Ongoing
+          - link "Sand Mage of the Scorched Desert" [ref=e531] [cursor=pointer]:
+            - /url: /series/sand-mage-of-the-burnt-desert
+            - heading "Sand Mage of the Scorched Desert" [level=1] [ref=e532]
+          - generic [ref=e533]:
+            - link "Chapter 25 New" [ref=e534] [cursor=pointer]:
+              - /url: /series/sand-mage-of-the-burnt-desert/chapter-25
+              - generic [ref=e535]:
+                - img [ref=e536]
+                - paragraph [ref=e538]: Chapter 25
+              - generic [ref=e540]:
+                - img [ref=e541]
+                - generic [ref=e543]: New
+            - link "Chapter 24 15 days" [ref=e544] [cursor=pointer]:
+              - /url: /series/sand-mage-of-the-burnt-desert/chapter-24
+              - paragraph [ref=e546]: Chapter 24
+              - time [ref=e548]: 15 days
+        - generic [ref=e549]:
+          - generic [ref=e550]:
+            - link "Cover of The Trashy PD Has To Survive as an Idol" [ref=e551] [cursor=pointer]:
+              - /url: /series/pd-or
+              - img "Cover of The Trashy PD Has To Survive as an Idol" [ref=e553]
+            - generic [ref=e554]: Manhwa
+          - generic [ref=e555]:
+            - generic [ref=e556]:
+              - generic [ref=e557]: "10"
+              - img [ref=e558]
+            - paragraph [ref=e562]: Hiatus
+          - link "The Trashy PD Has To Survive as an Idol" [ref=e564] [cursor=pointer]:
+            - /url: /series/pd-or
+            - heading "The Trashy PD Has To Survive as an Idol" [level=1] [ref=e565]
+          - generic [ref=e566]:
+            - link "Chapter 53 New" [ref=e567] [cursor=pointer]:
+              - /url: /series/pd-or/chapter-53
+              - generic [ref=e568]:
+                - img [ref=e569]
+                - paragraph [ref=e571]: Chapter 53
+              - generic [ref=e573]:
+                - img [ref=e574]
+                - generic [ref=e576]: New
+            - link "Chapter 52 7 days" [ref=e577] [cursor=pointer]:
+              - /url: /series/pd-or/chapter-52
+              - generic [ref=e578]:
+                - img [ref=e579]
+                - paragraph [ref=e581]: Chapter 52
+              - time [ref=e583]: 7 days
+        - generic [ref=e584]:
+          - generic [ref=e585]:
+            - link "Cover of Study Group" [ref=e586] [cursor=pointer]:
+              - /url: /series/study-group
+              - img "Cover of Study Group" [ref=e588]
+            - generic [ref=e589]: Manhwa
+          - generic [ref=e590]:
+            - generic [ref=e591]:
+              - generic [ref=e592]: "9.82"
+              - img [ref=e593]
+            - paragraph [ref=e597]: Ongoing
+          - link "Study Group" [ref=e599] [cursor=pointer]:
+            - /url: /series/study-group
+            - heading "Study Group" [level=1] [ref=e600]
+          - generic [ref=e601]:
+            - link "Chapter 325 New" [ref=e602] [cursor=pointer]:
+              - /url: /series/study-group/chapter-325
+              - paragraph [ref=e605]: Chapter 325
+              - generic [ref=e607]:
+                - img [ref=e608]
+                - generic [ref=e610]: New
+            - link "Chapter 324 9 days" [ref=e611] [cursor=pointer]:
+              - /url: /series/study-group/chapter-324
+              - paragraph [ref=e613]: Chapter 324
+              - time [ref=e615]: 9 days
+        - generic [ref=e616]:
+          - generic [ref=e617]:
+            - link "Cover of Red Shirt" [ref=e618] [cursor=pointer]:
+              - /url: /series/red-shirt
+              - img "Cover of Red Shirt" [ref=e620]
+            - generic [ref=e621]: Manhwa
+            - img [ref=e623]
+            - generic [ref=e625]:
+              - img [ref=e626]
+              - generic [ref=e628]: Pinned
+          - generic [ref=e629]:
+            - generic [ref=e630]:
+              - generic [ref=e631]: "10"
+              - img [ref=e632]
+            - paragraph [ref=e636]: Ongoing
+          - link "Red Shirt" [ref=e638] [cursor=pointer]:
+            - /url: /series/red-shirt
+            - heading "Red Shirt" [level=1] [ref=e639]
+          - generic [ref=e640]:
+            - link "Chapter 63 6 days" [ref=e641] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-63
+              - generic [ref=e642]:
+                - img [ref=e643]
+                - paragraph [ref=e645]: Chapter 63
+              - time [ref=e647]: 6 days
+            - link "Chapter 62 9 days" [ref=e648] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-62
+              - paragraph [ref=e650]: Chapter 62
+              - time [ref=e652]: 9 days
+        - generic [ref=e653]:
+          - generic [ref=e654]:
+            - link "Cover of Black-Haired U.S. Army Marshal" [ref=e655] [cursor=pointer]:
+              - /url: /series/black-haired-us-army-marshal
+              - img "Cover of Black-Haired U.S. Army Marshal" [ref=e657]
+            - generic [ref=e658]: Manhwa
+          - generic [ref=e659]:
+            - generic [ref=e660]:
+              - generic [ref=e661]: "10"
+              - img [ref=e662]
+            - paragraph [ref=e666]: Ongoing
+          - link "Black-Haired U.S. Army Marshal" [ref=e668] [cursor=pointer]:
+            - /url: /series/black-haired-us-army-marshal
+            - heading "Black-Haired U.S. Army Marshal" [level=1] [ref=e669]
+          - generic [ref=e670]:
+            - link "Chapter 37 New" [ref=e671] [cursor=pointer]:
+              - /url: /series/black-haired-us-army-marshal/chapter-37
+              - generic [ref=e672]:
+                - img [ref=e673]
+                - paragraph [ref=e675]: Chapter 37
+              - generic [ref=e677]:
+                - img [ref=e678]
+                - generic [ref=e680]: New
+            - link "Chapter 36 9 days" [ref=e681] [cursor=pointer]:
+              - /url: /series/black-haired-us-army-marshal/chapter-36
+              - paragraph [ref=e683]: Chapter 36
+              - time [ref=e685]: 9 days
+        - generic [ref=e686]:
+          - generic [ref=e687]:
+            - link "Cover of Reborn Rich – The Youngest Son of a Conglomerate" [ref=e688] [cursor=pointer]:
+              - /url: /series/reborn-rich-the-youngest-son-of-a-conglomerate
+              - img "Cover of Reborn Rich – The Youngest Son of a Conglomerate" [ref=e690]
+            - generic [ref=e691]: Manhwa
+          - generic [ref=e692]:
+            - generic [ref=e693]:
+              - generic [ref=e694]: "9.88"
+              - img [ref=e695]
+            - paragraph [ref=e699]: Ongoing
+          - link "Reborn Rich – The Youngest Son of a Conglomerate" [ref=e701] [cursor=pointer]:
+            - /url: /series/reborn-rich-the-youngest-son-of-a-conglomerate
+            - heading "Reborn Rich – The Youngest Son of a Conglomerate" [level=1] [ref=e702]
+          - generic [ref=e703]:
+            - link "Chapter 210 New" [ref=e704] [cursor=pointer]:
+              - /url: /series/reborn-rich-the-youngest-son-of-a-conglomerate/chapter-210
+              - paragraph [ref=e707]: Chapter 210
+              - generic [ref=e709]:
+                - img [ref=e710]
+                - generic [ref=e712]: New
+            - link "Chapter 209 9 days" [ref=e713] [cursor=pointer]:
+              - /url: /series/reborn-rich-the-youngest-son-of-a-conglomerate/chapter-209
+              - paragraph [ref=e715]: Chapter 209
+              - time [ref=e717]: 9 days
+        - generic [ref=e718]:
+          - generic [ref=e719]:
+            - link "Cover of The Lawyer Who Sees Souls" [ref=e720] [cursor=pointer]:
+              - /url: /series/the-lawyer-who-sees-souls
+              - img "Cover of The Lawyer Who Sees Souls" [ref=e722]
+            - generic [ref=e723]: Manhwa
+          - generic [ref=e724]:
+            - generic [ref=e725]:
+              - generic [ref=e726]: "10"
+              - img [ref=e727]
+            - paragraph [ref=e731]: Ongoing
+          - link "The Lawyer Who Sees Souls" [ref=e733] [cursor=pointer]:
+            - /url: /series/the-lawyer-who-sees-souls
+            - heading "The Lawyer Who Sees Souls" [level=1] [ref=e734]
+          - generic [ref=e735]:
+            - link "Chapter 19 4 days" [ref=e736] [cursor=pointer]:
+              - /url: /series/the-lawyer-who-sees-souls/chapter-19
+              - generic [ref=e737]:
+                - img [ref=e738]
+                - paragraph [ref=e740]: Chapter 19
+              - time [ref=e742]: 4 days
+            - link "Chapter 18 4 days" [ref=e743] [cursor=pointer]:
+              - /url: /series/the-lawyer-who-sees-souls/chapter-18
+              - generic [ref=e744]:
+                - img [ref=e745]
+                - paragraph [ref=e747]: Chapter 18
+              - time [ref=e749]: 4 days
+        - generic [ref=e750]:
+          - generic [ref=e751]:
+            - link "Cover of Like Father, Like Son" [ref=e752] [cursor=pointer]:
+              - /url: /series/like-father-like-son
+              - img "Cover of Like Father, Like Son" [ref=e754]
+            - generic [ref=e755]: Manhwa
+          - generic [ref=e756]:
+            - generic [ref=e757]:
+              - generic [ref=e758]: "10"
+              - img [ref=e759]
+            - paragraph [ref=e763]: Ongoing
+          - link "Like Father, Like Son" [ref=e765] [cursor=pointer]:
+            - /url: /series/like-father-like-son
+            - heading "Like Father, Like Son" [level=1] [ref=e766]
+          - generic [ref=e767]:
+            - link "Chapter 10 4 days" [ref=e768] [cursor=pointer]:
+              - /url: /series/like-father-like-son/chapter-10
+              - generic [ref=e769]:
+                - img [ref=e770]
+                - paragraph [ref=e772]: Chapter 10
+              - time [ref=e774]: 4 days
+            - link "Chapter 9 10 days" [ref=e775] [cursor=pointer]:
+              - /url: /series/like-father-like-son/chapter-9
+              - paragraph [ref=e777]: Chapter 9
+              - time [ref=e779]: 10 days
+        - generic [ref=e780]:
+          - generic [ref=e781]:
+            - link "Cover of Lookism" [ref=e782] [cursor=pointer]:
+              - /url: /series/lookism
+              - img "Cover of Lookism" [ref=e784]
+            - generic [ref=e785]: Manhwa
+            - img [ref=e787]
+            - generic [ref=e789]:
+              - img [ref=e790]
+              - generic [ref=e792]: Pinned
+          - generic [ref=e793]:
+            - generic [ref=e794]:
+              - generic [ref=e795]: "9.84"
+              - img [ref=e796]
+            - paragraph [ref=e800]: Ongoing
+          - link "Lookism" [ref=e802] [cursor=pointer]:
+            - /url: /series/lookism
+            - heading "Lookism" [level=1] [ref=e803]
+          - generic [ref=e804]:
+            - link "Chapter 611 3 days" [ref=e805] [cursor=pointer]:
+              - /url: /series/lookism/chapter-611
+              - paragraph [ref=e807]: Chapter 611
+              - time [ref=e809]: 3 days
+            - link "Chapter 610 10 days" [ref=e810] [cursor=pointer]:
+              - /url: /series/lookism/chapter-610
+              - paragraph [ref=e812]: Chapter 610
+              - time [ref=e814]: 10 days
+        - generic [ref=e815]:
+          - generic [ref=e816]:
+            - link "Cover of Baek XX" [ref=e817] [cursor=pointer]:
+              - /url: /series/baek-xx
+              - img "Cover of Baek XX" [ref=e819]
+            - generic [ref=e820]: Manhwa
+          - generic [ref=e821]:
+            - generic [ref=e822]:
+              - generic [ref=e823]: "10"
+              - img [ref=e824]
+            - paragraph [ref=e828]: Ongoing
+          - link "Baek XX" [ref=e830] [cursor=pointer]:
+            - /url: /series/baek-xx
+            - heading "Baek XX" [level=1] [ref=e831]
+          - generic [ref=e832]:
+            - link "Chapter 178 4 days" [ref=e833] [cursor=pointer]:
+              - /url: /series/baek-xx/chapter-178
+              - generic [ref=e834]:
+                - img [ref=e835]
+                - paragraph [ref=e837]: Chapter 178
+              - time [ref=e839]: 4 days
+            - link "Chapter 177 11 days" [ref=e840] [cursor=pointer]:
+              - /url: /series/baek-xx/chapter-177
+              - paragraph [ref=e842]: Chapter 177
+              - time [ref=e844]: 11 days
+        - generic [ref=e845]:
+          - generic [ref=e846]:
+            - link "Cover of High Class" [ref=e847] [cursor=pointer]:
+              - /url: /series/high-class
+              - img "Cover of High Class" [ref=e849]
+            - generic [ref=e850]: Manhwa
+          - generic [ref=e851]:
+            - generic [ref=e852]:
+              - generic [ref=e853]: "10"
+              - img [ref=e854]
+            - paragraph [ref=e858]: Ongoing
+          - link "High Class" [ref=e860] [cursor=pointer]:
+            - /url: /series/high-class
+            - heading "High Class" [level=1] [ref=e861]
+          - generic [ref=e862]:
+            - link "Chapter 76 4 days" [ref=e863] [cursor=pointer]:
+              - /url: /series/high-class/chapter-76
+              - generic [ref=e864]:
+                - img [ref=e865]
+                - paragraph [ref=e867]: Chapter 76
+              - time [ref=e869]: 4 days
+            - link "Chapter 75 10 days" [ref=e870] [cursor=pointer]:
+              - /url: /series/high-class/chapter-75
+              - paragraph [ref=e872]: Chapter 75
+              - time [ref=e874]: 10 days
+        - generic [ref=e875]:
+          - generic [ref=e876]:
+            - link "Cover of Get Schooled" [ref=e877] [cursor=pointer]:
+              - /url: /series/true-education
+              - img "Cover of Get Schooled" [ref=e879]
+            - generic [ref=e880]: Manhwa
+            - img [ref=e882]
+          - generic [ref=e884]:
+            - generic [ref=e885]:
+              - generic [ref=e886]: "9.7"
+              - img [ref=e887]
+            - paragraph [ref=e891]: Ongoing
+          - link "Get Schooled" [ref=e893] [cursor=pointer]:
+            - /url: /series/true-education
+            - heading "Get Schooled" [level=1] [ref=e894]
+          - generic [ref=e895]:
+            - link "Chapter 250 4 days" [ref=e896] [cursor=pointer]:
+              - /url: /series/true-education/chapter-250
+              - generic [ref=e897]:
+                - img [ref=e898]
+                - paragraph [ref=e900]: Chapter 250
+              - time [ref=e902]: 4 days
+            - link "Chapter 249 11 days" [ref=e903] [cursor=pointer]:
+              - /url: /series/true-education/chapter-249
+              - paragraph [ref=e905]: Chapter 249
+              - time [ref=e907]: 11 days
+        - generic [ref=e908]:
+          - generic [ref=e909]:
+            - link "Cover of House of Royals" [ref=e910] [cursor=pointer]:
+              - /url: /series/royal-family
+              - img "Cover of House of Royals" [ref=e912]
+            - generic [ref=e913]: Manhwa
+            - generic [ref=e915]: 10% OFF
+          - generic [ref=e916]:
+            - generic [ref=e917]:
+              - generic [ref=e918]: "10"
+              - img [ref=e919]
+            - paragraph [ref=e923]: Ongoing
+          - link "House of Royals" [ref=e925] [cursor=pointer]:
+            - /url: /series/royal-family
+            - heading "House of Royals" [level=1] [ref=e926]
+          - generic [ref=e927]:
+            - link "Chapter 25 4 days" [ref=e928] [cursor=pointer]:
+              - /url: /series/royal-family/chapter-25
+              - generic [ref=e929]:
+                - img [ref=e930]
+                - paragraph [ref=e932]: Chapter 25
+              - time [ref=e934]: 4 days
+            - link "Chapter 24 11 days" [ref=e935] [cursor=pointer]:
+              - /url: /series/royal-family/chapter-24
+              - paragraph [ref=e937]: Chapter 24
+              - time [ref=e939]: 11 days
+        - generic [ref=e940]:
+          - generic [ref=e941]:
+            - link "Cover of The Bully In-Charge" [ref=e942] [cursor=pointer]:
+              - /url: /series/the-bully-in-charge
+              - img "Cover of The Bully In-Charge" [ref=e944]
+            - generic [ref=e945]: Manhwa
+          - generic [ref=e946]:
+            - generic [ref=e947]:
+              - generic [ref=e948]: "9.79"
+              - img [ref=e949]
+            - paragraph [ref=e953]: Ongoing
+          - link "The Bully In-Charge" [ref=e955] [cursor=pointer]:
+            - /url: /series/the-bully-in-charge
+            - heading "The Bully In-Charge" [level=1] [ref=e956]
+          - generic [ref=e957]:
+            - link "Chapter 188 4 days" [ref=e958] [cursor=pointer]:
+              - /url: /series/the-bully-in-charge/chapter-188
+              - generic [ref=e959]:
+                - img [ref=e960]
+                - paragraph [ref=e962]: Chapter 188
+              - time [ref=e964]: 4 days
+            - link "Chapter 187 11 days" [ref=e965] [cursor=pointer]:
+              - /url: /series/the-bully-in-charge/chapter-187
+              - paragraph [ref=e967]: Chapter 187
+              - time [ref=e969]: 11 days
+        - generic [ref=e970]:
+          - generic [ref=e971]:
+            - link "Cover of Fight Delivery" [ref=e972] [cursor=pointer]:
+              - /url: /series/fight-delivery
+              - img "Cover of Fight Delivery" [ref=e974]
+            - generic [ref=e975]: Manhwa
+          - generic [ref=e976]:
+            - generic [ref=e977]:
+              - generic [ref=e978]: "10"
+              - img [ref=e979]
+            - paragraph [ref=e983]: Ongoing
+          - link "Fight Delivery" [ref=e985] [cursor=pointer]:
+            - /url: /series/fight-delivery
+            - heading "Fight Delivery" [level=1] [ref=e986]
+          - generic [ref=e987]:
+            - link "Chapter 10 5 days" [ref=e988] [cursor=pointer]:
+              - /url: /series/fight-delivery/chapter-10
+              - generic [ref=e989]:
+                - img [ref=e990]
+                - paragraph [ref=e992]: Chapter 10
+              - time [ref=e994]: 5 days
+            - link "Chapter 9 11 days" [ref=e995] [cursor=pointer]:
+              - /url: /series/fight-delivery/chapter-9
+              - paragraph [ref=e997]: Chapter 9
+              - time [ref=e999]: 11 days
+        - generic [ref=e1000]:
+          - generic [ref=e1001]:
+            - link "Cover of Manager Kim" [ref=e1002] [cursor=pointer]:
+              - /url: /series/manager-kim
+              - img "Cover of Manager Kim" [ref=e1004]
+            - generic [ref=e1005]: Manhwa
+          - generic [ref=e1006]:
+            - generic [ref=e1007]:
+              - generic [ref=e1008]: "9.89"
+              - img [ref=e1009]
+            - paragraph [ref=e1013]: Ongoing
+          - link "Manager Kim" [ref=e1015] [cursor=pointer]:
+            - /url: /series/manager-kim
+            - heading "Manager Kim" [level=1] [ref=e1016]
+          - generic [ref=e1017]:
+            - link "Chapter 246 4 days" [ref=e1018] [cursor=pointer]:
+              - /url: /series/manager-kim/chapter-246
+              - generic [ref=e1019]:
+                - img [ref=e1020]
+                - paragraph [ref=e1022]: Chapter 246
+              - time [ref=e1024]: 4 days
+            - link "Chapter 245 8 days" [ref=e1025] [cursor=pointer]:
+              - /url: /series/manager-kim/chapter-245
+              - paragraph [ref=e1027]: Chapter 245
+              - time [ref=e1029]: 8 days
+        - generic [ref=e1030]:
+          - generic [ref=e1031]:
+            - link "Cover of The Return of the Unrivaled Genius Ranker" [ref=e1032] [cursor=pointer]:
+              - /url: /series/return-of-the-all-time-genius-ranker
+              - img "Cover of The Return of the Unrivaled Genius Ranker" [ref=e1034]
+            - generic [ref=e1035]: Manhwa
+            - img [ref=e1037]
+          - generic [ref=e1039]:
+            - generic [ref=e1040]:
+              - generic [ref=e1041]: "10"
+              - img [ref=e1042]
+            - paragraph [ref=e1046]: Ongoing
+          - link "The Return of the Unrivaled Genius Ranker" [ref=e1048] [cursor=pointer]:
+            - /url: /series/return-of-the-all-time-genius-ranker
+            - heading "The Return of the Unrivaled Genius Ranker" [level=1] [ref=e1049]
+          - generic [ref=e1050]:
+            - link "Chapter 28 4 days" [ref=e1051] [cursor=pointer]:
+              - /url: /series/return-of-the-all-time-genius-ranker/chapter-28
+              - generic [ref=e1052]:
+                - img [ref=e1053]
+                - paragraph [ref=e1055]: Chapter 28
+              - time [ref=e1057]: 4 days
+            - link "Chapter 27 11 days" [ref=e1058] [cursor=pointer]:
+              - /url: /series/return-of-the-all-time-genius-ranker/chapter-27
+              - paragraph [ref=e1060]: Chapter 27
+              - time [ref=e1062]: 11 days
+        - generic [ref=e1063]:
+          - generic [ref=e1064]:
+            - 'link "Cover of High School Conquest: War Against Bullies" [ref=e1065] [cursor=pointer]':
+              - /url: /series/high-school-conquest-war-against-bullies
+              - 'img "Cover of High School Conquest: War Against Bullies" [ref=e1067]'
+            - generic [ref=e1068]: Manhwa
+            - img [ref=e1070]
+          - generic [ref=e1072]:
+            - generic [ref=e1073]:
+              - generic [ref=e1074]: "9.36"
+              - img [ref=e1075]
+            - paragraph [ref=e1079]: Ongoing
+          - 'link "High School Conquest: War Against Bullies" [ref=e1081] [cursor=pointer]':
+            - /url: /series/high-school-conquest-war-against-bullies
+            - 'heading "High School Conquest: War Against Bullies" [level=1] [ref=e1082]'
+          - generic [ref=e1083]:
+            - link "Chapter 57 4 days" [ref=e1084] [cursor=pointer]:
+              - /url: /series/high-school-conquest-war-against-bullies/chapter-57
+              - generic [ref=e1085]:
+                - img [ref=e1086]
+                - paragraph [ref=e1088]: Chapter 57
+              - time [ref=e1090]: 4 days
+            - link "Chapter 56 11 days" [ref=e1091] [cursor=pointer]:
+              - /url: /series/high-school-conquest-war-against-bullies/chapter-56
+              - generic [ref=e1092]:
+                - img [ref=e1093]
+                - paragraph [ref=e1095]: Chapter 56
+              - time [ref=e1097]: 11 days
+        - generic [ref=e1098]:
+          - generic [ref=e1099]:
+            - link "Cover of Cartel" [ref=e1100] [cursor=pointer]:
+              - /url: /series/cartel
+              - img "Cover of Cartel" [ref=e1102]
+            - generic [ref=e1103]: Manhwa
+          - generic [ref=e1104]:
+            - generic [ref=e1105]:
+              - generic [ref=e1106]: "5"
+              - img [ref=e1107]
+            - paragraph [ref=e1111]: Ongoing
+          - link "Cartel" [ref=e1113] [cursor=pointer]:
+            - /url: /series/cartel
+            - heading "Cartel" [level=1] [ref=e1114]
+          - generic [ref=e1115]:
+            - link "Chapter 18 5 days" [ref=e1116] [cursor=pointer]:
+              - /url: /series/cartel/chapter-18
+              - generic [ref=e1117]:
+                - img [ref=e1118]
+                - paragraph [ref=e1120]: Chapter 18
+              - time [ref=e1122]: 5 days
+            - link "Chapter 17 11 days" [ref=e1123] [cursor=pointer]:
+              - /url: /series/cartel/chapter-17
+              - paragraph [ref=e1125]: Chapter 17
+              - time [ref=e1127]: 11 days
+        - generic [ref=e1128]:
+          - generic [ref=e1129]:
+            - link "Cover of Superhuman Era" [ref=e1130] [cursor=pointer]:
+              - /url: /series/superhuman-era
+              - img "Cover of Superhuman Era" [ref=e1132]
+            - generic [ref=e1133]: Manhwa
+          - generic [ref=e1134]:
+            - generic [ref=e1135]:
+              - generic [ref=e1136]: "10"
+              - img [ref=e1137]
+            - paragraph [ref=e1141]: Ongoing
+          - link "Superhuman Era" [ref=e1143] [cursor=pointer]:
+            - /url: /series/superhuman-era
+            - heading "Superhuman Era" [level=1] [ref=e1144]
+          - generic [ref=e1145]:
+            - link "Chapter 238 7 days" [ref=e1146] [cursor=pointer]:
+              - /url: /series/superhuman-era/chapter-238
+              - paragraph [ref=e1148]: Chapter 238
+              - time [ref=e1150]: 7 days
+            - link "Chapter 237 12 days" [ref=e1151] [cursor=pointer]:
+              - /url: /series/superhuman-era/chapter-237
+              - paragraph [ref=e1153]: Chapter 237
+              - time [ref=e1155]: 12 days
+        - generic [ref=e1156]:
+          - generic [ref=e1157]:
+            - link "Cover of The Politician With Future Sight" [ref=e1158] [cursor=pointer]:
+              - /url: /series/the-politician-who-can-see-the-future
+              - img "Cover of The Politician With Future Sight" [ref=e1160]
+            - generic [ref=e1161]: Manhwa
+          - generic [ref=e1162]:
+            - generic [ref=e1163]:
+              - generic [ref=e1164]: "10"
+              - img [ref=e1165]
+            - paragraph [ref=e1169]: Ongoing
+          - link "The Politician With Future Sight" [ref=e1171] [cursor=pointer]:
+            - /url: /series/the-politician-who-can-see-the-future
+            - heading "The Politician With Future Sight" [level=1] [ref=e1172]
+          - generic [ref=e1173]:
+            - link "Chapter 34 5 days" [ref=e1174] [cursor=pointer]:
+              - /url: /series/the-politician-who-can-see-the-future/chapter-34
+              - generic [ref=e1175]:
+                - img [ref=e1176]
+                - paragraph [ref=e1178]: Chapter 34
+              - time [ref=e1180]: 5 days
+            - link "Chapter 33 12 days" [ref=e1181] [cursor=pointer]:
+              - /url: /series/the-politician-who-can-see-the-future/chapter-33
+              - paragraph [ref=e1183]: Chapter 33
+              - time [ref=e1185]: 12 days
+        - generic [ref=e1186]:
+          - generic [ref=e1187]:
+            - link "Cover of The Club Knight" [ref=e1188] [cursor=pointer]:
+              - /url: /series/the-club-knight
+              - img "Cover of The Club Knight" [ref=e1190]
+            - generic [ref=e1191]: Manhwa
+          - generic [ref=e1192]:
+            - generic [ref=e1193]:
+              - generic [ref=e1194]: "10"
+              - img [ref=e1195]
+            - paragraph [ref=e1199]: Ongoing
+          - link "The Club Knight" [ref=e1201] [cursor=pointer]:
+            - /url: /series/the-club-knight
+            - heading "The Club Knight" [level=1] [ref=e1202]
+          - generic [ref=e1203]:
+            - link "Chapter 37 5 days" [ref=e1204] [cursor=pointer]:
+              - /url: /series/the-club-knight/chapter-37
+              - generic [ref=e1205]:
+                - img [ref=e1206]
+                - paragraph [ref=e1208]: Chapter 37
+              - time [ref=e1210]: 5 days
+            - link "Chapter 36 11 days" [ref=e1211] [cursor=pointer]:
+              - /url: /series/the-club-knight/chapter-36
+              - paragraph [ref=e1213]: Chapter 36
+              - time [ref=e1215]: 11 days
+        - generic [ref=e1216]:
+          - generic [ref=e1217]:
+            - link "Cover of Eleceed" [ref=e1218] [cursor=pointer]:
+              - /url: /series/eleceed
+              - img "Cover of Eleceed" [ref=e1220]
+            - generic [ref=e1221]: Manhwa
+            - img [ref=e1223]
+          - generic [ref=e1225]:
+            - generic [ref=e1226]:
+              - generic [ref=e1227]: "9.53"
+              - img [ref=e1228]
+            - paragraph [ref=e1232]: Ongoing
+          - link "Eleceed" [ref=e1234] [cursor=pointer]:
+            - /url: /series/eleceed
+            - heading "Eleceed" [level=1] [ref=e1235]
+          - generic [ref=e1236]:
+            - link "Chapter 405 5 days" [ref=e1237] [cursor=pointer]:
+              - /url: /series/eleceed/chapter-405
+              - paragraph [ref=e1239]: Chapter 405
+              - time [ref=e1241]: 5 days
+            - link "Chapter 404 12 days" [ref=e1242] [cursor=pointer]:
+              - /url: /series/eleceed/chapter-404
+              - paragraph [ref=e1244]: Chapter 404
+              - time [ref=e1246]: 12 days
+        - generic [ref=e1247]:
+          - generic [ref=e1248]:
+            - link "Cover of Genius Grandson Of The Loan Shark King" [ref=e1249] [cursor=pointer]:
+              - /url: /series/genius-grandson-of-the-loan-shark-king
+              - img "Cover of Genius Grandson Of The Loan Shark King" [ref=e1251]
+            - generic [ref=e1252]: Manhwa
+          - generic [ref=e1253]:
+            - generic [ref=e1254]:
+              - generic [ref=e1255]: "10"
+              - img [ref=e1256]
+            - paragraph [ref=e1260]: Ongoing
+          - link "Genius Grandson Of The Loan Shark King" [ref=e1262] [cursor=pointer]:
+            - /url: /series/genius-grandson-of-the-loan-shark-king
+            - heading "Genius Grandson Of The Loan Shark King" [level=1] [ref=e1263]
+          - generic [ref=e1264]:
+            - link "Chapter 109 6 days" [ref=e1265] [cursor=pointer]:
+              - /url: /series/genius-grandson-of-the-loan-shark-king/chapter-109
+              - generic [ref=e1266]:
+                - img [ref=e1267]
+                - paragraph [ref=e1269]: Chapter 109
+              - time [ref=e1271]: 6 days
+            - link "Chapter 108 12 days" [ref=e1272] [cursor=pointer]:
+              - /url: /series/genius-grandson-of-the-loan-shark-king/chapter-108
+              - paragraph [ref=e1274]: Chapter 108
+              - time [ref=e1276]: 12 days
+        - generic [ref=e1277]:
+          - generic [ref=e1278]:
+            - link "Cover of The Villain's Profiler" [ref=e1279] [cursor=pointer]:
+              - /url: /series/the-villain's-profiler
+              - img "Cover of The Villain's Profiler" [ref=e1281]
+            - generic [ref=e1282]: Manhwa
+            - img [ref=e1284]
+          - generic [ref=e1286]:
+            - generic [ref=e1287]:
+              - generic [ref=e1288]: "10"
+              - img [ref=e1289]
+            - paragraph [ref=e1293]: Ongoing
+          - link "The Villain's Profiler" [ref=e1295] [cursor=pointer]:
+            - /url: /series/the-villain's-profiler
+            - heading "The Villain's Profiler" [level=1] [ref=e1296]
+          - generic [ref=e1297]:
+            - link "Chapter 53 6 days" [ref=e1298] [cursor=pointer]:
+              - /url: /series/the-villain's-profiler/chapter-53
+              - generic [ref=e1299]:
+                - img [ref=e1300]
+                - paragraph [ref=e1302]: Chapter 53
+              - time [ref=e1304]: 6 days
+            - link "Chapter 52 13 days" [ref=e1305] [cursor=pointer]:
+              - /url: /series/the-villain's-profiler/chapter-52
+              - paragraph [ref=e1307]: Chapter 52
+              - time [ref=e1309]: 13 days
+        - generic [ref=e1310]:
+          - generic [ref=e1311]:
+            - link "Cover of The Regressor Can Make Them All" [ref=e1312] [cursor=pointer]:
+              - /url: /series/the-regressor-can-make-them-all
+              - img "Cover of The Regressor Can Make Them All" [ref=e1314]
+            - generic [ref=e1315]: Manhwa
+          - generic [ref=e1316]:
+            - generic [ref=e1317]:
+              - generic [ref=e1318]: "8.5"
+              - img [ref=e1319]
+            - paragraph [ref=e1323]: Ongoing
+          - link "The Regressor Can Make Them All" [ref=e1325] [cursor=pointer]:
+            - /url: /series/the-regressor-can-make-them-all
+            - heading "The Regressor Can Make Them All" [level=1] [ref=e1326]
+          - generic [ref=e1327]:
+            - link "Chapter 30 8 days" [ref=e1328] [cursor=pointer]:
+              - /url: /series/the-regressor-can-make-them-all/chapter-30
+              - paragraph [ref=e1330]: Chapter 30
+              - time [ref=e1332]: 8 days
+            - link "Chapter 29 15 days" [ref=e1333] [cursor=pointer]:
+              - /url: /series/the-regressor-can-make-them-all/chapter-29
+              - paragraph [ref=e1335]: Chapter 29
+              - time [ref=e1337]: 15 days
+        - generic [ref=e1338]:
+          - generic [ref=e1339]:
+            - link "Cover of Reborn as the Enemy Prince" [ref=e1340] [cursor=pointer]:
+              - /url: /series/reborn-as-the-enemy-prince
+              - img "Cover of Reborn as the Enemy Prince" [ref=e1342]
+            - generic [ref=e1343]: Manhwa
+          - generic [ref=e1344]:
+            - generic [ref=e1345]:
+              - generic [ref=e1346]: "10"
+              - img [ref=e1347]
+            - paragraph [ref=e1351]: Ongoing
+          - link "Reborn as the Enemy Prince" [ref=e1353] [cursor=pointer]:
+            - /url: /series/reborn-as-the-enemy-prince
+            - heading "Reborn as the Enemy Prince" [level=1] [ref=e1354]
+          - generic [ref=e1355]:
+            - link "Chapter 115 16 days" [ref=e1356] [cursor=pointer]:
+              - /url: /series/reborn-as-the-enemy-prince/chapter-115
+              - paragraph [ref=e1358]: Chapter 115
+              - time [ref=e1360]: 16 days
+            - link "Chapter 114 23 days" [ref=e1361] [cursor=pointer]:
+              - /url: /series/reborn-as-the-enemy-prince/chapter-114
+              - paragraph [ref=e1363]: Chapter 114
+              - time [ref=e1365]: 23 days
+        - generic [ref=e1366]:
+          - generic [ref=e1367]:
+            - link "Cover of I'd Rather Live as a Villain" [ref=e1368] [cursor=pointer]:
+              - /url: /series/i'd-rather-live-as-a-villain
+              - img "Cover of I'd Rather Live as a Villain" [ref=e1370]
+            - generic [ref=e1371]: Manhwa
+          - generic [ref=e1372]:
+            - generic [ref=e1373]:
+              - generic [ref=e1374]: "10"
+              - img [ref=e1375]
+            - paragraph [ref=e1379]: Ongoing
+          - link "I'd Rather Live as a Villain" [ref=e1381] [cursor=pointer]:
+            - /url: /series/i'd-rather-live-as-a-villain
+            - heading "I'd Rather Live as a Villain" [level=1] [ref=e1382]
+          - generic [ref=e1383]:
+            - link "Chapter 40 26 days" [ref=e1384] [cursor=pointer]:
+              - /url: /series/i'd-rather-live-as-a-villain/chapter-40
+              - paragraph [ref=e1386]: Chapter 40
+              - time [ref=e1388]: 26 days
+            - link "Chapter 39 26 days" [ref=e1389] [cursor=pointer]:
+              - /url: /series/i'd-rather-live-as-a-villain/chapter-39
+              - paragraph [ref=e1391]: Chapter 39
+              - time [ref=e1393]: 26 days
+        - generic [ref=e1394]:
+          - generic [ref=e1395]:
+            - link "Cover of Immortal's Ascending Path" [ref=e1396] [cursor=pointer]:
+              - /url: /series/immortal's-ascending-path
+              - img "Cover of Immortal's Ascending Path" [ref=e1398]
+            - generic [ref=e1399]: Manhwa
+            - img [ref=e1401]
+          - generic [ref=e1403]:
+            - generic [ref=e1404]:
+              - generic [ref=e1405]: "10"
+              - img [ref=e1406]
+            - paragraph [ref=e1410]: Ongoing
+          - link "Immortal's Ascending Path" [ref=e1412] [cursor=pointer]:
+            - /url: /series/immortal's-ascending-path
+            - heading "Immortal's Ascending Path" [level=1] [ref=e1413]
+          - generic [ref=e1414]:
+            - link "Chapter 12 about 1 month" [ref=e1415] [cursor=pointer]:
+              - /url: /series/immortal's-ascending-path/chapter-12
+              - paragraph [ref=e1417]: Chapter 12
+              - time [ref=e1419]: about 1 month
+            - link "Chapter 11 about 1 month" [ref=e1420] [cursor=pointer]:
+              - /url: /series/immortal's-ascending-path/chapter-11
+              - paragraph [ref=e1422]: Chapter 11
+              - time [ref=e1424]: about 1 month
+      - navigation "Pagination" [ref=e1425]:
+        - navigation "Pagination" [ref=e1426]:
+          - generic [ref=e1427]:
+            - button "First page" [disabled] [ref=e1428]:
+              - img [ref=e1429]
+            - button "Previous page" [disabled] [ref=e1432]:
+              - img [ref=e1433]
+            - list [ref=e1435]:
+              - listitem [ref=e1436]:
+                - button "Page 1" [ref=e1437]: "1"
+              - listitem [ref=e1438]:
+                - button "Page 2" [ref=e1439]: "2"
+              - listitem [ref=e1440]:
+                - button "Page 3" [ref=e1441]: "3"
+              - listitem [ref=e1442]:
+                - button "Page 4" [ref=e1443]: "4"
+              - listitem [ref=e1444]:
+                - button "Page 5" [ref=e1445]: "5"
+              - listitem [ref=e1446]:
+                - button "Page 6" [ref=e1447]: "6"
+            - button "Next page" [ref=e1448]:
+              - img [ref=e1449]
+            - button "Last page" [ref=e1451]:
+              - img [ref=e1452]
+          - generic [ref=e1455]: Page 1 of 6
+  - contentinfo [ref=e1458]:
+    - generic [ref=e1462]:
+      - generic [ref=e1463]:
+        - generic [ref=e1464]:
+          - link "logo Hive Toon" [ref=e1465] [cursor=pointer]:
+            - /url: /
+            - img "logo" [ref=e1468]
+            - generic [ref=e1469]: Hive Toon
+          - paragraph [ref=e1470]: Hivetoon Quality webtoons
+        - generic [ref=e1471]:
+          - link "Privacy Policy" [ref=e1472] [cursor=pointer]:
+            - /url: /privacy-policy
+          - link "DMCA" [ref=e1473] [cursor=pointer]:
+            - /url: /dmca-policy
+          - link "Discord" [ref=e1474] [cursor=pointer]:
+            - /url: https://discord.gg/WSqKKQQ9R8
+      - generic [ref=e1478]: © 2026 All Rights Reserved • v2.0.0
+  - generic [ref=e1479]:
+    - region "Notifications alt+T"
+    - generic [ref=e1480]:
+      - button "Scroll to top":
+        - img

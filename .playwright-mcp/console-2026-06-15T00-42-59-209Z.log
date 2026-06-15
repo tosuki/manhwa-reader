@@ -1,0 +1,12 @@
+[     287ms] [ERROR] Refused to apply style from 'https://hivetoons.org/_vcomics/globals.BuC1vJyA.css' because its MIME type ('text/plain') is not a supported stylesheet MIME type, and strict MIME checking is enabled. @ https://hivetoons.org/series:0
+[     317ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://hivetoons.org/_vcomics/books.D0fxIINd.svg:0
+[     540ms] [ERROR] Refused to apply style from 'https://hivetoons.org/_vcomics/swiper.vGUScjdh.css' because its MIME type ('text/plain') is not a supported stylesheet MIME type, and strict MIME checking is enabled. @ https://hivetoons.org/series:0
+[     719ms] [ERROR] Access to fetch at 'https://api.magustoon.org/api/track-visit' from origin 'https://hivetoons.org' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://hivetoons.org/series:0
+[     719ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://api.magustoon.org/api/track-visit:0
+[    1161ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://hivetoons.org/_vcomics/C4X6uH-w.js:0
+[    1198ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://hivetoons.org/_vcomics/CDoRrp3n.js:0
+[    2611ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://hivetoons.org/_vcomics/C4X6uH-w.js#astro-retry=1781484181372:0
+[    2611ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://hivetoons.org/_vcomics/CDoRrp3n.js#astro-retry=1781484181407:0
+[    2612ms] [ERROR] [astro-island] Error hydrating /_vcomics/C4X6uH-w.js TypeError: Failed to fetch dynamically imported module: https://hivetoons.org/_vcomics/C4X6uH-w.js#astro-retry=1781484181372 @ https://hivetoons.org/series:96
+[    2719ms] [ERROR] Access to manifest at 'https://magustoon.org/manifest.json' from origin 'https://hivetoons.org' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://hivetoons.org/series:0
+[    2720ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://magustoon.org/manifest.json:0

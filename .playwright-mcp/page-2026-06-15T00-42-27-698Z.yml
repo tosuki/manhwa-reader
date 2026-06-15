@@ -1,0 +1,687 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - link "Hive Toon" [ref=e5] [cursor=pointer]:
+          - /url: /
+          - img "Hive Toon logo" [ref=e7]
+          - generic [ref=e8]: Hive Toon
+        - navigation [ref=e9]:
+          - link "series" [ref=e10] [cursor=pointer]:
+            - /url: /series
+            - generic [ref=e11]: series
+          - link "Redeem" [ref=e13] [cursor=pointer]:
+            - /url: /redeem
+            - generic [ref=e14]: Redeem
+          - link "Memberships" [ref=e15] [cursor=pointer]:
+            - /url: /memberships
+            - generic [ref=e16]: Memberships
+          - link "Store" [ref=e17] [cursor=pointer]:
+            - /url: https://store.hivetoon.com
+            - generic [ref=e18]: Store
+          - link "Bookmarks" [ref=e19] [cursor=pointer]:
+            - /url: /bookmarks
+            - generic [ref=e20]: Bookmarks
+      - generic [ref=e22]:
+        - link "Discord" [ref=e23] [cursor=pointer]:
+          - /url: https://discord.gg/WSqKKQQ9R8
+          - img [ref=e25]
+        - button "Search" [ref=e27]:
+          - img [ref=e28]
+        - button "Switch to light mode" [ref=e32] [cursor=pointer]:
+          - img [ref=e34]
+        - button "Open user menu" [ref=e37]:
+          - img [ref=e39]
+  - main [ref=e41]:
+    - img "Background" [ref=e43]
+    - generic [ref=e46]:
+      - generic [ref=e47]:
+        - button "Expand cover image of Red Shirt" [ref=e50] [cursor=pointer]:
+          - img "Cover of Red Shirt" [ref=e51]
+          - img [ref=e55]
+          - generic [ref=e61]:
+            - img [ref=e62]
+            - generic [ref=e65]: View
+        - generic [ref=e68]:
+          - generic [ref=e70]:
+            - link "Read Chapter 1" [ref=e72] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-1
+              - button "Read Chapter 1" [ref=e73]
+            - button "Bookmark" [ref=e75]:
+              - generic [ref=e76]:
+                - img [ref=e77]
+                - text: Bookmark
+          - button "Report Issue" [ref=e80]:
+            - img [ref=e81]
+            - text: Report Issue
+        - generic [ref=e84]:
+          - generic [ref=e85]:
+            - img [ref=e86]
+            - generic [ref=e88]:
+              - generic [ref=e89]: "10"
+              - generic [ref=e90]: Ratings
+          - generic [ref=e91]:
+            - img [ref=e92]
+            - generic [ref=e94]:
+              - generic [ref=e95]: "625"
+              - generic [ref=e96]: Favorites
+        - generic [ref=e98]:
+          - generic [ref=e99]:
+            - heading "Status" [level=1] [ref=e100]:
+              - img [ref=e101]
+              - text: Status
+            - paragraph [ref=e115]: ONGOING
+          - generic [ref=e116]:
+            - heading "Type" [level=1] [ref=e117]:
+              - img [ref=e118]
+              - text: Type
+            - generic [ref=e121]: Manhwa
+          - generic [ref=e122]:
+            - heading "Chapters" [level=1] [ref=e123]:
+              - img [ref=e124]
+              - text: Chapters
+            - paragraph [ref=e127]: "63"
+          - generic [ref=e128]:
+            - heading "Last update" [level=1] [ref=e129]:
+              - img [ref=e130]
+              - text: Last update
+            - paragraph [ref=e133]: 2 days ago
+      - generic [ref=e134]:
+        - heading "Red Shirt" [level=1] [ref=e137]
+        - tablist "SeriesOptions" [ref=e142]:
+          - tab "Chapters ( 63 )" [selected] [ref=e143] [cursor=pointer]:
+            - generic [ref=e144]:
+              - img [ref=e145]
+              - text: Chapters ( 63 )
+          - tab "Synopsis" [ref=e148] [cursor=pointer]:
+            - generic [ref=e149]:
+              - img [ref=e150]
+              - text: Synopsis
+          - tab "Reviews ( 2 )" [ref=e151] [cursor=pointer]:
+            - generic [ref=e152]:
+              - img [ref=e153]
+              - text: Reviews ( 2 )
+        - generic [ref=e158]:
+          - generic [ref=e159]:
+            - img [ref=e160]
+            - textbox "Search by chapter number or title..." [ref=e163]
+          - generic [ref=e164]:
+            - link "Chapter 63 Chapter 63 6 days ago 100" [ref=e165] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-63
+              - generic [ref=e166]:
+                - img "Chapter 63" [ref=e168]
+                - generic [ref=e169]:
+                  - heading "Chapter 63" [level=3] [ref=e170]
+                  - generic [ref=e172]: 6 days ago
+              - generic [ref=e174]:
+                - img [ref=e175]
+                - text: "100"
+            - link "Chapter 62 Chapter 62 9 days ago FREE" [ref=e177] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-62
+              - generic [ref=e178]:
+                - img "Chapter 62" [ref=e180]
+                - generic [ref=e181]:
+                  - heading "Chapter 62" [level=3] [ref=e182]
+                  - generic [ref=e184]: 9 days ago
+              - generic [ref=e185]: FREE
+            - link "Chapter 61 Chapter 61 16 days ago FREE" [ref=e186] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-61
+              - generic [ref=e187]:
+                - img "Chapter 61" [ref=e189]
+                - generic [ref=e190]:
+                  - heading "Chapter 61" [level=3] [ref=e191]
+                  - generic [ref=e193]: 16 days ago
+              - generic [ref=e194]: FREE
+            - link "Chapter 60 Chapter 60 26 days ago FREE" [ref=e195] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-60
+              - generic [ref=e196]:
+                - img "Chapter 60" [ref=e198]
+                - generic [ref=e199]:
+                  - heading "Chapter 60" [level=3] [ref=e200]
+                  - generic [ref=e202]: 26 days ago
+              - generic [ref=e203]: FREE
+            - link "Chapter 59 Chapter 59 about 1 month ago FREE" [ref=e204] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-59
+              - generic [ref=e205]:
+                - img "Chapter 59" [ref=e207]
+                - generic [ref=e208]:
+                  - heading "Chapter 59" [level=3] [ref=e209]
+                  - generic [ref=e211]: about 1 month ago
+              - generic [ref=e212]: FREE
+            - link "Chapter 58 Chapter 58 about 1 month ago FREE" [ref=e213] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-58
+              - generic [ref=e214]:
+                - img "Chapter 58" [ref=e216]
+                - generic [ref=e217]:
+                  - heading "Chapter 58" [level=3] [ref=e218]
+                  - generic [ref=e220]: about 1 month ago
+              - generic [ref=e221]: FREE
+            - link "Chapter 57 Chapter 57 about 1 month ago FREE" [ref=e222] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-57
+              - generic [ref=e223]:
+                - img "Chapter 57" [ref=e225]
+                - generic [ref=e226]:
+                  - heading "Chapter 57" [level=3] [ref=e227]
+                  - generic [ref=e229]: about 1 month ago
+              - generic [ref=e230]: FREE
+            - link "Chapter 56 Chapter 56 about 2 months ago FREE" [ref=e231] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-56
+              - generic [ref=e232]:
+                - img "Chapter 56" [ref=e234]
+                - generic [ref=e235]:
+                  - heading "Chapter 56" [level=3] [ref=e236]
+                  - generic [ref=e238]: about 2 months ago
+              - generic [ref=e239]: FREE
+            - link "Chapter 55 Chapter 55 2 months ago FREE" [ref=e240] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-55
+              - generic [ref=e241]:
+                - img "Chapter 55" [ref=e243]
+                - generic [ref=e244]:
+                  - heading "Chapter 55" [level=3] [ref=e245]
+                  - generic [ref=e247]: 2 months ago
+              - generic [ref=e248]: FREE
+            - link "Chapter 54 Chapter 54 2 months ago FREE" [ref=e249] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-54
+              - generic [ref=e250]:
+                - img "Chapter 54" [ref=e252]
+                - generic [ref=e253]:
+                  - heading "Chapter 54" [level=3] [ref=e254]
+                  - generic [ref=e256]: 2 months ago
+              - generic [ref=e257]: FREE
+            - link "Chapter 53 Chapter 53 3 months ago FREE" [ref=e258] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-53
+              - generic [ref=e259]:
+                - img "Chapter 53" [ref=e261]
+                - generic [ref=e262]:
+                  - heading "Chapter 53" [level=3] [ref=e263]
+                  - generic [ref=e265]: 3 months ago
+              - generic [ref=e266]: FREE
+            - link "Chapter 52 Chapter 52 3 months ago FREE" [ref=e267] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-52
+              - generic [ref=e268]:
+                - img "Chapter 52" [ref=e270]
+                - generic [ref=e271]:
+                  - heading "Chapter 52" [level=3] [ref=e272]
+                  - generic [ref=e274]: 3 months ago
+              - generic [ref=e275]: FREE
+            - link "Chapter 51 Chapter 51 3 months ago FREE" [ref=e276] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-51
+              - generic [ref=e277]:
+                - img "Chapter 51" [ref=e279]
+                - generic [ref=e280]:
+                  - heading "Chapter 51" [level=3] [ref=e281]
+                  - generic [ref=e283]: 3 months ago
+              - generic [ref=e284]: FREE
+            - link "Chapter 50 Chapter 50 3 months ago FREE" [ref=e285] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-50
+              - generic [ref=e286]:
+                - img "Chapter 50" [ref=e288]
+                - generic [ref=e289]:
+                  - heading "Chapter 50" [level=3] [ref=e290]
+                  - generic [ref=e292]: 3 months ago
+              - generic [ref=e293]: FREE
+            - link "Chapter 49 Chapter 49 3 months ago FREE" [ref=e294] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-49
+              - generic [ref=e295]:
+                - img "Chapter 49" [ref=e297]
+                - generic [ref=e298]:
+                  - heading "Chapter 49" [level=3] [ref=e299]
+                  - generic [ref=e301]: 3 months ago
+              - generic [ref=e302]: FREE
+            - link "Chapter 48 Chapter 48 3 months ago FREE" [ref=e303] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-48
+              - generic [ref=e304]:
+                - img "Chapter 48" [ref=e306]
+                - generic [ref=e307]:
+                  - heading "Chapter 48" [level=3] [ref=e308]
+                  - generic [ref=e310]: 3 months ago
+              - generic [ref=e311]: FREE
+            - link "Chapter 47 Chapter 47 3 months ago FREE" [ref=e312] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-47
+              - generic [ref=e313]:
+                - img "Chapter 47" [ref=e315]
+                - generic [ref=e316]:
+                  - heading "Chapter 47" [level=3] [ref=e317]
+                  - generic [ref=e319]: 3 months ago
+              - generic [ref=e320]: FREE
+            - link "Chapter 46 Chapter 46 4 months ago FREE" [ref=e321] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-46
+              - generic [ref=e322]:
+                - img "Chapter 46" [ref=e324]
+                - generic [ref=e325]:
+                  - heading "Chapter 46" [level=3] [ref=e326]
+                  - generic [ref=e328]: 4 months ago
+              - generic [ref=e329]: FREE
+            - link "Chapter 45 Chapter 45 4 months ago FREE" [ref=e330] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-45
+              - generic [ref=e331]:
+                - img "Chapter 45" [ref=e333]
+                - generic [ref=e334]:
+                  - heading "Chapter 45" [level=3] [ref=e335]
+                  - generic [ref=e337]: 4 months ago
+              - generic [ref=e338]: FREE
+            - link "Chapter 44 Chapter 44 4 months ago FREE" [ref=e339] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-44
+              - generic [ref=e340]:
+                - img "Chapter 44" [ref=e342]
+                - generic [ref=e343]:
+                  - heading "Chapter 44" [level=3] [ref=e344]
+                  - generic [ref=e346]: 4 months ago
+              - generic [ref=e347]: FREE
+            - link "Chapter 43 Chapter 43 4 months ago FREE" [ref=e348] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-43
+              - generic [ref=e349]:
+                - img "Chapter 43" [ref=e351]
+                - generic [ref=e352]:
+                  - heading "Chapter 43" [level=3] [ref=e353]
+                  - generic [ref=e355]: 4 months ago
+              - generic [ref=e356]: FREE
+            - link "Chapter 42 Chapter 42 4 months ago FREE" [ref=e357] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-42
+              - generic [ref=e358]:
+                - img "Chapter 42" [ref=e360]
+                - generic [ref=e361]:
+                  - heading "Chapter 42" [level=3] [ref=e362]
+                  - generic [ref=e364]: 4 months ago
+              - generic [ref=e365]: FREE
+            - link "Chapter 41 Chapter 41 4 months ago FREE" [ref=e366] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-41
+              - generic [ref=e367]:
+                - img "Chapter 41" [ref=e369]
+                - generic [ref=e370]:
+                  - heading "Chapter 41" [level=3] [ref=e371]
+                  - generic [ref=e373]: 4 months ago
+              - generic [ref=e374]: FREE
+            - link "Chapter 40 Chapter 40 6 months ago FREE" [ref=e375] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-40
+              - generic [ref=e376]:
+                - img "Chapter 40" [ref=e378]
+                - generic [ref=e379]:
+                  - heading "Chapter 40" [level=3] [ref=e380]
+                  - generic [ref=e382]: 6 months ago
+              - generic [ref=e383]: FREE
+            - link "Chapter 39 Chapter 39 6 months ago FREE" [ref=e384] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-39
+              - generic [ref=e385]:
+                - img "Chapter 39" [ref=e387]
+                - generic [ref=e388]:
+                  - heading "Chapter 39" [level=3] [ref=e389]
+                  - generic [ref=e391]: 6 months ago
+              - generic [ref=e392]: FREE
+            - link "Chapter 38 Chapter 38 6 months ago FREE" [ref=e393] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-38
+              - generic [ref=e394]:
+                - img "Chapter 38" [ref=e396]
+                - generic [ref=e397]:
+                  - heading "Chapter 38" [level=3] [ref=e398]
+                  - generic [ref=e400]: 6 months ago
+              - generic [ref=e401]: FREE
+            - link "Chapter 37 Chapter 37 6 months ago FREE" [ref=e402] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-37
+              - generic [ref=e403]:
+                - img "Chapter 37" [ref=e405]
+                - generic [ref=e406]:
+                  - heading "Chapter 37" [level=3] [ref=e407]
+                  - generic [ref=e409]: 6 months ago
+              - generic [ref=e410]: FREE
+            - link "Chapter 36 Chapter 36 6 months ago FREE" [ref=e411] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-36
+              - generic [ref=e412]:
+                - img "Chapter 36" [ref=e414]
+                - generic [ref=e415]:
+                  - heading "Chapter 36" [level=3] [ref=e416]
+                  - generic [ref=e418]: 6 months ago
+              - generic [ref=e419]: FREE
+            - link "Chapter 35 Chapter 35 7 months ago FREE" [ref=e420] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-35
+              - generic [ref=e421]:
+                - img "Chapter 35" [ref=e423]
+                - generic [ref=e424]:
+                  - heading "Chapter 35" [level=3] [ref=e425]
+                  - generic [ref=e427]: 7 months ago
+              - generic [ref=e428]: FREE
+            - link "Chapter 34 Chapter 34 7 months ago FREE" [ref=e429] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-34
+              - generic [ref=e430]:
+                - img "Chapter 34" [ref=e432]
+                - generic [ref=e433]:
+                  - heading "Chapter 34" [level=3] [ref=e434]
+                  - generic [ref=e436]: 7 months ago
+              - generic [ref=e437]: FREE
+            - link "Chapter 33 Chapter 33 7 months ago FREE" [ref=e438] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-33
+              - generic [ref=e439]:
+                - img "Chapter 33" [ref=e441]
+                - generic [ref=e442]:
+                  - heading "Chapter 33" [level=3] [ref=e443]
+                  - generic [ref=e445]: 7 months ago
+              - generic [ref=e446]: FREE
+            - link "Chapter 32 Chapter 32 7 months ago FREE" [ref=e447] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-32
+              - generic [ref=e448]:
+                - img "Chapter 32" [ref=e450]
+                - generic [ref=e451]:
+                  - heading "Chapter 32" [level=3] [ref=e452]
+                  - generic [ref=e454]: 7 months ago
+              - generic [ref=e455]: FREE
+            - link "Chapter 31 Chapter 31 8 months ago FREE" [ref=e456] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-31
+              - generic [ref=e457]:
+                - img "Chapter 31" [ref=e459]
+                - generic [ref=e460]:
+                  - heading "Chapter 31" [level=3] [ref=e461]
+                  - generic [ref=e463]: 8 months ago
+              - generic [ref=e464]: FREE
+            - link "Chapter 30 Chapter 30 8 months ago FREE" [ref=e465] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-30
+              - generic [ref=e466]:
+                - img "Chapter 30" [ref=e468]
+                - generic [ref=e469]:
+                  - heading "Chapter 30" [level=3] [ref=e470]
+                  - generic [ref=e472]: 8 months ago
+              - generic [ref=e473]: FREE
+            - link "Chapter 29 Chapter 29 8 months ago FREE" [ref=e474] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-29
+              - generic [ref=e475]:
+                - img "Chapter 29" [ref=e477]
+                - generic [ref=e478]:
+                  - heading "Chapter 29" [level=3] [ref=e479]
+                  - generic [ref=e481]: 8 months ago
+              - generic [ref=e482]: FREE
+            - link "Chapter 28 Chapter 28 8 months ago FREE" [ref=e483] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-28
+              - generic [ref=e484]:
+                - img "Chapter 28" [ref=e486]
+                - generic [ref=e487]:
+                  - heading "Chapter 28" [level=3] [ref=e488]
+                  - generic [ref=e490]: 8 months ago
+              - generic [ref=e491]: FREE
+            - link "Chapter 27 Chapter 27 9 months ago FREE" [ref=e492] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-27
+              - generic [ref=e493]:
+                - img "Chapter 27" [ref=e495]
+                - generic [ref=e496]:
+                  - heading "Chapter 27" [level=3] [ref=e497]
+                  - generic [ref=e499]: 9 months ago
+              - generic [ref=e500]: FREE
+            - link "Chapter 26 Chapter 26 9 months ago FREE" [ref=e501] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-26
+              - generic [ref=e502]:
+                - img "Chapter 26" [ref=e504]
+                - generic [ref=e505]:
+                  - heading "Chapter 26" [level=3] [ref=e506]
+                  - generic [ref=e508]: 9 months ago
+              - generic [ref=e509]: FREE
+            - link "Chapter 25 Chapter 25 9 months ago FREE" [ref=e510] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-25
+              - generic [ref=e511]:
+                - img "Chapter 25" [ref=e513]
+                - generic [ref=e514]:
+                  - heading "Chapter 25" [level=3] [ref=e515]
+                  - generic [ref=e517]: 9 months ago
+              - generic [ref=e518]: FREE
+            - link "Chapter 24 Chapter 24 9 months ago FREE" [ref=e519] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-24
+              - generic [ref=e520]:
+                - img "Chapter 24" [ref=e522]
+                - generic [ref=e523]:
+                  - heading "Chapter 24" [level=3] [ref=e524]
+                  - generic [ref=e526]: 9 months ago
+              - generic [ref=e527]: FREE
+            - link "Chapter 23 Chapter 23 9 months ago FREE" [ref=e528] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-23
+              - generic [ref=e529]:
+                - img "Chapter 23" [ref=e531]
+                - generic [ref=e532]:
+                  - heading "Chapter 23" [level=3] [ref=e533]
+                  - generic [ref=e535]: 9 months ago
+              - generic [ref=e536]: FREE
+            - link "Chapter 22 Chapter 22 10 months ago FREE" [ref=e537] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-22
+              - generic [ref=e538]:
+                - img "Chapter 22" [ref=e540]
+                - generic [ref=e541]:
+                  - heading "Chapter 22" [level=3] [ref=e542]
+                  - generic [ref=e544]: 10 months ago
+              - generic [ref=e545]: FREE
+            - link "Chapter 21 Chapter 21 10 months ago FREE" [ref=e546] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-21
+              - generic [ref=e547]:
+                - img "Chapter 21" [ref=e549]
+                - generic [ref=e550]:
+                  - heading "Chapter 21" [level=3] [ref=e551]
+                  - generic [ref=e553]: 10 months ago
+              - generic [ref=e554]: FREE
+            - link "Chapter 20 Chapter 20 10 months ago FREE" [ref=e555] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-20
+              - generic [ref=e556]:
+                - img "Chapter 20" [ref=e558]
+                - generic [ref=e559]:
+                  - heading "Chapter 20" [level=3] [ref=e560]
+                  - generic [ref=e562]: 10 months ago
+              - generic [ref=e563]: FREE
+            - link "Chapter 19 Chapter 19 10 months ago FREE" [ref=e564] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-19
+              - generic [ref=e565]:
+                - img "Chapter 19" [ref=e567]
+                - generic [ref=e568]:
+                  - heading "Chapter 19" [level=3] [ref=e569]
+                  - generic [ref=e571]: 10 months ago
+              - generic [ref=e572]: FREE
+            - link "Chapter 18 Chapter 18 11 months ago FREE" [ref=e573] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-18
+              - generic [ref=e574]:
+                - img "Chapter 18" [ref=e576]
+                - generic [ref=e577]:
+                  - heading "Chapter 18" [level=3] [ref=e578]
+                  - generic [ref=e580]: 11 months ago
+              - generic [ref=e581]: FREE
+            - link "Chapter 17 Chapter 17 11 months ago FREE" [ref=e582] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-17
+              - generic [ref=e583]:
+                - img "Chapter 17" [ref=e585]
+                - generic [ref=e586]:
+                  - heading "Chapter 17" [level=3] [ref=e587]
+                  - generic [ref=e589]: 11 months ago
+              - generic [ref=e590]: FREE
+            - link "Chapter 16 Chapter 16 11 months ago FREE" [ref=e591] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-16
+              - generic [ref=e592]:
+                - img "Chapter 16" [ref=e594]
+                - generic [ref=e595]:
+                  - heading "Chapter 16" [level=3] [ref=e596]
+                  - generic [ref=e598]: 11 months ago
+              - generic [ref=e599]: FREE
+            - link "Chapter 15 Chapter 15 11 months ago FREE" [ref=e600] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-15
+              - generic [ref=e601]:
+                - img "Chapter 15" [ref=e603]
+                - generic [ref=e604]:
+                  - heading "Chapter 15" [level=3] [ref=e605]
+                  - generic [ref=e607]: 11 months ago
+              - generic [ref=e608]: FREE
+            - link "Chapter 14 Chapter 14 12 months ago FREE" [ref=e609] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-14
+              - generic [ref=e610]:
+                - img "Chapter 14" [ref=e612]
+                - generic [ref=e613]:
+                  - heading "Chapter 14" [level=3] [ref=e614]
+                  - generic [ref=e616]: 12 months ago
+              - generic [ref=e617]: FREE
+            - link "Chapter 13 Chapter 13 about 1 year ago FREE" [ref=e618] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-13
+              - generic [ref=e619]:
+                - img "Chapter 13" [ref=e621]
+                - generic [ref=e622]:
+                  - heading "Chapter 13" [level=3] [ref=e623]
+                  - generic [ref=e625]: about 1 year ago
+              - generic [ref=e626]: FREE
+            - link "Chapter 12 Chapter 12 about 1 year ago FREE" [ref=e627] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-12
+              - generic [ref=e628]:
+                - img "Chapter 12" [ref=e630]
+                - generic [ref=e631]:
+                  - heading "Chapter 12" [level=3] [ref=e632]
+                  - generic [ref=e634]: about 1 year ago
+              - generic [ref=e635]: FREE
+            - link "Chapter 11 Chapter 11 about 1 year ago FREE" [ref=e636] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-11
+              - generic [ref=e637]:
+                - img "Chapter 11" [ref=e639]
+                - generic [ref=e640]:
+                  - heading "Chapter 11" [level=3] [ref=e641]
+                  - generic [ref=e643]: about 1 year ago
+              - generic [ref=e644]: FREE
+            - link "Chapter 10 Chapter 10 about 1 year ago FREE" [ref=e645] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-10
+              - generic [ref=e646]:
+                - img "Chapter 10" [ref=e648]
+                - generic [ref=e649]:
+                  - heading "Chapter 10" [level=3] [ref=e650]
+                  - generic [ref=e652]: about 1 year ago
+              - generic [ref=e653]: FREE
+            - link "Chapter 9 Chapter 9 about 1 year ago FREE" [ref=e654] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-9
+              - generic [ref=e655]:
+                - img "Chapter 9" [ref=e657]
+                - generic [ref=e658]:
+                  - heading "Chapter 9" [level=3] [ref=e659]
+                  - generic [ref=e661]: about 1 year ago
+              - generic [ref=e662]: FREE
+            - link "Chapter 8 Chapter 8 about 1 year ago FREE" [ref=e663] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-8
+              - generic [ref=e664]:
+                - img "Chapter 8" [ref=e666]
+                - generic [ref=e667]:
+                  - heading "Chapter 8" [level=3] [ref=e668]
+                  - generic [ref=e670]: about 1 year ago
+              - generic [ref=e671]: FREE
+            - link "Chapter 7 Chapter 7 about 1 year ago FREE" [ref=e672] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-7_01
+              - generic [ref=e673]:
+                - img "Chapter 7" [ref=e675]
+                - generic [ref=e676]:
+                  - heading "Chapter 7" [level=3] [ref=e677]
+                  - generic [ref=e679]: about 1 year ago
+              - generic [ref=e680]: FREE
+            - link "Chapter 6 Chapter 6 about 1 year ago FREE" [ref=e681] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-6
+              - generic [ref=e682]:
+                - img "Chapter 6" [ref=e684]
+                - generic [ref=e685]:
+                  - heading "Chapter 6" [level=3] [ref=e686]
+                  - generic [ref=e688]: about 1 year ago
+              - generic [ref=e689]: FREE
+            - link "Chapter 5 Chapter 5 about 1 year ago FREE" [ref=e690] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-5
+              - generic [ref=e691]:
+                - img "Chapter 5" [ref=e693]
+                - generic [ref=e694]:
+                  - heading "Chapter 5" [level=3] [ref=e695]
+                  - generic [ref=e697]: about 1 year ago
+              - generic [ref=e698]: FREE
+            - link "Chapter 4 Chapter 4 about 1 year ago FREE" [ref=e699] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-4
+              - generic [ref=e700]:
+                - img "Chapter 4" [ref=e702]
+                - generic [ref=e703]:
+                  - heading "Chapter 4" [level=3] [ref=e704]
+                  - generic [ref=e706]: about 1 year ago
+              - generic [ref=e707]: FREE
+            - link "Chapter 3 Chapter 3 about 1 year ago FREE" [ref=e708] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-3
+              - generic [ref=e709]:
+                - img "Chapter 3" [ref=e711]
+                - generic [ref=e712]:
+                  - heading "Chapter 3" [level=3] [ref=e713]
+                  - generic [ref=e715]: about 1 year ago
+              - generic [ref=e716]: FREE
+            - link "Chapter 2 Chapter 2 about 1 year ago FREE" [ref=e717] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-2
+              - generic [ref=e718]:
+                - img "Chapter 2" [ref=e720]
+                - generic [ref=e721]:
+                  - heading "Chapter 2" [level=3] [ref=e722]
+                  - generic [ref=e724]: about 1 year ago
+              - generic [ref=e725]: FREE
+            - link "Chapter 1 Chapter 1 about 1 year ago FREE" [ref=e726] [cursor=pointer]:
+              - /url: /series/red-shirt/chapter-1
+              - generic [ref=e727]:
+                - img "Chapter 1" [ref=e729]
+                - generic [ref=e730]:
+                  - heading "Chapter 1" [level=3] [ref=e731]
+                  - generic [ref=e733]: about 1 year ago
+              - generic [ref=e734]: FREE
+        - generic [ref=e737]:
+          - generic [ref=e738]:
+            - generic [ref=e741]:
+              - generic [ref=e742]: Share Hive Toon
+              - generic [ref=e743]: to your friends
+            - button "Support us by making a donation" [ref=e744]:
+              - img [ref=e745]
+              - generic [ref=e747]: Share
+          - generic [ref=e748]:
+            - generic [ref=e752]: Join Our Socials
+            - link "Discord Image Link Discord" [ref=e753] [cursor=pointer]:
+              - /url: https://discord.gg/WSqKKQQ9R8
+              - img "Discord Image Link" [ref=e754]
+              - generic [ref=e755]: Discord
+        - generic [ref=e759]:
+          - generic [ref=e762]:
+            - generic [ref=e763]:
+              - button "Like" [ref=e764]:
+                - img "Like" [ref=e767]
+              - generic [ref=e768]: "0"
+              - generic [ref=e769]: Like
+            - generic [ref=e770]:
+              - button "Love" [ref=e771]:
+                - img "Love" [ref=e774]
+              - generic [ref=e775]: "0"
+              - generic [ref=e776]: Love
+            - generic [ref=e777]:
+              - button "Laugh" [ref=e778]:
+                - img "Laugh" [ref=e781]
+              - generic [ref=e782]: "0"
+              - generic [ref=e783]: Laugh
+            - generic [ref=e784]:
+              - button "Wow" [ref=e785]:
+                - img "Wow" [ref=e788]
+              - generic [ref=e789]: "0"
+              - generic [ref=e790]: Wow
+            - generic [ref=e791]:
+              - button "Sad" [ref=e792]:
+                - img "Sad" [ref=e795]
+              - generic [ref=e796]: "0"
+              - generic [ref=e797]: Sad
+            - generic [ref=e798]:
+              - button "Angry" [ref=e799]:
+                - img "Angry" [ref=e802]
+              - generic [ref=e803]: "0"
+              - generic [ref=e804]: Angry
+          - generic [ref=e807]:
+            - img [ref=e808]
+            - heading "Discussion" [level=2] [ref=e810]
+            - generic [ref=e811]: "0"
+      - heading "Similar Series" [level=3] [ref=e835]
+  - contentinfo [ref=e898]:
+    - generic [ref=e902]:
+      - generic [ref=e903]:
+        - generic [ref=e904]:
+          - link "logo Hive Toon" [ref=e905] [cursor=pointer]:
+            - /url: /
+            - img "logo" [ref=e908]
+            - generic [ref=e909]: Hive Toon
+          - paragraph [ref=e910]: Hivetoon Quality webtoons
+        - generic [ref=e911]:
+          - link "Privacy Policy" [ref=e912] [cursor=pointer]:
+            - /url: /privacy-policy
+          - link "DMCA" [ref=e913] [cursor=pointer]:
+            - /url: /dmca-policy
+          - link "Discord" [ref=e914] [cursor=pointer]:
+            - /url: https://discord.gg/WSqKKQQ9R8
+      - generic [ref=e918]: © 2026 All Rights Reserved • v2.0.0
+  - generic [ref=e919]:
+    - region "Notifications alt+T"
+    - generic [ref=e920]:
+      - button "Scroll to top":
+        - img

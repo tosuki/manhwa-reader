@@ -13,5 +13,12 @@ export const sourceRegistry: SourceDefinition[] = [
         buildSearchUrl: (query) => `https://asurascans.com/browse?search=${encodeURIComponent(query)}`,
         buildDetailsUrl: (slug) => `https://asurascans.com/comics/${slug}`,
         buildChapterUrl: (mangaSlug, chapter) => `https://asurascans.com/comics/${mangaSlug}/chapter/${chapter}`
+    },
+    {
+        id: "hivescans",
+        name: "Hive Scans",
+        buildSearchUrl: (query) => `https://hivetoons.org/series?search=${encodeURIComponent(query)}`,
+        buildDetailsUrl: (slug) => `https://hivetoons.org/series/${slug}`,
+        buildChapterUrl: (mangaSlug, chapter) => `https://hivetoons.org/series/${mangaSlug}/chapter-${chapter}`
     }
 ]

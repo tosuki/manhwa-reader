@@ -1,6 +1,7 @@
 import { queue } from "./queue"
 import { cluster } from "./cluster"
 import { execute_asurascans_task } from "../sources/asura"
+import { execute_hivescans_task } from "../sources/hivescans"
 
 class Worker {
     private idleInterval: NodeJS.Timeout | null = null
@@ -21,6 +22,9 @@ class Worker {
                 switch (task.source) {
                     case "asurascans":
                         await execute_asurascans_task(task)
+                        break
+                    case "hivescans":
+                        await execute_hivescans_task(task)
                         break
                     default:
                         queue.updateStatus(task.id, {

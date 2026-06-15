@@ -1,0 +1,282 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - link "Hive Toon" [ref=e5] [cursor=pointer]:
+          - /url: /
+          - img "Hive Toon logo" [ref=e7]
+          - generic [ref=e8]: Hive Toon
+        - navigation [ref=e9]:
+          - link "series" [ref=e10] [cursor=pointer]:
+            - /url: /series
+            - generic [ref=e11]: series
+          - link "Redeem" [ref=e13] [cursor=pointer]:
+            - /url: /redeem
+            - generic [ref=e14]: Redeem
+          - link "Memberships" [ref=e15] [cursor=pointer]:
+            - /url: /memberships
+            - generic [ref=e16]: Memberships
+          - link "Store" [ref=e17] [cursor=pointer]:
+            - /url: https://store.hivetoon.com
+            - generic [ref=e18]: Store
+          - link "Bookmarks" [ref=e19] [cursor=pointer]:
+            - /url: /bookmarks
+            - generic [ref=e20]: Bookmarks
+      - generic [ref=e22]:
+        - link "Discord" [ref=e23] [cursor=pointer]:
+          - /url: https://discord.gg/WSqKKQQ9R8
+          - img [ref=e25]
+        - button "Search" [ref=e27]:
+          - img [ref=e28]
+        - button "Switch to light mode" [ref=e32] [cursor=pointer]:
+          - img [ref=e34]
+        - button "Open user menu" [ref=e37]:
+          - img [ref=e39]
+  - main [ref=e41]:
+    - article [ref=e42]:
+      - generic [ref=e43]:
+        - link "Chapter Cover Red Shirt Chapter 62 - Succession War (8) Comic Free Chapter June 5, 2026" [ref=e49] [cursor=pointer]:
+          - /url: /series/red-shirt
+          - img "Chapter Cover" [ref=e51]
+          - generic [ref=e52]:
+            - paragraph [ref=e53]: Red Shirt
+            - heading "Chapter 62 - Succession War (8)" [level=1] [ref=e54]
+            - generic [ref=e55]:
+              - generic [ref=e56]: Comic
+              - generic [ref=e57]: Free Chapter
+              - time [ref=e58]: June 5, 2026
+        - generic [ref=e61]:
+          - link "Prev" [ref=e62] [cursor=pointer]:
+            - /url: /series/red-shirt/chapter-61
+            - generic [ref=e63]:
+              - img [ref=e64]
+              - paragraph [ref=e66]: Prev
+          - link "Home" [ref=e67] [cursor=pointer]:
+            - /url: /series/red-shirt
+            - generic [ref=e68]:
+              - img [ref=e69]
+              - paragraph [ref=e72]: Home
+          - link "Next" [ref=e73] [cursor=pointer]:
+            - /url: /series/red-shirt/chapter-63
+            - generic [ref=e74]:
+              - img [ref=e75]
+              - paragraph [ref=e77]: Next
+        - generic [ref=e81]:
+          - button "Configuration" [ref=e82]:
+            - img [ref=e83]
+            - text: Configuration
+            - img [ref=e84]
+          - button "Toggle fullscreen" [ref=e86]:
+            - img [ref=e87]
+        - generic [ref=e95]:
+          - figure "Page 1" [ref=e96]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 1" [ref=e97]
+            - generic [ref=e98]: Page 1
+          - figure "Page 2" [ref=e99]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 2" [ref=e100]
+            - generic [ref=e101]: Page 2
+          - figure "Page 3" [ref=e102]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 3" [ref=e103]
+            - generic [ref=e104]: Page 3
+          - figure "Page 4" [ref=e105]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 4"
+            - generic [ref=e106]: Page 4
+          - figure "Page 5" [ref=e107]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 5"
+            - generic [ref=e108]: Page 5
+          - figure "Page 6" [ref=e109]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 6"
+            - generic [ref=e110]: Page 6
+          - figure "Page 7" [ref=e111]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 7"
+            - generic [ref=e112]: Page 7
+          - figure "Page 8" [ref=e113]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 8"
+            - generic [ref=e114]: Page 8
+          - figure "Page 9" [ref=e115]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 9"
+            - generic [ref=e116]: Page 9
+          - figure "Page 10" [ref=e117]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 10"
+            - generic [ref=e118]: Page 10
+          - figure "Page 11" [ref=e119]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 11"
+            - generic [ref=e120]: Page 11
+          - figure "Page 12" [ref=e121]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 12"
+            - generic [ref=e122]: Page 12
+          - figure "Page 13" [ref=e123]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 13"
+            - generic [ref=e124]: Page 13
+          - figure "Page 14" [ref=e125]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 14"
+            - generic [ref=e126]: Page 14
+          - figure "Page 15" [ref=e127]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 15"
+            - generic [ref=e128]: Page 15
+          - figure "Page 16" [ref=e129]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 16"
+            - generic [ref=e130]: Page 16
+          - figure "Page 17" [ref=e131]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 17"
+            - generic [ref=e132]: Page 17
+          - figure "Page 18" [ref=e133]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 18"
+            - generic [ref=e134]: Page 18
+          - figure "Page 19" [ref=e135]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 19"
+            - generic [ref=e136]: Page 19
+          - figure "Page 20" [ref=e137]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 20"
+            - generic [ref=e138]: Page 20
+          - figure "Page 21" [ref=e139]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 21"
+            - generic [ref=e140]: Page 21
+          - figure "Page 22" [ref=e141]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 22"
+            - generic [ref=e142]: Page 22
+          - figure "Page 23" [ref=e143]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 23"
+            - generic [ref=e144]: Page 23
+          - figure "Page 24" [ref=e145]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 24"
+            - generic [ref=e146]: Page 24
+          - figure "Page 25" [ref=e147]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 25"
+            - generic [ref=e148]: Page 25
+          - figure "Page 26" [ref=e149]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 26"
+            - generic [ref=e150]: Page 26
+          - figure "Page 27" [ref=e151]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 27"
+            - generic [ref=e152]: Page 27
+          - figure "Page 28" [ref=e153]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 28"
+            - generic [ref=e154]: Page 28
+          - figure "Page 29" [ref=e155]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 29"
+            - generic [ref=e156]: Page 29
+          - figure "Page 30" [ref=e157]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 30"
+            - generic [ref=e158]: Page 30
+          - figure "Page 31" [ref=e159]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 31"
+            - generic [ref=e160]: Page 31
+          - figure "Page 32" [ref=e161]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 32"
+            - generic [ref=e162]: Page 32
+          - figure "Page 33" [ref=e163]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 33"
+            - generic [ref=e164]: Page 33
+          - figure "Page 34" [ref=e165]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 34"
+            - generic [ref=e166]: Page 34
+          - figure "Page 35" [ref=e167]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 35"
+            - generic [ref=e168]: Page 35
+          - figure "Page 36" [ref=e169]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 36"
+            - generic [ref=e170]: Page 36
+          - figure "Page 37" [ref=e171]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 37"
+            - generic [ref=e172]: Page 37
+          - figure "Page 38" [ref=e173]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 38"
+            - generic [ref=e174]: Page 38
+          - figure "Page 39" [ref=e175]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 39"
+            - generic [ref=e176]: Page 39
+          - figure "Page 40" [ref=e177]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 40"
+            - generic [ref=e178]: Page 40
+          - figure "Page 41" [ref=e179]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 41"
+            - generic [ref=e180]: Page 41
+          - figure "Page 42" [ref=e181]:
+            - img "Red Shirt Chapter 62 - Succession War (8) Page 42"
+            - generic [ref=e182]: Page 42
+        - generic [ref=e185]:
+          - link "Prev" [ref=e186] [cursor=pointer]:
+            - /url: /series/red-shirt/chapter-61
+            - generic [ref=e187]:
+              - img [ref=e188]
+              - paragraph [ref=e190]: Prev
+          - link "Next" [ref=e191] [cursor=pointer]:
+            - /url: /series/red-shirt/chapter-63
+            - generic [ref=e192]:
+              - img [ref=e193]
+              - paragraph [ref=e195]: Next
+        - generic [ref=e198]:
+          - generic [ref=e199]:
+            - generic [ref=e202]:
+              - generic [ref=e203]: Share Hive Toon
+              - generic [ref=e204]: to your friends
+            - button "Support us by making a donation" [ref=e205]:
+              - img [ref=e206]
+              - generic [ref=e208]: Share
+          - generic [ref=e209]:
+            - generic [ref=e213]: Join Our Socials
+            - link "Discord Image Link Discord" [ref=e214] [cursor=pointer]:
+              - /url: https://discord.gg/WSqKKQQ9R8
+              - img "Discord Image Link" [ref=e215]
+              - generic [ref=e216]: Discord
+        - region "You May Also Like" [ref=e218]:
+          - heading "You May Also Like" [level=3] [ref=e220]
+        - generic [ref=e248]:
+          - generic [ref=e251]:
+            - generic [ref=e252]:
+              - button "Like" [ref=e253]:
+                - img "Like" [ref=e256]
+              - generic [ref=e257]: "0"
+              - generic [ref=e258]: Like
+            - generic [ref=e259]:
+              - button "Love" [ref=e260]:
+                - img "Love" [ref=e263]
+              - generic [ref=e264]: "0"
+              - generic [ref=e265]: Love
+            - generic [ref=e266]:
+              - button "Laugh" [ref=e267]:
+                - img "Laugh" [ref=e270]
+              - generic [ref=e271]: "0"
+              - generic [ref=e272]: Laugh
+            - generic [ref=e273]:
+              - button "Wow" [ref=e274]:
+                - img "Wow" [ref=e277]
+              - generic [ref=e278]: "0"
+              - generic [ref=e279]: Wow
+            - generic [ref=e280]:
+              - button "Sad" [ref=e281]:
+                - img "Sad" [ref=e284]
+              - generic [ref=e285]: "0"
+              - generic [ref=e286]: Sad
+            - generic [ref=e287]:
+              - button "Angry" [ref=e288]:
+                - img "Angry" [ref=e291]
+              - generic [ref=e292]: "0"
+              - generic [ref=e293]: Angry
+          - generic [ref=e296]:
+            - img [ref=e297]
+            - heading "Discussion" [level=2] [ref=e299]
+            - generic [ref=e300]: "0"
+  - contentinfo [ref=e322]:
+    - generic [ref=e326]:
+      - generic [ref=e327]:
+        - generic [ref=e328]:
+          - link "logo Hive Toon" [ref=e329] [cursor=pointer]:
+            - /url: /
+            - img "logo" [ref=e332]
+            - generic [ref=e333]: Hive Toon
+          - paragraph [ref=e334]: Hivetoon Quality webtoons
+        - generic [ref=e335]:
+          - link "Privacy Policy" [ref=e336] [cursor=pointer]:
+            - /url: /privacy-policy
+          - link "DMCA" [ref=e337] [cursor=pointer]:
+            - /url: /dmca-policy
+          - link "Discord" [ref=e338] [cursor=pointer]:
+            - /url: https://discord.gg/WSqKKQQ9R8
+      - generic [ref=e342]: © 2026 All Rights Reserved • v2.0.0
+  - generic [ref=e343]:
+    - region "Notifications alt+T"
+    - generic [ref=e344]:
+      - button "Scroll to top":
+        - img

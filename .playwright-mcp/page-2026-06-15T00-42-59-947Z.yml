@@ -1,0 +1,1049 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - link "Magus Manga" [ref=e6] [cursor=pointer]:
+          - /url: /
+          - img "Magus Manga logo" [ref=e8]
+          - text: Magus Manga
+        - navigation [ref=e9]:
+          - link "Home" [ref=e10] [cursor=pointer]:
+            - /url: /
+            - text: Home
+          - link "Series" [ref=e11] [cursor=pointer]:
+            - /url: /series
+            - text: Series
+          - link "Shop" [ref=e12] [cursor=pointer]:
+            - /url: /purchase
+            - text: Shop
+      - generic [ref=e13]:
+        - link "Discord" [ref=e14] [cursor=pointer]:
+          - /url: https://discord.gg/JfGD9WyKgN
+          - img [ref=e16]
+        - button "Search" [ref=e18]:
+          - img [ref=e19]
+        - generic [ref=e22]:
+          - button "Notifications" [ref=e24]
+          - button "Notifications" [ref=e27]
+        - button "Switch to light mode" [ref=e30]:
+          - img [ref=e32]
+        - button "Open user menu" [ref=e35]
+      - generic [ref=e37]:
+        - button "Search" [ref=e38]:
+          - img [ref=e39]
+        - generic [ref=e42]:
+          - button "Notifications" [ref=e44]
+          - button "Notifications" [ref=e47]
+        - button "Switch to light mode" [ref=e50]:
+          - img [ref=e52]
+        - button "Open user menu" [ref=e55]
+        - button "Open menu" [ref=e57]
+  - main [ref=e58]:
+    - generic [ref=e63]:
+      - generic [ref=e64]:
+        - heading "Series Page Title IconSeries" [level=1] [ref=e65]:
+          - img "Series Page Title Icon" [ref=e66]
+          - text: Series
+        - paragraph [ref=e67]: Explore a vast array of distinctive and exclusive works on our platform
+      - generic [ref=e68]:
+        - generic [ref=e69]:
+          - generic [ref=e71]:
+            - img [ref=e72]
+            - searchbox "Search" [ref=e75]
+          - generic [ref=e76]:
+            - button "Latest Chapters Descending" [ref=e77]:
+              - generic [ref=e78]: Latest Chapters Descending
+              - img [ref=e79]
+            - button "Filters" [ref=e82]:
+              - img [ref=e83]
+              - text: Filters
+        - generic [ref=e84]:
+          - generic [ref=e86]:
+            - img [ref=e87]
+            - searchbox "Search" [ref=e90]
+          - generic [ref=e91]:
+            - generic [ref=e92]:
+              - paragraph [ref=e93]: Genres
+              - button "Any" [ref=e94]:
+                - text: Any
+                - img [ref=e95]
+            - generic [ref=e97]:
+              - paragraph [ref=e98]: Status
+              - combobox "Status" [ref=e100]:
+                - option "All" [selected]
+                - option "Ongoing"
+                - option "Completed"
+                - option "Cancelled"
+                - option "Dropped"
+                - option "Mass Released"
+                - option "Coming Soon"
+                - option "Ongoing"
+                - option "Hiatus"
+            - generic [ref=e101]:
+              - paragraph [ref=e102]: Type
+              - combobox "Type" [ref=e104]:
+                - option "All" [selected]
+                - option "Manhwa"
+                - option "Manhua"
+                - option "Manga"
+                - option "Spanish"
+                - option "Russian"
+                - option "Novel"
+            - generic [ref=e105]:
+              - paragraph [ref=e106]: Sort By
+              - button "Latest Chapters Descending" [ref=e107]:
+                - generic [ref=e108]:
+                  - img [ref=e109]
+                  - generic [ref=e112]: Latest Chapters Descending
+                - img [ref=e113]
+          - button "Show Advanced Filters" [ref=e115]:
+            - img [ref=e116]
+            - text: Show Advanced Filters
+          - button "Search..." [ref=e119]
+      - generic [ref=e120]: Found 767 series
+      - generic [ref=e122]:
+        - figure [ref=e123]:
+          - link "Talented baby squirrel":
+            - /url: /series/talented-baby-squirrel
+            - img "Talented baby squirrel" [ref=e124] [cursor=pointer]
+          - generic [ref=e125]:
+            - link "Talented baby squirrel" [ref=e126] [cursor=pointer]:
+              - /url: /series/talented-baby-squirrel
+            - generic [ref=e127]:
+              - generic [ref=e128]:
+                - link "Chapter 119.8 about 2 hours ago" [ref=e129] [cursor=pointer]:
+                  - /url: /series/talented-baby-squirrel/chapter-119.8
+                  - generic [ref=e130]:
+                    - generic [ref=e131]: Chapter 119.8
+                    - img [ref=e132]
+                  - time [ref=e134]: about 2 hours ago
+                - link "Chapter 119.7 about 2 hours ago" [ref=e135] [cursor=pointer]:
+                  - /url: /series/talented-baby-squirrel/chapter-119.7
+                  - generic [ref=e136]:
+                    - generic [ref=e137]: Chapter 119.7
+                    - img [ref=e138]
+                  - time [ref=e140]: about 2 hours ago
+              - generic [ref=e141]:
+                - link "Chapter 119.4 about 1 month ago" [ref=e142] [cursor=pointer]:
+                  - /url: /series/talented-baby-squirrel/chapter-119.4
+                  - generic [ref=e144]: Chapter 119.4
+                  - time [ref=e145]: about 1 month ago
+                - link "Chapter 119.3 about 1 month ago" [ref=e146] [cursor=pointer]:
+                  - /url: /series/talented-baby-squirrel/chapter-119.3
+                  - generic [ref=e148]: Chapter 119.3
+                  - time [ref=e149]: about 1 month ago
+        - figure [ref=e150]:
+          - link "Perfection is Everything":
+            - /url: /series/perfection-is-everything
+            - img "Perfection is Everything" [ref=e151] [cursor=pointer]
+          - generic [ref=e152]:
+            - link "Perfection is Everything" [ref=e153] [cursor=pointer]:
+              - /url: /series/perfection-is-everything
+            - generic [ref=e154]:
+              - generic [ref=e155]:
+                - link "Chapter 47 about 4 hours ago" [ref=e156] [cursor=pointer]:
+                  - /url: /series/perfection-is-everything/chapter-47
+                  - generic [ref=e157]:
+                    - generic [ref=e158]: Chapter 47
+                    - img [ref=e159]
+                  - time [ref=e161]: about 4 hours ago
+                - link "Chapter 46 3 days ago" [ref=e162] [cursor=pointer]:
+                  - /url: /series/perfection-is-everything/chapter-46
+                  - generic [ref=e163]:
+                    - generic [ref=e164]: Chapter 46
+                    - img [ref=e165]
+                  - time [ref=e167]: 3 days ago
+              - generic [ref=e168]:
+                - link "Chapter 45 15 days ago" [ref=e169] [cursor=pointer]:
+                  - /url: /series/perfection-is-everything/chapter-45
+                  - generic [ref=e171]: Chapter 45
+                  - time [ref=e172]: 15 days ago
+                - link "Chapter 44 15 days ago" [ref=e173] [cursor=pointer]:
+                  - /url: /series/perfection-is-everything/chapter-44
+                  - generic [ref=e175]: Chapter 44
+                  - time [ref=e176]: 15 days ago
+                - link "Chapter 43 23 days ago" [ref=e177] [cursor=pointer]:
+                  - /url: /series/perfection-is-everything/chapter-43
+                  - generic [ref=e179]: Chapter 43
+                  - time [ref=e180]: 23 days ago
+        - figure [ref=e181]:
+          - link "The Neglected Wife Refuses the Convent":
+            - /url: /series/the-neglected-wife-refuses-the-convent
+            - img "The Neglected Wife Refuses the Convent" [ref=e182] [cursor=pointer]
+          - generic [ref=e183]:
+            - link "The Neglected Wife Refuses the Convent" [ref=e184] [cursor=pointer]:
+              - /url: /series/the-neglected-wife-refuses-the-convent
+            - generic [ref=e186]:
+              - link "Chapter 47 about 5 hours ago" [ref=e187] [cursor=pointer]:
+                - /url: /series/the-neglected-wife-refuses-the-convent/chapter-47
+                - generic [ref=e188]:
+                  - generic [ref=e189]: Chapter 47
+                  - img [ref=e190]
+                - time [ref=e192]: about 5 hours ago
+              - link "Chapter 46 7 days ago" [ref=e193] [cursor=pointer]:
+                - /url: /series/the-neglected-wife-refuses-the-convent/chapter-46
+                - generic [ref=e194]:
+                  - generic [ref=e195]: Chapter 46
+                  - img [ref=e196]
+                - time [ref=e198]: 7 days ago
+        - figure [ref=e199]:
+          - link "Endless Longing" [ref=e200] [cursor=pointer]:
+            - /url: /series/endless-longing
+            - generic [ref=e201]:
+              - img "Endless Longing" [ref=e202]
+              - img [ref=e204]
+          - generic [ref=e206]:
+            - link "Endless Longing" [ref=e207] [cursor=pointer]:
+              - /url: /series/endless-longing
+            - generic [ref=e208]:
+              - generic [ref=e209]:
+                - link "Chapter 14 about 5 hours ago" [ref=e210] [cursor=pointer]:
+                  - /url: /series/endless-longing/chapter-14
+                  - generic [ref=e211]:
+                    - generic [ref=e212]: Chapter 14
+                    - img [ref=e213]
+                  - time [ref=e215]: about 5 hours ago
+                - link "Chapter 13 7 days ago" [ref=e216] [cursor=pointer]:
+                  - /url: /series/endless-longing/chapter-13
+                  - generic [ref=e217]:
+                    - generic [ref=e218]: Chapter 13
+                    - img [ref=e219]
+                  - time [ref=e221]: 7 days ago
+              - generic [ref=e222]:
+                - link "Chapter 11 14 days ago" [ref=e223] [cursor=pointer]:
+                  - /url: /series/endless-longing/chapter-11
+                  - generic [ref=e225]: Chapter 11
+                  - time [ref=e226]: 14 days ago
+                - link "Chapter 10 25 days ago" [ref=e227] [cursor=pointer]:
+                  - /url: /series/endless-longing/chapter-10
+                  - generic [ref=e229]: Chapter 10
+                  - time [ref=e230]: 25 days ago
+                - link "Chapter 9 about 1 month ago" [ref=e231] [cursor=pointer]:
+                  - /url: /series/endless-longing/chapter-9
+                  - generic [ref=e233]: Chapter 9
+                  - time [ref=e234]: about 1 month ago
+        - figure [ref=e235]:
+          - link "Behind the Laughter of the Surviving Princess":
+            - /url: /series/behind-the-laughter-of-the-surviving-princess
+            - img "Behind the Laughter of the Surviving Princess" [ref=e236] [cursor=pointer]
+          - generic [ref=e237]:
+            - link "Behind the Laughter of the Surviving Princess" [ref=e238] [cursor=pointer]:
+              - /url: /series/behind-the-laughter-of-the-surviving-princess
+            - generic [ref=e239]:
+              - generic [ref=e240]:
+                - link "Chapter 110 about 5 hours ago" [ref=e241] [cursor=pointer]:
+                  - /url: /series/behind-the-laughter-of-the-surviving-princess/chapter-110
+                  - generic [ref=e242]:
+                    - generic [ref=e243]: Chapter 110
+                    - img [ref=e244]
+                  - time [ref=e246]: about 5 hours ago
+                - link "Chapter 109 7 days ago" [ref=e247] [cursor=pointer]:
+                  - /url: /series/behind-the-laughter-of-the-surviving-princess/chapter-109
+                  - generic [ref=e248]:
+                    - generic [ref=e249]: Chapter 109
+                    - img [ref=e250]
+                  - time [ref=e252]: 7 days ago
+              - link "Chapter 105 about 1 month ago" [ref=e254] [cursor=pointer]:
+                - /url: /series/behind-the-laughter-of-the-surviving-princess/chapter-105
+                - generic [ref=e256]: Chapter 105
+                - time [ref=e257]: about 1 month ago
+        - figure [ref=e258]:
+          - link "The Problematic Prince Pinned" [ref=e259] [cursor=pointer]:
+            - /url: /series/the-problematic-prince
+            - generic [ref=e260]:
+              - img "The Problematic Prince" [ref=e261]
+              - generic [ref=e262]:
+                - img [ref=e263]
+                - text: Pinned
+          - generic [ref=e265]:
+            - link "The Problematic Prince" [ref=e266] [cursor=pointer]:
+              - /url: /series/the-problematic-prince
+            - generic [ref=e267]:
+              - generic [ref=e268]:
+                - link "Chapter 153 about 5 hours ago" [ref=e269] [cursor=pointer]:
+                  - /url: /series/the-problematic-prince/chapter-153
+                  - generic [ref=e270]:
+                    - generic [ref=e271]: Chapter 153
+                    - img [ref=e272]
+                  - time [ref=e274]: about 5 hours ago
+                - link "Chapter 152 10 days ago" [ref=e275] [cursor=pointer]:
+                  - /url: /series/the-problematic-prince/chapter-152
+                  - generic [ref=e276]:
+                    - generic [ref=e277]: Chapter 152
+                    - img [ref=e278]
+                  - time [ref=e280]: 10 days ago
+              - generic [ref=e281]:
+                - link "Chapter 150 13 days ago" [ref=e282] [cursor=pointer]:
+                  - /url: /series/the-problematic-prince/chapter-150
+                  - generic [ref=e284]: Chapter 150
+                  - time [ref=e285]: 13 days ago
+                - link "Chapter 149 about 1 month ago" [ref=e286] [cursor=pointer]:
+                  - /url: /series/the-problematic-prince/chapter-149
+                  - generic [ref=e288]: Chapter 149
+                  - time [ref=e289]: about 1 month ago
+                - link "Chapter 148 about 1 month ago" [ref=e290] [cursor=pointer]:
+                  - /url: /series/the-problematic-prince/chapter-148
+                  - generic [ref=e292]: Chapter 148
+                  - time [ref=e293]: about 1 month ago
+        - figure [ref=e294]:
+          - link "Revenge With My New Husband Pinned" [ref=e295] [cursor=pointer]:
+            - /url: /series/revenge-with-my-new-husband
+            - generic [ref=e296]:
+              - img "Revenge With My New Husband" [ref=e297]
+              - img [ref=e299]
+              - generic [ref=e301]:
+                - img [ref=e302]
+                - text: Pinned
+          - generic [ref=e304]:
+            - link "Revenge With My New Husband" [ref=e305] [cursor=pointer]:
+              - /url: /series/revenge-with-my-new-husband
+            - generic [ref=e307]:
+              - link "Chapter 3 about 6 hours ago" [ref=e308] [cursor=pointer]:
+                - /url: /series/revenge-with-my-new-husband/chapter-3
+                - generic [ref=e310]: Chapter 3
+                - time [ref=e311]: about 6 hours ago
+              - link "Chapter 2 about 6 hours ago" [ref=e312] [cursor=pointer]:
+                - /url: /series/revenge-with-my-new-husband/chapter-2
+                - generic [ref=e314]: Chapter 2
+                - time [ref=e315]: about 6 hours ago
+              - link "Chapter 1 about 6 hours ago" [ref=e316] [cursor=pointer]:
+                - /url: /series/revenge-with-my-new-husband/chapter-1
+                - generic [ref=e318]: Chapter 1
+                - time [ref=e319]: about 6 hours ago
+        - figure [ref=e320]:
+          - link "The Blind Beast’s Endless Night":
+            - /url: /series/the-blind-beast's-endless-night
+            - img "The Blind Beast’s Endless Night" [ref=e321] [cursor=pointer]
+          - generic [ref=e322]:
+            - link "The Blind Beast’s Endless Night" [ref=e323] [cursor=pointer]:
+              - /url: /series/the-blind-beast's-endless-night
+            - generic [ref=e324]:
+              - generic [ref=e325]:
+                - link "Chapter 54 about 7 hours ago" [ref=e326] [cursor=pointer]:
+                  - /url: /series/the-blind-beast's-endless-night/chapter-54
+                  - generic [ref=e327]:
+                    - generic [ref=e328]: Chapter 54
+                    - img [ref=e329]
+                  - time [ref=e331]: about 7 hours ago
+                - link "Chapter 53 7 days ago" [ref=e332] [cursor=pointer]:
+                  - /url: /series/the-blind-beast's-endless-night/chapter-53
+                  - generic [ref=e333]:
+                    - generic [ref=e334]: Chapter 53
+                    - img [ref=e335]
+                  - time [ref=e337]: 7 days ago
+              - generic [ref=e338]:
+                - link "Chapter 50 14 days ago" [ref=e339] [cursor=pointer]:
+                  - /url: /series/the-blind-beast's-endless-night/chapter-50
+                  - generic [ref=e341]: Chapter 50
+                  - time [ref=e342]: 14 days ago
+                - link "Chapter 49 18 days ago" [ref=e343] [cursor=pointer]:
+                  - /url: /series/the-blind-beast's-endless-night/chapter-49
+                  - generic [ref=e345]: Chapter 49
+                  - time [ref=e346]: 18 days ago
+        - figure [ref=e347]:
+          - link "I Became Part of the Duke’s Four Brothers’ Family":
+            - /url: /series/i-became-part-of-the-duke's-four-brothers'-family
+            - img "I Became Part of the Duke’s Four Brothers’ Family" [ref=e348] [cursor=pointer]
+          - generic [ref=e349]:
+            - link "I Became Part of the Duke’s Four Brothers’ Family" [ref=e350] [cursor=pointer]:
+              - /url: /series/i-became-part-of-the-duke's-four-brothers'-family
+            - generic [ref=e351]:
+              - generic [ref=e352]:
+                - link "Chapter 26 about 7 hours ago" [ref=e353] [cursor=pointer]:
+                  - /url: /series/i-became-part-of-the-duke's-four-brothers'-family/chapter-26
+                  - generic [ref=e354]:
+                    - generic [ref=e355]: Chapter 26
+                    - img [ref=e356]
+                  - time [ref=e358]: about 7 hours ago
+                - link "Chapter 25 7 days ago" [ref=e359] [cursor=pointer]:
+                  - /url: /series/i-became-part-of-the-duke's-four-brothers'-family/chapter-25
+                  - generic [ref=e360]:
+                    - generic [ref=e361]: Chapter 25
+                    - img [ref=e362]
+                  - time [ref=e364]: 7 days ago
+              - generic [ref=e365]:
+                - link "Chapter 22 21 days ago" [ref=e366] [cursor=pointer]:
+                  - /url: /series/i-became-part-of-the-duke's-four-brothers'-family/chapter-22
+                  - generic [ref=e368]: Chapter 22
+                  - time [ref=e369]: 21 days ago
+                - link "Chapter 21 about 1 month ago" [ref=e370] [cursor=pointer]:
+                  - /url: /series/i-became-part-of-the-duke's-four-brothers'-family/chapter-21
+                  - generic [ref=e372]: Chapter 21
+                  - time [ref=e373]: about 1 month ago
+        - figure [ref=e374]:
+          - link "In the Grasp of a Loving Yet Possessive Male Lead":
+            - /url: /series/in-the-grasp-of-a-loving-yet-possessive-male-lead
+            - img "In the Grasp of a Loving Yet Possessive Male Lead" [ref=e375] [cursor=pointer]
+          - generic [ref=e376]:
+            - link "In the Grasp of a Loving Yet Possessive Male Lead" [ref=e377] [cursor=pointer]:
+              - /url: /series/in-the-grasp-of-a-loving-yet-possessive-male-lead
+            - generic [ref=e378]:
+              - generic [ref=e379]:
+                - link "Chapter 49 about 8 hours ago" [ref=e380] [cursor=pointer]:
+                  - /url: /series/in-the-grasp-of-a-loving-yet-possessive-male-lead/chapter-49
+                  - generic [ref=e381]:
+                    - generic [ref=e382]: Chapter 49
+                    - img [ref=e383]
+                  - time [ref=e385]: about 8 hours ago
+                - link "Chapter 48 7 days ago" [ref=e386] [cursor=pointer]:
+                  - /url: /series/in-the-grasp-of-a-loving-yet-possessive-male-lead/chapter-48
+                  - generic [ref=e387]:
+                    - generic [ref=e388]: Chapter 48
+                    - img [ref=e389]
+                  - time [ref=e391]: 7 days ago
+              - generic [ref=e392]:
+                - link "Chapter 45 about 1 month ago" [ref=e393] [cursor=pointer]:
+                  - /url: /series/in-the-grasp-of-a-loving-yet-possessive-male-lead/chapter-45
+                  - generic [ref=e395]: Chapter 45
+                  - time [ref=e396]: about 1 month ago
+                - link "Chapter 44 about 1 month ago" [ref=e397] [cursor=pointer]:
+                  - /url: /series/in-the-grasp-of-a-loving-yet-possessive-male-lead/chapter-44
+                  - generic [ref=e399]: Chapter 44
+                  - time [ref=e400]: about 1 month ago
+        - figure [ref=e401]:
+          - link "Possession Turned Me Into a Living Horror":
+            - /url: /series/possession-turned-me-into-a-living-horror
+            - img "Possession Turned Me Into a Living Horror" [ref=e402] [cursor=pointer]
+          - generic [ref=e403]:
+            - link "Possession Turned Me Into a Living Horror" [ref=e404] [cursor=pointer]:
+              - /url: /series/possession-turned-me-into-a-living-horror
+            - generic [ref=e405]:
+              - generic [ref=e406]:
+                - link "Chapter 37 about 8 hours ago" [ref=e407] [cursor=pointer]:
+                  - /url: /series/possession-turned-me-into-a-living-horror/chapter-37
+                  - generic [ref=e408]:
+                    - generic [ref=e409]: Chapter 37
+                    - img [ref=e410]
+                  - time [ref=e412]: about 8 hours ago
+                - link "Chapter 36 7 days ago" [ref=e413] [cursor=pointer]:
+                  - /url: /series/possession-turned-me-into-a-living-horror/chapter-36
+                  - generic [ref=e414]:
+                    - generic [ref=e415]: Chapter 36
+                    - img [ref=e416]
+                  - time [ref=e418]: 7 days ago
+              - link "Chapter 32 about 1 month ago" [ref=e420] [cursor=pointer]:
+                - /url: /series/possession-turned-me-into-a-living-horror/chapter-32
+                - generic [ref=e422]: Chapter 32
+                - time [ref=e423]: about 1 month ago
+        - figure [ref=e424]:
+          - link "Marked by the Male Lead, Even as the Villainess":
+            - /url: /series/marked-by-the-male-lead-even-as-the-villainess
+            - img "Marked by the Male Lead, Even as the Villainess" [ref=e425] [cursor=pointer]
+          - generic [ref=e426]:
+            - link "Marked by the Male Lead, Even as the Villainess" [ref=e427] [cursor=pointer]:
+              - /url: /series/marked-by-the-male-lead-even-as-the-villainess
+            - generic [ref=e428]:
+              - generic [ref=e429]:
+                - link "Chapter 47 about 8 hours ago" [ref=e430] [cursor=pointer]:
+                  - /url: /series/marked-by-the-male-lead-even-as-the-villainess/chapter-47
+                  - generic [ref=e431]:
+                    - generic [ref=e432]: Chapter 47
+                    - img [ref=e433]
+                  - time [ref=e435]: about 8 hours ago
+                - link "Chapter 46 7 days ago" [ref=e436] [cursor=pointer]:
+                  - /url: /series/marked-by-the-male-lead-even-as-the-villainess/chapter-46
+                  - generic [ref=e437]:
+                    - generic [ref=e438]: Chapter 46
+                    - img [ref=e439]
+                  - time [ref=e441]: 7 days ago
+              - generic [ref=e442]:
+                - link "Chapter 45 14 days ago" [ref=e443] [cursor=pointer]:
+                  - /url: /series/marked-by-the-male-lead-even-as-the-villainess/chapter-45
+                  - generic [ref=e445]: Chapter 45
+                  - time [ref=e446]: 14 days ago
+                - link "Chapter 44 21 days ago" [ref=e447] [cursor=pointer]:
+                  - /url: /series/marked-by-the-male-lead-even-as-the-villainess/chapter-44
+                  - generic [ref=e449]: Chapter 44
+                  - time [ref=e450]: 21 days ago
+                - link "Chapter 43 28 days ago" [ref=e451] [cursor=pointer]:
+                  - /url: /series/marked-by-the-male-lead-even-as-the-villainess/chapter-43
+                  - generic [ref=e453]: Chapter 43
+                  - time [ref=e454]: 28 days ago
+        - figure [ref=e455]:
+          - link "The Seventh Marriage Awaits":
+            - /url: /series/the-seventh-marriage-awaits
+            - img "The Seventh Marriage Awaits" [ref=e456] [cursor=pointer]
+          - generic [ref=e457]:
+            - link "The Seventh Marriage Awaits" [ref=e458] [cursor=pointer]:
+              - /url: /series/the-seventh-marriage-awaits
+            - generic [ref=e459]:
+              - generic [ref=e460]:
+                - link "Chapter 46 about 8 hours ago" [ref=e461] [cursor=pointer]:
+                  - /url: /series/the-seventh-marriage-awaits/chapter-46
+                  - generic [ref=e462]:
+                    - generic [ref=e463]: Chapter 46
+                    - img [ref=e464]
+                  - time [ref=e466]: about 8 hours ago
+                - link "Chapter 45 7 days ago" [ref=e467] [cursor=pointer]:
+                  - /url: /series/the-seventh-marriage-awaits/chapter-45
+                  - generic [ref=e468]:
+                    - generic [ref=e469]: Chapter 45
+                    - img [ref=e470]
+                  - time [ref=e472]: 7 days ago
+              - generic [ref=e473]:
+                - link "Chapter 42 about 2 months ago" [ref=e474] [cursor=pointer]:
+                  - /url: /series/the-seventh-marriage-awaits/chapter-42
+                  - generic [ref=e476]: Chapter 42
+                  - time [ref=e477]: about 2 months ago
+                - link "Chapter 41 2 months ago" [ref=e478] [cursor=pointer]:
+                  - /url: /series/the-seventh-marriage-awaits/chapter-41
+                  - generic [ref=e480]: Chapter 41
+                  - time [ref=e481]: 2 months ago
+        - figure [ref=e482]:
+          - link "It’s My First Time Being Loved":
+            - /url: /series/it-s-my-first-time-being-loved
+            - img "It’s My First Time Being Loved" [ref=e483] [cursor=pointer]
+          - generic [ref=e484]:
+            - link "It’s My First Time Being Loved" [ref=e485] [cursor=pointer]:
+              - /url: /series/it-s-my-first-time-being-loved
+            - generic [ref=e486]:
+              - generic [ref=e487]:
+                - link "Chapter 101 about 9 hours ago" [ref=e488] [cursor=pointer]:
+                  - /url: /series/it-s-my-first-time-being-loved/chapter-101
+                  - generic [ref=e489]:
+                    - generic [ref=e490]: Chapter 101
+                    - img [ref=e491]
+                  - time [ref=e493]: about 9 hours ago
+                - link "Chapter 100 21 days ago" [ref=e494] [cursor=pointer]:
+                  - /url: /series/it-s-my-first-time-being-loved/chapter-100
+                  - generic [ref=e495]:
+                    - generic [ref=e496]: Chapter 100
+                    - img [ref=e497]
+                  - time [ref=e499]: 21 days ago
+              - generic [ref=e500]:
+                - link "Chapter 98 about 1 month ago" [ref=e501] [cursor=pointer]:
+                  - /url: /series/it-s-my-first-time-being-loved/chapter-98
+                  - generic [ref=e503]: Chapter 98
+                  - time [ref=e504]: about 1 month ago
+                - link "Chapter 97 about 1 month ago" [ref=e505] [cursor=pointer]:
+                  - /url: /series/it-s-my-first-time-being-loved/chapter-97
+                  - generic [ref=e507]: Chapter 97
+                  - time [ref=e508]: about 1 month ago
+                - link "Chapter 96 about 2 months ago" [ref=e509] [cursor=pointer]:
+                  - /url: /series/it-s-my-first-time-being-loved/chapter-96
+                  - generic [ref=e511]: Chapter 96
+                  - time [ref=e512]: about 2 months ago
+        - figure [ref=e513]:
+          - link "The Immoral Ducal Family Needs to Learn Family Values":
+            - /url: /series/the-immoral-ducal-family-needs-to-learn-family-values
+            - img "The Immoral Ducal Family Needs to Learn Family Values" [ref=e514] [cursor=pointer]
+          - generic [ref=e515]:
+            - link "The Immoral Ducal Family Needs to Learn Family Values" [ref=e516] [cursor=pointer]:
+              - /url: /series/the-immoral-ducal-family-needs-to-learn-family-values
+            - generic [ref=e517]:
+              - generic [ref=e518]:
+                - link "Chapter 58 about 9 hours ago" [ref=e519] [cursor=pointer]:
+                  - /url: /series/the-immoral-ducal-family-needs-to-learn-family-values/chapter-58
+                  - generic [ref=e520]:
+                    - generic [ref=e521]: Chapter 58
+                    - img [ref=e522]
+                  - time [ref=e524]: about 9 hours ago
+                - link "Chapter 57 7 days ago" [ref=e525] [cursor=pointer]:
+                  - /url: /series/the-immoral-ducal-family-needs-to-learn-family-values/chapter-57
+                  - generic [ref=e526]:
+                    - generic [ref=e527]: Chapter 57
+                    - img [ref=e528]
+                  - time [ref=e530]: 7 days ago
+              - link "Chapter 53 about 1 month ago" [ref=e532] [cursor=pointer]:
+                - /url: /series/the-immoral-ducal-family-needs-to-learn-family-values/chapter-53
+                - generic [ref=e534]: Chapter 53
+                - time [ref=e535]: about 1 month ago
+        - figure [ref=e536]:
+          - link "The K-Upright Child Who Saved the House of Villains":
+            - /url: /series/the-k-upright-child-who-saved-the-house-of-villains
+            - img "The K-Upright Child Who Saved the House of Villains" [ref=e537] [cursor=pointer]
+          - generic [ref=e538]:
+            - link "The K-Upright Child Who Saved the House of Villains" [ref=e539] [cursor=pointer]:
+              - /url: /series/the-k-upright-child-who-saved-the-house-of-villains
+            - generic [ref=e540]:
+              - generic [ref=e541]:
+                - link "Chapter 33 about 9 hours ago" [ref=e542] [cursor=pointer]:
+                  - /url: /series/the-k-upright-child-who-saved-the-house-of-villains/chapter-33
+                  - generic [ref=e543]:
+                    - generic [ref=e544]: Chapter 33
+                    - img [ref=e545]
+                  - time [ref=e547]: about 9 hours ago
+                - link "Chapter 32 7 days ago" [ref=e548] [cursor=pointer]:
+                  - /url: /series/the-k-upright-child-who-saved-the-house-of-villains/chapter-32
+                  - generic [ref=e549]:
+                    - generic [ref=e550]: Chapter 32
+                    - img [ref=e551]
+                  - time [ref=e553]: 7 days ago
+              - link "Chapter 28 about 1 month ago" [ref=e555] [cursor=pointer]:
+                - /url: /series/the-k-upright-child-who-saved-the-house-of-villains/chapter-28
+                - generic [ref=e557]: Chapter 28
+                - time [ref=e558]: about 1 month ago
+        - figure [ref=e559]:
+          - link "I’ll Be The Matriarch In This Life Pinned" [ref=e560] [cursor=pointer]:
+            - /url: /series/i-ll-be-the-matriarch-in-this-life
+            - generic [ref=e561]:
+              - img "I’ll Be The Matriarch In This Life" [ref=e562]
+              - generic [ref=e563]:
+                - img [ref=e564]
+                - text: Pinned
+          - generic [ref=e566]:
+            - link "I’ll Be The Matriarch In This Life" [ref=e567] [cursor=pointer]:
+              - /url: /series/i-ll-be-the-matriarch-in-this-life
+            - generic [ref=e568]:
+              - generic [ref=e569]:
+                - link "Chapter 222 about 9 hours ago" [ref=e570] [cursor=pointer]:
+                  - /url: /series/i-ll-be-the-matriarch-in-this-life/chapter-222
+                  - generic [ref=e571]:
+                    - generic [ref=e572]: Chapter 222
+                    - img [ref=e573]
+                  - time [ref=e575]: about 9 hours ago
+                - link "Chapter 221 7 days ago" [ref=e576] [cursor=pointer]:
+                  - /url: /series/i-ll-be-the-matriarch-in-this-life/chapter-221
+                  - generic [ref=e577]:
+                    - generic [ref=e578]: Chapter 221
+                    - img [ref=e579]
+                  - time [ref=e581]: 7 days ago
+              - generic [ref=e582]:
+                - link "Chapter 218 28 days ago" [ref=e583] [cursor=pointer]:
+                  - /url: /series/i-ll-be-the-matriarch-in-this-life/chapter-218
+                  - generic [ref=e585]: Chapter 218
+                  - time [ref=e586]: 28 days ago
+                - link "Chapter 217 about 1 month ago" [ref=e587] [cursor=pointer]:
+                  - /url: /series/i-ll-be-the-matriarch-in-this-life/chapter-217
+                  - generic [ref=e589]: Chapter 217
+                  - time [ref=e590]: about 1 month ago
+        - figure [ref=e591]:
+          - link "The Chick Class Hunter is on a Filial Duty!":
+            - /url: /series/the-chick-class-hunter-is-on-a-filial-duty
+            - img "The Chick Class Hunter is on a Filial Duty!" [ref=e592] [cursor=pointer]
+          - generic [ref=e593]:
+            - link "The Chick Class Hunter is on a Filial Duty!" [ref=e594] [cursor=pointer]:
+              - /url: /series/the-chick-class-hunter-is-on-a-filial-duty
+            - generic [ref=e595]:
+              - generic [ref=e596]:
+                - link "Chapter 74 about 9 hours ago" [ref=e597] [cursor=pointer]:
+                  - /url: /series/the-chick-class-hunter-is-on-a-filial-duty/chapter-74
+                  - generic [ref=e598]:
+                    - generic [ref=e599]: Chapter 74
+                    - img [ref=e600]
+                  - time [ref=e602]: about 9 hours ago
+                - link "Chapter 73 7 days ago" [ref=e603] [cursor=pointer]:
+                  - /url: /series/the-chick-class-hunter-is-on-a-filial-duty/chapter-73
+                  - generic [ref=e604]:
+                    - generic [ref=e605]: Chapter 73
+                    - img [ref=e606]
+                  - time [ref=e608]: 7 days ago
+              - generic [ref=e609]:
+                - link "Chapter 70 28 days ago" [ref=e610] [cursor=pointer]:
+                  - /url: /series/the-chick-class-hunter-is-on-a-filial-duty/chapter-70
+                  - generic [ref=e612]: Chapter 70
+                  - time [ref=e613]: 28 days ago
+                - link "Chapter 69 about 1 month ago" [ref=e614] [cursor=pointer]:
+                  - /url: /series/the-chick-class-hunter-is-on-a-filial-duty/chapter-69
+                  - generic [ref=e616]: Chapter 69
+                  - time [ref=e617]: about 1 month ago
+        - figure [ref=e618]:
+          - link "Perfectly Terrible Example of a Curse Pinned" [ref=e619] [cursor=pointer]:
+            - /url: /series/perfectly-terrible-example-of-a-curse
+            - generic [ref=e620]:
+              - img "Perfectly Terrible Example of a Curse" [ref=e621]
+              - img [ref=e623]
+              - generic [ref=e625]:
+                - img [ref=e626]
+                - text: Pinned
+          - generic [ref=e628]:
+            - link "Perfectly Terrible Example of a Curse" [ref=e629] [cursor=pointer]:
+              - /url: /series/perfectly-terrible-example-of-a-curse
+            - generic [ref=e630]:
+              - generic [ref=e631]:
+                - link "Chapter 40 about 10 hours ago" [ref=e632] [cursor=pointer]:
+                  - /url: /series/perfectly-terrible-example-of-a-curse/chapter-40
+                  - generic [ref=e633]:
+                    - generic [ref=e634]: Chapter 40
+                    - img [ref=e635]
+                  - time [ref=e637]: about 10 hours ago
+                - link "Chapter 39 7 days ago" [ref=e638] [cursor=pointer]:
+                  - /url: /series/perfectly-terrible-example-of-a-curse/chapter-39
+                  - generic [ref=e639]:
+                    - generic [ref=e640]: Chapter 39
+                    - img [ref=e641]
+                  - time [ref=e643]: 7 days ago
+              - link "Chapter 35 about 1 month ago" [ref=e645] [cursor=pointer]:
+                - /url: /series/perfectly-terrible-example-of-a-curse/chapter-35
+                - generic [ref=e647]: Chapter 35
+                - time [ref=e648]: about 1 month ago
+        - figure [ref=e649]:
+          - link "Miss Pendleton Pinned" [ref=e650] [cursor=pointer]:
+            - /url: /series/miss-pendleton
+            - generic [ref=e651]:
+              - img "Miss Pendleton" [ref=e652]
+              - img [ref=e654]
+              - generic [ref=e656]:
+                - img [ref=e657]
+                - text: Pinned
+          - generic [ref=e659]:
+            - link "Miss Pendleton" [ref=e660] [cursor=pointer]:
+              - /url: /series/miss-pendleton
+            - generic [ref=e661]:
+              - generic [ref=e662]:
+                - link "Chapter 57 about 10 hours ago" [ref=e663] [cursor=pointer]:
+                  - /url: /series/miss-pendleton/chapter-57
+                  - generic [ref=e664]:
+                    - generic [ref=e665]: Chapter 57
+                    - img [ref=e666]
+                  - time [ref=e668]: about 10 hours ago
+                - link "Chapter 56 9 days ago" [ref=e669] [cursor=pointer]:
+                  - /url: /series/miss-pendleton/chapter-56
+                  - generic [ref=e670]:
+                    - generic [ref=e671]: Chapter 56
+                    - img [ref=e672]
+                  - time [ref=e674]: 9 days ago
+              - link "Chapter 52 9 days ago" [ref=e676] [cursor=pointer]:
+                - /url: /series/miss-pendleton/chapter-52
+                - generic [ref=e678]: Chapter 52
+                - time [ref=e679]: 9 days ago
+        - figure [ref=e680]:
+          - link "The Obsessive Male Leads Are Trying to Devour Me":
+            - /url: /series/the-obsessive-male-leads-are-trying-to-devour-me
+            - img "The Obsessive Male Leads Are Trying to Devour Me" [ref=e681] [cursor=pointer]
+          - generic [ref=e682]:
+            - link "The Obsessive Male Leads Are Trying to Devour Me" [ref=e683] [cursor=pointer]:
+              - /url: /series/the-obsessive-male-leads-are-trying-to-devour-me
+            - generic [ref=e684]:
+              - generic [ref=e685]:
+                - link "Chapter 23 about 10 hours ago" [ref=e686] [cursor=pointer]:
+                  - /url: /series/the-obsessive-male-leads-are-trying-to-devour-me/chapter-23
+                  - generic [ref=e687]:
+                    - generic [ref=e688]: Chapter 23
+                    - img [ref=e689]
+                  - time [ref=e691]: about 10 hours ago
+                - link "Chapter 22 7 days ago" [ref=e692] [cursor=pointer]:
+                  - /url: /series/the-obsessive-male-leads-are-trying-to-devour-me/chapter-22
+                  - generic [ref=e693]:
+                    - generic [ref=e694]: Chapter 22
+                    - img [ref=e695]
+                  - time [ref=e697]: 7 days ago
+              - link "Chapter 18 19 days ago" [ref=e699] [cursor=pointer]:
+                - /url: /series/the-obsessive-male-leads-are-trying-to-devour-me/chapter-18
+                - generic [ref=e701]: Chapter 18
+                - time [ref=e702]: 19 days ago
+        - figure [ref=e703]:
+          - link "I’m Being Raised by Villains":
+            - /url: /series/i-m-being-raised-by-villains
+            - img "I’m Being Raised by Villains" [ref=e704] [cursor=pointer]
+          - generic [ref=e705]:
+            - link "I’m Being Raised by Villains" [ref=e706] [cursor=pointer]:
+              - /url: /series/i-m-being-raised-by-villains
+            - generic [ref=e707]:
+              - generic [ref=e708]:
+                - link "Chapter 148 about 10 hours ago" [ref=e709] [cursor=pointer]:
+                  - /url: /series/i-m-being-raised-by-villains/chapter-148
+                  - generic [ref=e710]:
+                    - generic [ref=e711]: Chapter 148
+                    - img [ref=e712]
+                  - time [ref=e714]: about 10 hours ago
+                - link "Chapter 147 7 days ago" [ref=e715] [cursor=pointer]:
+                  - /url: /series/i-m-being-raised-by-villains/chapter-147
+                  - generic [ref=e716]:
+                    - generic [ref=e717]: Chapter 147
+                    - img [ref=e718]
+                  - time [ref=e720]: 7 days ago
+              - generic [ref=e721]:
+                - link "Chapter 146 14 days ago" [ref=e722] [cursor=pointer]:
+                  - /url: /series/i-m-being-raised-by-villains/chapter-146
+                  - generic [ref=e724]: Chapter 146
+                  - time [ref=e725]: 14 days ago
+                - link "Chapter 145 21 days ago" [ref=e726] [cursor=pointer]:
+                  - /url: /series/i-m-being-raised-by-villains/chapter-145
+                  - generic [ref=e728]: Chapter 145
+                  - time [ref=e729]: 21 days ago
+                - link "Chapter 144 28 days ago" [ref=e730] [cursor=pointer]:
+                  - /url: /series/i-m-being-raised-by-villains/chapter-144
+                  - generic [ref=e732]: Chapter 144
+                  - time [ref=e733]: 28 days ago
+        - figure [ref=e734]:
+          - link "The Duke’s Wife Obsession":
+            - /url: /series/the-duke-s-wife-obsession
+            - img "The Duke’s Wife Obsession" [ref=e735] [cursor=pointer]
+          - generic [ref=e736]:
+            - link "The Duke’s Wife Obsession" [ref=e737] [cursor=pointer]:
+              - /url: /series/the-duke-s-wife-obsession
+            - generic [ref=e738]:
+              - generic [ref=e739]:
+                - link "Chapter 71 about 10 hours ago" [ref=e740] [cursor=pointer]:
+                  - /url: /series/the-duke-s-wife-obsession/chapter-71
+                  - generic [ref=e741]:
+                    - generic [ref=e742]: Chapter 71
+                    - img [ref=e743]
+                  - time [ref=e745]: about 10 hours ago
+                - link "Chapter 70 7 days ago" [ref=e746] [cursor=pointer]:
+                  - /url: /series/the-duke-s-wife-obsession/chapter-70
+                  - generic [ref=e747]:
+                    - generic [ref=e748]: Chapter 70
+                    - img [ref=e749]
+                  - time [ref=e751]: 7 days ago
+              - generic [ref=e752]:
+                - link "Chapter 67 28 days ago" [ref=e753] [cursor=pointer]:
+                  - /url: /series/the-duke-s-wife-obsession/chapter-67
+                  - generic [ref=e755]: Chapter 67
+                  - time [ref=e756]: 28 days ago
+                - link "Chapter 66 about 1 month ago" [ref=e757] [cursor=pointer]:
+                  - /url: /series/the-duke-s-wife-obsession/chapter-66
+                  - generic [ref=e759]: Chapter 66
+                  - time [ref=e760]: about 1 month ago
+        - figure [ref=e761]:
+          - link "Black Killer Whale Baby":
+            - /url: /series/black-killer-whale-baby
+            - img "Black Killer Whale Baby" [ref=e762] [cursor=pointer]
+          - generic [ref=e763]:
+            - link "Black Killer Whale Baby" [ref=e764] [cursor=pointer]:
+              - /url: /series/black-killer-whale-baby
+            - generic [ref=e765]:
+              - generic [ref=e766]:
+                - link "Chapter 107 about 10 hours ago" [ref=e767] [cursor=pointer]:
+                  - /url: /series/black-killer-whale-baby/chapter-107
+                  - generic [ref=e768]:
+                    - generic [ref=e769]: Chapter 107
+                    - img [ref=e770]
+                  - time [ref=e772]: about 10 hours ago
+                - link "Chapter 106 7 days ago" [ref=e773] [cursor=pointer]:
+                  - /url: /series/black-killer-whale-baby/chapter-106
+                  - generic [ref=e774]:
+                    - generic [ref=e775]: Chapter 106
+                    - img [ref=e776]
+                  - time [ref=e778]: 7 days ago
+              - generic [ref=e779]:
+                - link "Chapter 105 14 days ago" [ref=e780] [cursor=pointer]:
+                  - /url: /series/black-killer-whale-baby/chapter-105
+                  - generic [ref=e782]: Chapter 105
+                  - time [ref=e783]: 14 days ago
+                - link "Chapter 104 21 days ago" [ref=e784] [cursor=pointer]:
+                  - /url: /series/black-killer-whale-baby/chapter-104
+                  - generic [ref=e786]: Chapter 104
+                  - time [ref=e787]: 21 days ago
+                - link "Chapter 103 28 days ago" [ref=e788] [cursor=pointer]:
+                  - /url: /series/black-killer-whale-baby/chapter-103
+                  - generic [ref=e790]: Chapter 103
+                  - time [ref=e791]: 28 days ago
+        - figure [ref=e792]:
+          - link "High Class Society":
+            - /url: /series/high-class-society
+            - img "High Class Society" [ref=e793] [cursor=pointer]
+          - generic [ref=e794]:
+            - link "High Class Society" [ref=e795] [cursor=pointer]:
+              - /url: /series/high-class-society
+            - generic [ref=e796]:
+              - generic [ref=e797]:
+                - link "Chapter 84 about 11 hours ago" [ref=e798] [cursor=pointer]:
+                  - /url: /series/high-class-society/chapter-84
+                  - generic [ref=e799]:
+                    - generic [ref=e800]: Chapter 84
+                    - img [ref=e801]
+                  - time [ref=e803]: about 11 hours ago
+                - link "Chapter 83 7 days ago" [ref=e804] [cursor=pointer]:
+                  - /url: /series/high-class-society/chapter-83
+                  - generic [ref=e805]:
+                    - generic [ref=e806]: Chapter 83
+                    - img [ref=e807]
+                  - time [ref=e809]: 7 days ago
+              - generic [ref=e810]:
+                - link "Chapter 81 21 days ago" [ref=e811] [cursor=pointer]:
+                  - /url: /series/high-class-society/chapter-81
+                  - generic [ref=e813]: Chapter 81
+                  - time [ref=e814]: 21 days ago
+                - link "Chapter 80 28 days ago" [ref=e815] [cursor=pointer]:
+                  - /url: /series/high-class-society/chapter-80
+                  - generic [ref=e817]: Chapter 80
+                  - time [ref=e818]: 28 days ago
+                - link "Chapter 79 about 1 month ago" [ref=e819] [cursor=pointer]:
+                  - /url: /series/high-class-society/chapter-79
+                  - generic [ref=e821]: Chapter 79
+                  - time [ref=e822]: about 1 month ago
+        - figure [ref=e823]:
+          - link "The Flower Who Bears The Sword":
+            - /url: /series/the-flower-who-bears-the-sword
+            - img "The Flower Who Bears The Sword" [ref=e824] [cursor=pointer]
+          - generic [ref=e825]:
+            - link "The Flower Who Bears The Sword" [ref=e826] [cursor=pointer]:
+              - /url: /series/the-flower-who-bears-the-sword
+            - generic [ref=e827]:
+              - generic [ref=e828]:
+                - link "Chapter 56 about 10 hours ago" [ref=e829] [cursor=pointer]:
+                  - /url: /series/the-flower-who-bears-the-sword/chapter-56
+                  - generic [ref=e830]:
+                    - generic [ref=e831]: Chapter 56
+                    - img [ref=e832]
+                  - time [ref=e834]: about 10 hours ago
+                - link "Chapter 55 7 days ago" [ref=e835] [cursor=pointer]:
+                  - /url: /series/the-flower-who-bears-the-sword/chapter-55
+                  - generic [ref=e836]:
+                    - generic [ref=e837]: Chapter 55
+                    - img [ref=e838]
+                  - time [ref=e840]: 7 days ago
+              - generic [ref=e841]:
+                - link "Chapter 53 about 1 month ago" [ref=e842] [cursor=pointer]:
+                  - /url: /series/the-flower-who-bears-the-sword/chapter-53
+                  - generic [ref=e844]: Chapter 53
+                  - time [ref=e845]: about 1 month ago
+                - link "Chapter 52 7 days ago" [ref=e846] [cursor=pointer]:
+                  - /url: /series/the-flower-who-bears-the-sword/chapter-52
+                  - generic [ref=e848]: Chapter 52
+                  - time [ref=e849]: 7 days ago
+                - link "Chapter 51 about 1 month ago" [ref=e850] [cursor=pointer]:
+                  - /url: /series/the-flower-who-bears-the-sword/chapter-51
+                  - generic [ref=e852]: Chapter 51
+                  - time [ref=e853]: about 1 month ago
+        - figure [ref=e854]:
+          - link "Unbeknownst to Me, I am Secretly Dating the Emperor Pinned" [ref=e855] [cursor=pointer]:
+            - /url: /series/unbeknownst-to-me-i-am-secretly-dating-the-emperor
+            - generic [ref=e856]:
+              - img "Unbeknownst to Me, I am Secretly Dating the Emperor" [ref=e857]
+              - generic [ref=e858]:
+                - img [ref=e859]
+                - text: Pinned
+          - generic [ref=e861]:
+            - link "Unbeknownst to Me, I am Secretly Dating the Emperor" [ref=e862] [cursor=pointer]:
+              - /url: /series/unbeknownst-to-me-i-am-secretly-dating-the-emperor
+            - generic [ref=e863]:
+              - generic [ref=e864]:
+                - link "Chapter 22 about 10 hours ago" [ref=e865] [cursor=pointer]:
+                  - /url: /series/unbeknownst-to-me-i-am-secretly-dating-the-emperor/chapter-22
+                  - generic [ref=e866]:
+                    - generic [ref=e867]: Chapter 22
+                    - img [ref=e868]
+                  - time [ref=e870]: about 10 hours ago
+                - link "Chapter 21 7 days ago" [ref=e871] [cursor=pointer]:
+                  - /url: /series/unbeknownst-to-me-i-am-secretly-dating-the-emperor/chapter-21
+                  - generic [ref=e872]:
+                    - generic [ref=e873]: Chapter 21
+                    - img [ref=e874]
+                  - time [ref=e876]: 7 days ago
+              - link "Chapter 17 14 days ago" [ref=e878] [cursor=pointer]:
+                - /url: /series/unbeknownst-to-me-i-am-secretly-dating-the-emperor/chapter-17
+                - generic [ref=e880]: Chapter 17
+                - time [ref=e881]: 14 days ago
+        - figure [ref=e882]:
+          - link "I’m a Terminally Ill Princess With No Tomorrow":
+            - /url: /series/i'm-a-terminally-ill-princess-with-no-tomorrow
+            - img "I’m a Terminally Ill Princess With No Tomorrow" [ref=e883] [cursor=pointer]
+          - generic [ref=e884]:
+            - link "I’m a Terminally Ill Princess With No Tomorrow" [ref=e885] [cursor=pointer]:
+              - /url: /series/i'm-a-terminally-ill-princess-with-no-tomorrow
+            - generic [ref=e887]:
+              - link "Chapter 23 about 10 hours ago" [ref=e888] [cursor=pointer]:
+                - /url: /series/i'm-a-terminally-ill-princess-with-no-tomorrow/chapter-23
+                - generic [ref=e889]:
+                  - generic [ref=e890]: Chapter 23
+                  - img [ref=e891]
+                - time [ref=e893]: about 10 hours ago
+              - link "Chapter 22 7 days ago" [ref=e894] [cursor=pointer]:
+                - /url: /series/i'm-a-terminally-ill-princess-with-no-tomorrow/chapter-22
+                - generic [ref=e895]:
+                  - generic [ref=e896]: Chapter 22
+                  - img [ref=e897]
+                - time [ref=e899]: 7 days ago
+        - figure [ref=e900]:
+          - link "The Villain’s Daughter Plans to Run Away":
+            - /url: /series/the-villain-s-daughter-plans-to-run-away
+            - img "The Villain’s Daughter Plans to Run Away" [ref=e901] [cursor=pointer]
+          - generic [ref=e902]:
+            - link "The Villain’s Daughter Plans to Run Away" [ref=e903] [cursor=pointer]:
+              - /url: /series/the-villain-s-daughter-plans-to-run-away
+            - generic [ref=e904]:
+              - generic [ref=e905]:
+                - link "Chapter 94 about 11 hours ago" [ref=e906] [cursor=pointer]:
+                  - /url: /series/the-villain-s-daughter-plans-to-run-away/chapter-94
+                  - generic [ref=e907]:
+                    - generic [ref=e908]: Chapter 94
+                    - img [ref=e909]
+                  - time [ref=e911]: about 11 hours ago
+                - link "Chapter 93 7 days ago" [ref=e912] [cursor=pointer]:
+                  - /url: /series/the-villain-s-daughter-plans-to-run-away/chapter-93
+                  - generic [ref=e913]:
+                    - generic [ref=e914]: Chapter 93
+                    - img [ref=e915]
+                  - time [ref=e917]: 7 days ago
+              - link "Chapter 89 about 1 month ago" [ref=e919] [cursor=pointer]:
+                - /url: /series/the-villain-s-daughter-plans-to-run-away/chapter-89
+                - generic [ref=e921]: Chapter 89
+                - time [ref=e922]: about 1 month ago
+        - figure [ref=e923]:
+          - link "I Stole the Trash Crown Prince’s First Night Pinned" [ref=e924] [cursor=pointer]:
+            - /url: /series/i-stole-the-trash-crown-prince's-first-night
+            - generic [ref=e925]:
+              - img "I Stole the Trash Crown Prince’s First Night" [ref=e926]
+              - generic [ref=e927]:
+                - img [ref=e928]
+                - text: Pinned
+          - generic [ref=e930]:
+            - link "I Stole the Trash Crown Prince’s First Night" [ref=e931] [cursor=pointer]:
+              - /url: /series/i-stole-the-trash-crown-prince's-first-night
+            - generic [ref=e932]:
+              - generic [ref=e933]:
+                - link "Chapter 24 about 11 hours ago" [ref=e934] [cursor=pointer]:
+                  - /url: /series/i-stole-the-trash-crown-prince's-first-night/chapter-24
+                  - generic [ref=e935]:
+                    - generic [ref=e936]: Chapter 24
+                    - img [ref=e937]
+                  - time [ref=e939]: about 11 hours ago
+                - link "Chapter 23 7 days ago" [ref=e940] [cursor=pointer]:
+                  - /url: /series/i-stole-the-trash-crown-prince's-first-night/chapter-23
+                  - generic [ref=e941]:
+                    - generic [ref=e942]: Chapter 23
+                    - img [ref=e943]
+                  - time [ref=e945]: 7 days ago
+              - generic [ref=e946]:
+                - link "Chapter 20 28 days ago" [ref=e947] [cursor=pointer]:
+                  - /url: /series/i-stole-the-trash-crown-prince's-first-night/chapter-20
+                  - generic [ref=e949]: Chapter 20
+                  - time [ref=e950]: 28 days ago
+                - link "Chapter 19 28 days ago" [ref=e951] [cursor=pointer]:
+                  - /url: /series/i-stole-the-trash-crown-prince's-first-night/chapter-19
+                  - generic [ref=e953]: Chapter 19
+                  - time [ref=e954]: 28 days ago
+      - navigation "Pagination" [ref=e955]:
+        - navigation "Pagination" [ref=e956]:
+          - generic [ref=e957]:
+            - button "First page" [disabled] [ref=e958]:
+              - img [ref=e959]
+            - button "Previous page" [disabled] [ref=e962]:
+              - img [ref=e963]
+            - list [ref=e965]:
+              - listitem [ref=e966]:
+                - button "Page 1" [ref=e967]: "1"
+              - listitem [ref=e968]:
+                - button "Page 2" [ref=e969]: "2"
+              - listitem [ref=e970]:
+                - button "Page 3" [ref=e971]: "3"
+              - listitem [ref=e972]:
+                - button "Page 4" [ref=e973]: "4"
+              - listitem [ref=e974]:
+                - button "Page 5" [ref=e975]: "5"
+              - listitem [ref=e976]:
+                - button "Jump to page" [ref=e977]: …
+              - listitem [ref=e978]:
+                - button "Page 26" [ref=e979]: "26"
+            - button "Next page" [ref=e980]:
+              - img [ref=e981]
+            - button "Last page" [ref=e983]:
+              - img [ref=e984]
+          - generic [ref=e987]: Page 1 of 26
+  - contentinfo [ref=e989]:
+    - generic [ref=e990]:
+      - link "logoMagus Manga" [ref=e992] [cursor=pointer]:
+        - /url: /
+        - img "logo" [ref=e993]
+        - text: Magus Manga
+      - paragraph [ref=e995]: "Magus Manga : Read the latest Korean Manhwa translated into English for free on Magus Manga! Daily updates and high quality."
+      - list [ref=e996]:
+        - listitem [ref=e997]:
+          - link "Privacy Policy" [ref=e998] [cursor=pointer]:
+            - /url: /privacy-policy
+        - listitem [ref=e999]:
+          - link "DMCA" [ref=e1000] [cursor=pointer]:
+            - /url: /dmca-policy
+        - listitem [ref=e1001]:
+          - link "Discord" [ref=e1002] [cursor=pointer]:
+            - /url: https://discord.gg/JfGD9WyKgN
+      - separator [ref=e1003]
+      - generic [ref=e1005]:
+        - text: © 2026 All Rights Reserved
+        - text: v2.0.0
+  - region "Notifications alt+T"
+  - button "Scroll to top" [ref=e1007]:
+    - img [ref=e1008]

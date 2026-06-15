@@ -20,7 +20,7 @@ class PuppeteerCluster {
     private instances: PuppeteerContainer[] = []
     private config: PuppeteerClusterConfig = {
         max_instances: 5,
-        headless: false,
+        headless: true,
     }
 
     private async create_instance(): Promise<PuppeteerContainer> {
