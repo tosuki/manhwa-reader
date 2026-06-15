@@ -1,0 +1,871 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - link "Asura Scans Home" [ref=e7] [cursor=pointer]:
+            - /url: /
+            - img "Asura Scans" [ref=e8]
+          - navigation [ref=e9]:
+            - link "Home" [ref=e10] [cursor=pointer]:
+              - /url: /
+              - generic [ref=e11]: Home
+            - link "Bookmarks" [ref=e12] [cursor=pointer]:
+              - /url: /bookmarks
+              - generic [ref=e13]: Bookmarks
+            - link "Browse" [ref=e14] [cursor=pointer]:
+              - /url: /browse
+              - generic [ref=e15]: Browse
+            - button "Resources" [ref=e17] [cursor=pointer]:
+              - text: Resources
+              - img [ref=e18]
+        - generic [ref=e24]:
+          - img [ref=e25]
+          - textbox [ref=e27]:
+            - /placeholder: Search...
+    - main [ref=e34]:
+      - generic [ref=e35]:
+        - generic [ref=e36]:
+          - img "Reaper of the Drifting Moon"
+        - generic [ref=e39]:
+          - generic [ref=e40]:
+            - generic [ref=e41]:
+              - generic [ref=e42] [cursor=pointer]:
+                - img "Reaper of the Drifting Moon" [ref=e44]
+                - img [ref=e48]
+              - button "Rating" [ref=e53] [cursor=pointer]:
+                - img [ref=e54]
+                - generic [ref=e56]: Rating
+              - generic [ref=e58]:
+                - generic [ref=e59]:
+                  - generic [ref=e60]:
+                    - generic [ref=e61]:
+                      - img [ref=e62]
+                      - generic [ref=e64]: "9.6"
+                    - generic [ref=e65]: Rating
+                  - generic [ref=e67]:
+                    - generic [ref=e68]:
+                      - img [ref=e69]
+                      - generic [ref=e71]: "136"
+                    - generic [ref=e72]: Chapters
+                  - generic [ref=e74]:
+                    - generic [ref=e75]:
+                      - img [ref=e76]
+                      - generic [ref=e78]: 41.3K
+                    - generic [ref=e79]: Bookmarks
+                - generic [ref=e80]:
+                  - generic [ref=e81]:
+                    - generic [ref=e82]: Status
+                    - generic [ref=e85]: hiatus
+                  - generic [ref=e86]:
+                    - generic [ref=e87]: Type
+                    - generic [ref=e90]: manhwa
+                - generic [ref=e91]:
+                  - generic [ref=e92]:
+                    - generic [ref=e93]:
+                      - img [ref=e94]
+                      - generic [ref=e96]: Author
+                    - link "Mogin" [ref=e97] [cursor=pointer]:
+                      - /url: /browse?author=Mogin
+                  - generic [ref=e98]:
+                    - generic [ref=e99]:
+                      - img [ref=e100]
+                      - generic [ref=e102]: Artist
+                    - link "Redice Studio" [ref=e103] [cursor=pointer]:
+                      - /url: /browse?artist=Redice%20Studio
+              - generic [ref=e104]:
+                - link "Action" [ref=e105] [cursor=pointer]:
+                  - /url: /browse?genres=action
+                - link "Fantasy" [ref=e106] [cursor=pointer]:
+                  - /url: /browse?genres=fantasy
+                - link "Genius MC" [ref=e107] [cursor=pointer]:
+                  - /url: /browse?genres=genius-mc
+                - link "Murim" [ref=e108] [cursor=pointer]:
+                  - /url: /browse?genres=murim
+            - generic [ref=e109]:
+              - article [ref=e110]:
+                - heading "Reaper of the Drifting Moon" [level=1] [ref=e111]
+                - paragraph [ref=e113]: Tử Thần Phiêu Nguyệt • La Faucheuse de la lune errante • Ceifador da Lua Cheia • Death God of the Drifting Moon • Sasinpyowol • فرشته مرگ ماه سرگردان • ملك الموت للقمر المنجرف • 死神漂月〜暗闇からの刺客〜 • La Parca De La Muerte Lunar • The Reaper (INKYO) • Жнець Блукаючого Мiсяця • 死神漂月 • მოძრავი მთვარის მომკელი • 사신표월 • Grim Reaper's Floating Moon
+                - generic [ref=e114]:
+                  - paragraph [ref=e116] [cursor=pointer]: He's in the deepest part of the Jianghu. Keep your eyes wide open if you do not wish to get dragged into the abyss.
+                  - button "Show more" [ref=e118] [cursor=pointer]:
+                    - generic [ref=e119]: Show more
+                    - img [ref=e120]
+              - generic [ref=e122]:
+                - button "Bookmark" [ref=e124] [cursor=pointer]:
+                  - img [ref=e125]
+                  - generic [ref=e127]: Bookmark
+                - link "First Chapter" [ref=e128] [cursor=pointer]:
+                  - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/0
+                  - img [ref=e129]
+                  - generic [ref=e132]: First Chapter
+                - button "Download Offline Premium" [ref=e133] [cursor=pointer]:
+                  - img [ref=e134]
+                  - generic [ref=e136]: Download Offline
+                  - generic [ref=e137]: Premium
+              - generic [ref=e140]:
+                - generic [ref=e141]:
+                  - generic [ref=e142]:
+                    - heading "136 Chapters" [level=2] [ref=e143]
+                    - button "Newest" [ref=e144] [cursor=pointer]:
+                      - img [ref=e145]
+                      - generic [ref=e147]: Newest
+                  - generic [ref=e148]:
+                    - textbox "Search chapters..." [ref=e149]
+                    - img [ref=e150]
+                - generic [ref=e153]:
+                  - 'link "Chapter 135 {S3 END} Apr 19, 2026" [ref=e154] [cursor=pointer]':
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/135
+                    - generic [ref=e156]:
+                      - generic [ref=e158]: Chapter 135
+                      - generic [ref=e159]: "{S3 END}"
+                    - generic [ref=e160]: Apr 19, 2026
+                  - link "Chapter 134 Apr 11, 2026" [ref=e161] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/134
+                    - generic [ref=e165]: Chapter 134
+                    - generic [ref=e166]: Apr 11, 2026
+                  - link "Chapter 133 Apr 8, 2026" [ref=e167] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/133
+                    - generic [ref=e171]: Chapter 133
+                    - generic [ref=e172]: Apr 8, 2026
+                  - link "Chapter 132 Mar 28, 2026" [ref=e173] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/132
+                    - generic [ref=e177]: Chapter 132
+                    - generic [ref=e178]: Mar 28, 2026
+                  - link "Chapter 131 Mar 21, 2026" [ref=e179] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/131
+                    - generic [ref=e183]: Chapter 131
+                    - generic [ref=e184]: Mar 21, 2026
+                  - link "Chapter 130 Mar 17, 2026" [ref=e185] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/130
+                    - generic [ref=e189]: Chapter 130
+                    - generic [ref=e190]: Mar 17, 2026
+                  - link "Chapter 129 Mar 9, 2026" [ref=e191] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/129
+                    - generic [ref=e195]: Chapter 129
+                    - generic [ref=e196]: Mar 9, 2026
+                  - link "Chapter 128 Feb 28, 2026" [ref=e197] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/128
+                    - generic [ref=e201]: Chapter 128
+                    - generic [ref=e202]: Feb 28, 2026
+                  - link "Chapter 127 Feb 22, 2026" [ref=e203] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/127
+                    - generic [ref=e207]: Chapter 127
+                    - generic [ref=e208]: Feb 22, 2026
+                  - link "Chapter 126 Feb 14, 2026" [ref=e209] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/126
+                    - generic [ref=e213]: Chapter 126
+                    - generic [ref=e214]: Feb 14, 2026
+                  - link "Chapter 125 Feb 12, 2026" [ref=e215] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/125
+                    - generic [ref=e219]: Chapter 125
+                    - generic [ref=e220]: Feb 12, 2026
+                  - link "Chapter 124 Feb 1, 2026" [ref=e221] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/124
+                    - generic [ref=e225]: Chapter 124
+                    - generic [ref=e226]: Feb 1, 2026
+                  - link "Chapter 123 Jan 28, 2026" [ref=e227] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/123
+                    - generic [ref=e231]: Chapter 123
+                    - generic [ref=e232]: Jan 28, 2026
+                  - link "Chapter 122 Jan 18, 2026" [ref=e233] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/122
+                    - generic [ref=e237]: Chapter 122
+                    - generic [ref=e238]: Jan 18, 2026
+                  - link "Chapter 121 Jan 10, 2026" [ref=e239] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/121
+                    - generic [ref=e243]: Chapter 121
+                    - generic [ref=e244]: Jan 10, 2026
+                  - link "Chapter 120 Jan 5, 2026" [ref=e245] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/120
+                    - generic [ref=e249]: Chapter 120
+                    - generic [ref=e250]: Jan 5, 2026
+                  - link "Chapter 119 Dec 29, 2025" [ref=e251] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/119
+                    - generic [ref=e255]: Chapter 119
+                    - generic [ref=e256]: Dec 29, 2025
+                  - link "Chapter 118 Dec 22, 2025" [ref=e257] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/118
+                    - generic [ref=e261]: Chapter 118
+                    - generic [ref=e262]: Dec 22, 2025
+                  - link "Chapter 117 Dec 14, 2025" [ref=e263] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/117
+                    - generic [ref=e267]: Chapter 117
+                    - generic [ref=e268]: Dec 14, 2025
+                  - link "Chapter 116 Dec 11, 2025" [ref=e269] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/116
+                    - generic [ref=e273]: Chapter 116
+                    - generic [ref=e274]: Dec 11, 2025
+                  - link "Chapter 115 Dec 2, 2025" [ref=e275] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/115
+                    - generic [ref=e279]: Chapter 115
+                    - generic [ref=e280]: Dec 2, 2025
+                  - link "Chapter 114 Nov 25, 2025" [ref=e281] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/114
+                    - generic [ref=e285]: Chapter 114
+                    - generic [ref=e286]: Nov 25, 2025
+                  - link "Chapter 113 Nov 18, 2025" [ref=e287] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/113
+                    - generic [ref=e291]: Chapter 113
+                    - generic [ref=e292]: Nov 18, 2025
+                  - link "Chapter 112 Nov 12, 2025" [ref=e293] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/112
+                    - generic [ref=e297]: Chapter 112
+                    - generic [ref=e298]: Nov 12, 2025
+                  - link "Chapter 111 Nov 5, 2025" [ref=e299] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/111
+                    - generic [ref=e303]: Chapter 111
+                    - generic [ref=e304]: Nov 5, 2025
+                  - link "Chapter 110 Oct 27, 2025" [ref=e305] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/110
+                    - generic [ref=e309]: Chapter 110
+                    - generic [ref=e310]: Oct 27, 2025
+                  - link "Chapter 109 Oct 22, 2025" [ref=e311] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/109
+                    - generic [ref=e315]: Chapter 109
+                    - generic [ref=e316]: Oct 22, 2025
+                  - link "Chapter 108 Oct 12, 2025" [ref=e317] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/108
+                    - generic [ref=e321]: Chapter 108
+                    - generic [ref=e322]: Oct 12, 2025
+                  - link "Chapter 107 Oct 8, 2025" [ref=e323] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/107
+                    - generic [ref=e327]: Chapter 107
+                    - generic [ref=e328]: Oct 8, 2025
+                  - link "Chapter 106 Sep 27, 2025" [ref=e329] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/106
+                    - generic [ref=e333]: Chapter 106
+                    - generic [ref=e334]: Sep 27, 2025
+                  - link "Chapter 105 Sep 20, 2025" [ref=e335] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/105
+                    - generic [ref=e339]: Chapter 105
+                    - generic [ref=e340]: Sep 20, 2025
+                  - link "Chapter 104 Sep 16, 2025" [ref=e341] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/104
+                    - generic [ref=e345]: Chapter 104
+                    - generic [ref=e346]: Sep 16, 2025
+                  - link "Chapter 103 Sep 10, 2025" [ref=e347] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/103
+                    - generic [ref=e351]: Chapter 103
+                    - generic [ref=e352]: Sep 10, 2025
+                  - link "Chapter 102 Sep 1, 2025" [ref=e353] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/102
+                    - generic [ref=e357]: Chapter 102
+                    - generic [ref=e358]: Sep 1, 2025
+                  - link "Chapter 101 Aug 29, 2025" [ref=e359] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/101
+                    - generic [ref=e363]: Chapter 101
+                    - generic [ref=e364]: Aug 29, 2025
+                  - link "Chapter 100 Aug 19, 2025" [ref=e365] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/100
+                    - generic [ref=e369]: Chapter 100
+                    - generic [ref=e370]: Aug 19, 2025
+                  - link "Chapter 99 Aug 12, 2025" [ref=e371] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/99
+                    - generic [ref=e375]: Chapter 99
+                    - generic [ref=e376]: Aug 12, 2025
+                  - link "Chapter 98 Aug 4, 2025" [ref=e377] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/98
+                    - generic [ref=e381]: Chapter 98
+                    - generic [ref=e382]: Aug 4, 2025
+                  - link "Chapter 97 Jul 30, 2025" [ref=e383] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/97
+                    - generic [ref=e387]: Chapter 97
+                    - generic [ref=e388]: Jul 30, 2025
+                  - link "Chapter 96 Jul 18, 2025" [ref=e389] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/96
+                    - generic [ref=e393]: Chapter 96
+                    - generic [ref=e394]: Jul 18, 2025
+                  - 'link "Chapter 95 {S3 Start} Jul 18, 2025" [ref=e395] [cursor=pointer]':
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/95
+                    - generic [ref=e397]:
+                      - generic [ref=e399]: Chapter 95
+                      - generic [ref=e400]: "{S3 Start}"
+                    - generic [ref=e401]: Jul 18, 2025
+                  - 'link "Chapter 94 {S2 END} Jul 10, 2024" [ref=e402] [cursor=pointer]':
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/94
+                    - generic [ref=e404]:
+                      - generic [ref=e406]: Chapter 94
+                      - generic [ref=e407]: "{S2 END}"
+                    - generic [ref=e408]: Jul 10, 2024
+                  - link "Chapter 93 Jun 29, 2024" [ref=e409] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/93
+                    - generic [ref=e413]: Chapter 93
+                    - generic [ref=e414]: Jun 29, 2024
+                  - link "Chapter 92 Jun 25, 2024" [ref=e415] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/92
+                    - generic [ref=e419]: Chapter 92
+                    - generic [ref=e420]: Jun 25, 2024
+                  - link "Chapter 91 Jun 15, 2024" [ref=e421] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/91
+                    - generic [ref=e425]: Chapter 91
+                    - generic [ref=e426]: Jun 15, 2024
+                  - link "Chapter 90 Jun 15, 2024" [ref=e427] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/90
+                    - generic [ref=e431]: Chapter 90
+                    - generic [ref=e432]: Jun 15, 2024
+                  - link "Chapter 89 Jun 12, 2024" [ref=e433] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/89
+                    - generic [ref=e437]: Chapter 89
+                    - generic [ref=e438]: Jun 12, 2024
+                  - link "Chapter 88 May 29, 2024" [ref=e439] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/88
+                    - generic [ref=e443]: Chapter 88
+                    - generic [ref=e444]: May 29, 2024
+                  - link "Chapter 87 May 15, 2024" [ref=e445] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/87
+                    - generic [ref=e449]: Chapter 87
+                    - generic [ref=e450]: May 15, 2024
+                  - link "Chapter 86 May 6, 2024" [ref=e451] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/86
+                    - generic [ref=e455]: Chapter 86
+                    - generic [ref=e456]: May 6, 2024
+                  - link "Chapter 85 Apr 28, 2024" [ref=e457] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/85
+                    - generic [ref=e461]: Chapter 85
+                    - generic [ref=e462]: Apr 28, 2024
+                  - link "Chapter 84 Apr 19, 2024" [ref=e463] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/84
+                    - generic [ref=e467]: Chapter 84
+                    - generic [ref=e468]: Apr 19, 2024
+                  - link "Chapter 83 Apr 11, 2024" [ref=e469] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/83
+                    - generic [ref=e473]: Chapter 83
+                    - generic [ref=e474]: Apr 11, 2024
+                  - link "Chapter 82 Apr 4, 2024" [ref=e475] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/82
+                    - generic [ref=e479]: Chapter 82
+                    - generic [ref=e480]: Apr 4, 2024
+                  - link "Chapter 81 Mar 28, 2024" [ref=e481] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/81
+                    - generic [ref=e485]: Chapter 81
+                    - generic [ref=e486]: Mar 28, 2024
+                  - link "Chapter 80 Mar 21, 2024" [ref=e487] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/80
+                    - generic [ref=e491]: Chapter 80
+                    - generic [ref=e492]: Mar 21, 2024
+                  - link "Chapter 79 Mar 14, 2024" [ref=e493] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/79
+                    - generic [ref=e497]: Chapter 79
+                    - generic [ref=e498]: Mar 14, 2024
+                  - link "Chapter 78 Mar 8, 2024" [ref=e499] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/78
+                    - generic [ref=e503]: Chapter 78
+                    - generic [ref=e504]: Mar 8, 2024
+                  - link "Chapter 77 Mar 1, 2024" [ref=e505] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/77
+                    - generic [ref=e509]: Chapter 77
+                    - generic [ref=e510]: Mar 1, 2024
+                  - link "Chapter 76 Feb 22, 2024" [ref=e511] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/76
+                    - generic [ref=e515]: Chapter 76
+                    - generic [ref=e516]: Feb 22, 2024
+                  - link "Chapter 75 Feb 16, 2024" [ref=e517] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/75
+                    - generic [ref=e521]: Chapter 75
+                    - generic [ref=e522]: Feb 16, 2024
+                  - link "Chapter 74 Feb 8, 2024" [ref=e523] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/74
+                    - generic [ref=e527]: Chapter 74
+                    - generic [ref=e528]: Feb 8, 2024
+                  - link "Chapter 73 Feb 1, 2024" [ref=e529] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/73
+                    - generic [ref=e533]: Chapter 73
+                    - generic [ref=e534]: Feb 1, 2024
+                  - link "Chapter 72 Jan 25, 2024" [ref=e535] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/72
+                    - generic [ref=e539]: Chapter 72
+                    - generic [ref=e540]: Jan 25, 2024
+                  - link "Chapter 71 Jan 20, 2024" [ref=e541] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/71
+                    - generic [ref=e545]: Chapter 71
+                    - generic [ref=e546]: Jan 20, 2024
+                  - link "Chapter 70 Jan 11, 2024" [ref=e547] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/70
+                    - generic [ref=e551]: Chapter 70
+                    - generic [ref=e552]: Jan 11, 2024
+                  - link "Chapter 69 Jan 3, 2024" [ref=e553] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/69
+                    - generic [ref=e557]: Chapter 69
+                    - generic [ref=e558]: Jan 3, 2024
+                  - link "Chapter 68 Dec 27, 2023" [ref=e559] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/68
+                    - generic [ref=e563]: Chapter 68
+                    - generic [ref=e564]: Dec 27, 2023
+                  - link "Chapter 67 Dec 23, 2023" [ref=e565] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/67
+                    - generic [ref=e569]: Chapter 67
+                    - generic [ref=e570]: Dec 23, 2023
+                  - link "Chapter 66 Dec 13, 2023" [ref=e571] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/66
+                    - generic [ref=e575]: Chapter 66
+                    - generic [ref=e576]: Dec 13, 2023
+                  - link "Chapter 65 Dec 7, 2023" [ref=e577] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/65
+                    - generic [ref=e581]: Chapter 65
+                    - generic [ref=e582]: Dec 7, 2023
+                  - link "Chapter 64 Nov 29, 2023" [ref=e583] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/64
+                    - generic [ref=e587]: Chapter 64
+                    - generic [ref=e588]: Nov 29, 2023
+                  - link "Chapter 63 Nov 22, 2023" [ref=e589] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/63
+                    - generic [ref=e593]: Chapter 63
+                    - generic [ref=e594]: Nov 22, 2023
+                  - link "Chapter 62 Nov 15, 2023" [ref=e595] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/62
+                    - generic [ref=e599]: Chapter 62
+                    - generic [ref=e600]: Nov 15, 2023
+                  - link "Chapter 61 Nov 9, 2023" [ref=e601] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/61
+                    - generic [ref=e605]: Chapter 61
+                    - generic [ref=e606]: Nov 9, 2023
+                  - link "Chapter 60 Nov 1, 2023" [ref=e607] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/60
+                    - generic [ref=e611]: Chapter 60
+                    - generic [ref=e612]: Nov 1, 2023
+                  - link "Chapter 59 Oct 25, 2023" [ref=e613] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/59
+                    - generic [ref=e617]: Chapter 59
+                    - generic [ref=e618]: Oct 25, 2023
+                  - link "Chapter 58 Oct 18, 2023" [ref=e619] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/58
+                    - generic [ref=e623]: Chapter 58
+                    - generic [ref=e624]: Oct 18, 2023
+                  - link "Chapter 57 Oct 12, 2023" [ref=e625] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/57
+                    - generic [ref=e629]: Chapter 57
+                    - generic [ref=e630]: Oct 12, 2023
+                  - link "Chapter 56 Oct 11, 2023" [ref=e631] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/56
+                    - generic [ref=e635]: Chapter 56
+                    - generic [ref=e636]: Oct 11, 2023
+                  - link "Chapter 55 Mar 22, 2023" [ref=e637] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/55
+                    - generic [ref=e641]: Chapter 55
+                    - generic [ref=e642]: Mar 22, 2023
+                  - link "Chapter 54 Mar 15, 2023" [ref=e643] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/54
+                    - generic [ref=e647]: Chapter 54
+                    - generic [ref=e648]: Mar 15, 2023
+                  - link "Chapter 53 Mar 8, 2023" [ref=e649] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/53
+                    - generic [ref=e653]: Chapter 53
+                    - generic [ref=e654]: Mar 8, 2023
+                  - link "Chapter 52 Mar 1, 2023" [ref=e655] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/52
+                    - generic [ref=e659]: Chapter 52
+                    - generic [ref=e660]: Mar 1, 2023
+                  - link "Chapter 51 Feb 22, 2023" [ref=e661] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/51
+                    - generic [ref=e665]: Chapter 51
+                    - generic [ref=e666]: Feb 22, 2023
+                  - link "Chapter 50 Feb 15, 2023" [ref=e667] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/50
+                    - generic [ref=e671]: Chapter 50
+                    - generic [ref=e672]: Feb 15, 2023
+                  - link "Chapter 49 Feb 8, 2023" [ref=e673] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/49
+                    - generic [ref=e677]: Chapter 49
+                    - generic [ref=e678]: Feb 8, 2023
+                  - link "Chapter 48 Feb 1, 2023" [ref=e679] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/48
+                    - generic [ref=e683]: Chapter 48
+                    - generic [ref=e684]: Feb 1, 2023
+                  - link "Chapter 47 Jan 18, 2023" [ref=e685] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/47
+                    - generic [ref=e689]: Chapter 47
+                    - generic [ref=e690]: Jan 18, 2023
+                  - link "Chapter 46 Jan 11, 2023" [ref=e691] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/46
+                    - generic [ref=e695]: Chapter 46
+                    - generic [ref=e696]: Jan 11, 2023
+                  - link "Chapter 45 Jan 4, 2023" [ref=e697] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/45
+                    - generic [ref=e701]: Chapter 45
+                    - generic [ref=e702]: Jan 4, 2023
+                  - link "Chapter 44 Dec 29, 2022" [ref=e703] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/44
+                    - generic [ref=e707]: Chapter 44
+                    - generic [ref=e708]: Dec 29, 2022
+                  - link "Chapter 43 Dec 21, 2022" [ref=e709] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/43
+                    - generic [ref=e713]: Chapter 43
+                    - generic [ref=e714]: Dec 21, 2022
+                  - link "Chapter 42 Dec 14, 2022" [ref=e715] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/42
+                    - generic [ref=e719]: Chapter 42
+                    - generic [ref=e720]: Dec 14, 2022
+                  - link "Chapter 41 Dec 7, 2022" [ref=e721] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/41
+                    - generic [ref=e725]: Chapter 41
+                    - generic [ref=e726]: Dec 7, 2022
+                  - link "Chapter 40 Nov 30, 2022" [ref=e727] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/40
+                    - generic [ref=e731]: Chapter 40
+                    - generic [ref=e732]: Nov 30, 2022
+                  - link "Chapter 39 Nov 23, 2022" [ref=e733] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/39
+                    - generic [ref=e737]: Chapter 39
+                    - generic [ref=e738]: Nov 23, 2022
+                  - link "Chapter 38 Nov 16, 2022" [ref=e739] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/38
+                    - generic [ref=e743]: Chapter 38
+                    - generic [ref=e744]: Nov 16, 2022
+                  - link "Chapter 37 Nov 9, 2022" [ref=e745] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/37
+                    - generic [ref=e749]: Chapter 37
+                    - generic [ref=e750]: Nov 9, 2022
+                  - link "Chapter 36 Nov 2, 2022" [ref=e751] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/36
+                    - generic [ref=e755]: Chapter 36
+                    - generic [ref=e756]: Nov 2, 2022
+                  - link "Chapter 35 Oct 26, 2022" [ref=e757] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/35
+                    - generic [ref=e761]: Chapter 35
+                    - generic [ref=e762]: Oct 26, 2022
+                  - link "Chapter 34 Oct 19, 2022" [ref=e763] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/34
+                    - generic [ref=e767]: Chapter 34
+                    - generic [ref=e768]: Oct 19, 2022
+                  - link "Chapter 33 Oct 12, 2022" [ref=e769] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/33
+                    - generic [ref=e773]: Chapter 33
+                    - generic [ref=e774]: Oct 12, 2022
+                  - link "Chapter 32 Oct 5, 2022" [ref=e775] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/32
+                    - generic [ref=e779]: Chapter 32
+                    - generic [ref=e780]: Oct 5, 2022
+                  - link "Chapter 31 Sep 28, 2022" [ref=e781] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/31
+                    - generic [ref=e785]: Chapter 31
+                    - generic [ref=e786]: Sep 28, 2022
+                  - link "Chapter 30 Sep 21, 2022" [ref=e787] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/30
+                    - generic [ref=e791]: Chapter 30
+                    - generic [ref=e792]: Sep 21, 2022
+                  - link "Chapter 29 Sep 14, 2022" [ref=e793] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/29
+                    - generic [ref=e797]: Chapter 29
+                    - generic [ref=e798]: Sep 14, 2022
+                  - link "Chapter 28 Sep 7, 2022" [ref=e799] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/28
+                    - generic [ref=e803]: Chapter 28
+                    - generic [ref=e804]: Sep 7, 2022
+                  - link "Chapter 27 Aug 31, 2022" [ref=e805] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/27
+                    - generic [ref=e809]: Chapter 27
+                    - generic [ref=e810]: Aug 31, 2022
+                  - link "Chapter 26 Aug 24, 2022" [ref=e811] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/26
+                    - generic [ref=e815]: Chapter 26
+                    - generic [ref=e816]: Aug 24, 2022
+                  - link "Chapter 25 NOTICE Aug 17, 2022" [ref=e817] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/25
+                    - generic [ref=e819]:
+                      - generic [ref=e821]: Chapter 25
+                      - generic [ref=e822]: NOTICE
+                    - generic [ref=e823]: Aug 17, 2022
+                  - link "Chapter 24 Aug 10, 2022" [ref=e824] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/24
+                    - generic [ref=e828]: Chapter 24
+                    - generic [ref=e829]: Aug 10, 2022
+                  - link "Chapter 23 Aug 17, 2022" [ref=e830] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/23
+                    - generic [ref=e834]: Chapter 23
+                    - generic [ref=e835]: Aug 17, 2022
+                  - link "Chapter 22 Aug 17, 2022" [ref=e836] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/22
+                    - generic [ref=e840]: Chapter 22
+                    - generic [ref=e841]: Aug 17, 2022
+                  - link "Chapter 21 Jul 20, 2022" [ref=e842] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/21
+                    - generic [ref=e846]: Chapter 21
+                    - generic [ref=e847]: Jul 20, 2022
+                  - link "Chapter 20 Aug 17, 2022" [ref=e848] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/20
+                    - generic [ref=e852]: Chapter 20
+                    - generic [ref=e853]: Aug 17, 2022
+                  - link "Chapter 19 Aug 24, 2022" [ref=e854] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/19
+                    - generic [ref=e858]: Chapter 19
+                    - generic [ref=e859]: Aug 24, 2022
+                  - link "Chapter 18 Aug 17, 2022" [ref=e860] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/18
+                    - generic [ref=e864]: Chapter 18
+                    - generic [ref=e865]: Aug 17, 2022
+                  - link "Chapter 17 Aug 17, 2022" [ref=e866] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/17
+                    - generic [ref=e870]: Chapter 17
+                    - generic [ref=e871]: Aug 17, 2022
+                  - link "Chapter 16 Aug 17, 2022" [ref=e872] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/16
+                    - generic [ref=e876]: Chapter 16
+                    - generic [ref=e877]: Aug 17, 2022
+                  - link "Chapter 15 Aug 17, 2022" [ref=e878] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/15
+                    - generic [ref=e882]: Chapter 15
+                    - generic [ref=e883]: Aug 17, 2022
+                  - link "Chapter 14 Aug 17, 2022" [ref=e884] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/14
+                    - generic [ref=e888]: Chapter 14
+                    - generic [ref=e889]: Aug 17, 2022
+                  - link "Chapter 13 Aug 17, 2022" [ref=e890] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/13
+                    - generic [ref=e894]: Chapter 13
+                    - generic [ref=e895]: Aug 17, 2022
+                  - link "Chapter 12 Aug 17, 2022" [ref=e896] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/12
+                    - generic [ref=e900]: Chapter 12
+                    - generic [ref=e901]: Aug 17, 2022
+                  - link "Chapter 11 Jul 26, 2022" [ref=e902] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/11
+                    - generic [ref=e906]: Chapter 11
+                    - generic [ref=e907]: Jul 26, 2022
+                  - link "Chapter 10 Jul 26, 2022" [ref=e908] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/10
+                    - generic [ref=e912]: Chapter 10
+                    - generic [ref=e913]: Jul 26, 2022
+                  - link "Chapter 9 Aug 17, 2022" [ref=e914] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/9
+                    - generic [ref=e918]: Chapter 9
+                    - generic [ref=e919]: Aug 17, 2022
+                  - link "Chapter 8 Aug 17, 2022" [ref=e920] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/8
+                    - generic [ref=e924]: Chapter 8
+                    - generic [ref=e925]: Aug 17, 2022
+                  - link "Chapter 7 Jul 26, 2022" [ref=e926] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/7
+                    - generic [ref=e930]: Chapter 7
+                    - generic [ref=e931]: Jul 26, 2022
+                  - link "Chapter 6 Jul 26, 2022" [ref=e932] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/6
+                    - generic [ref=e936]: Chapter 6
+                    - generic [ref=e937]: Jul 26, 2022
+                  - link "Chapter 5 Jul 26, 2022" [ref=e938] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/5
+                    - generic [ref=e942]: Chapter 5
+                    - generic [ref=e943]: Jul 26, 2022
+                  - link "Chapter 4 Jul 26, 2022" [ref=e944] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/4
+                    - generic [ref=e948]: Chapter 4
+                    - generic [ref=e949]: Jul 26, 2022
+                  - link "Chapter 3 Jul 26, 2022" [ref=e950] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/3
+                    - generic [ref=e954]: Chapter 3
+                    - generic [ref=e955]: Jul 26, 2022
+                  - link "Chapter 2 Jul 26, 2022" [ref=e956] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/2
+                    - generic [ref=e960]: Chapter 2
+                    - generic [ref=e961]: Jul 26, 2022
+                  - link "Chapter 1 Jul 23, 2022" [ref=e962] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/1
+                    - generic [ref=e966]: Chapter 1
+                    - generic [ref=e967]: Jul 23, 2022
+                  - link "Chapter 0 Jul 21, 2022" [ref=e968] [cursor=pointer]:
+                    - /url: /comics/reaper-of-the-drifting-moon-89829cb7/chapter/0
+                    - generic [ref=e972]: Chapter 0
+                    - generic [ref=e973]: Jul 21, 2022
+          - generic [ref=e976]:
+            - generic [ref=e977]:
+              - generic [ref=e978]:
+                - heading "What did you think of this series?" [level=2] [ref=e979]
+                - paragraph [ref=e980]: 0 reactions
+              - generic [ref=e981]:
+                - button "👍 0 Upvote" [ref=e982] [cursor=pointer]:
+                  - generic [ref=e983]: 👍
+                  - generic [ref=e984]: "0"
+                  - generic [ref=e985]: Upvote
+                - button "😂 0 Funny" [ref=e986] [cursor=pointer]:
+                  - generic [ref=e987]: 😂
+                  - generic [ref=e988]: "0"
+                  - generic [ref=e989]: Funny
+                - button "❤️ 0 Love" [ref=e990] [cursor=pointer]:
+                  - generic [ref=e991]: ❤️
+                  - generic [ref=e992]: "0"
+                  - generic [ref=e993]: Love
+                - button "😮 0 Surprised" [ref=e994] [cursor=pointer]:
+                  - generic [ref=e995]: 😮
+                  - generic [ref=e996]: "0"
+                  - generic [ref=e997]: Surprised
+                - button "😠 0 Angry" [ref=e998] [cursor=pointer]:
+                  - generic [ref=e999]: 😠
+                  - generic [ref=e1000]: "0"
+                  - generic [ref=e1001]: Angry
+                - button "😢 0 Sad" [ref=e1002] [cursor=pointer]:
+                  - generic [ref=e1003]: 😢
+                  - generic [ref=e1004]: "0"
+                  - generic [ref=e1005]: Sad
+            - generic [ref=e1006]:
+              - generic [ref=e1007]:
+                - generic [ref=e1008]: 0 Comments
+                - generic [ref=e1009]:
+                  - button "best" [ref=e1010] [cursor=pointer]
+                  - button "newest" [ref=e1011] [cursor=pointer]
+                  - button "oldest" [ref=e1012] [cursor=pointer]
+              - generic [ref=e1014]:
+                - generic [ref=e1015]:
+                  - generic: Sign up to join the discussion...
+                - generic [ref=e1017]:
+                  - button "Bold" [disabled] [ref=e1018]:
+                    - img [ref=e1019]
+                  - button "Italic" [disabled] [ref=e1021]:
+                    - img [ref=e1022]
+                  - button "Strikethrough" [disabled] [ref=e1024]:
+                    - img [ref=e1025]
+                  - button "Spoiler" [disabled] [ref=e1028]:
+                    - img [ref=e1029]
+                  - link "Sign Up to Comment" [ref=e1032] [cursor=pointer]:
+                    - /url: /register?return=%2F
+                    - img [ref=e1033]
+                    - text: Sign Up to Comment
+          - generic [ref=e1037]:
+            - heading "Recommended Series" [level=2] [ref=e1038]
+            - generic [ref=e1039]:
+              - link "Nano Machine manhwa Nano Machine Chapter 316 9.5" [ref=e1040] [cursor=pointer]:
+                - /url: /comics/nano-machine
+                - generic [ref=e1041]:
+                  - img "Nano Machine" [ref=e1042]
+                  - generic [ref=e1044]: manhwa
+                - generic [ref=e1045]:
+                  - generic [ref=e1046]: Nano Machine
+                  - generic [ref=e1047]: Chapter 316
+                  - generic [ref=e1048]:
+                    - generic [ref=e1049]:
+                      - generic [ref=e1050]:
+                        - img [ref=e1051]
+                        - img [ref=e1053]
+                        - img [ref=e1055]
+                        - img [ref=e1057]
+                        - img [ref=e1059]
+                      - generic [ref=e1061]:
+                        - img [ref=e1062]
+                        - img [ref=e1064]
+                        - img [ref=e1066]
+                        - img [ref=e1068]
+                        - img [ref=e1070]
+                    - generic [ref=e1072]: "9.5"
+              - link "Star-Embracing Swordmaster manhwa Star-Embracing Swordmaster Chapter 125 9.8" [ref=e1073] [cursor=pointer]:
+                - /url: /comics/star-embracing-swordmaster
+                - generic [ref=e1074]:
+                  - img "Star-Embracing Swordmaster" [ref=e1075]
+                  - generic [ref=e1077]: manhwa
+                - generic [ref=e1078]:
+                  - generic [ref=e1079]: Star-Embracing Swordmaster
+                  - generic [ref=e1080]: Chapter 125
+                  - generic [ref=e1081]:
+                    - generic [ref=e1082]:
+                      - generic [ref=e1083]:
+                        - img [ref=e1084]
+                        - img [ref=e1086]
+                        - img [ref=e1088]
+                        - img [ref=e1090]
+                        - img [ref=e1092]
+                      - generic [ref=e1094]:
+                        - img [ref=e1095]
+                        - img [ref=e1097]
+                        - img [ref=e1099]
+                        - img [ref=e1101]
+                        - img [ref=e1103]
+                    - generic [ref=e1105]: "9.8"
+              - link "Infinite Mage manhwa Infinite Mage Chapter 172 9.3" [ref=e1106] [cursor=pointer]:
+                - /url: /comics/infinite-mage
+                - generic [ref=e1107]:
+                  - img "Infinite Mage" [ref=e1108]
+                  - generic [ref=e1110]: manhwa
+                - generic [ref=e1111]:
+                  - generic [ref=e1112]: Infinite Mage
+                  - generic [ref=e1113]: Chapter 172
+                  - generic [ref=e1114]:
+                    - generic [ref=e1115]:
+                      - generic [ref=e1116]:
+                        - img [ref=e1117]
+                        - img [ref=e1119]
+                        - img [ref=e1121]
+                        - img [ref=e1123]
+                        - img [ref=e1125]
+                      - generic [ref=e1127]:
+                        - img [ref=e1128]
+                        - img [ref=e1130]
+                        - img [ref=e1132]
+                        - img [ref=e1134]
+                        - img [ref=e1136]
+                    - generic [ref=e1138]: "9.3"
+              - link "Murim Login manhwa Murim Login Chapter 251 9.8" [ref=e1139] [cursor=pointer]:
+                - /url: /comics/murim-login
+                - generic [ref=e1140]:
+                  - img "Murim Login" [ref=e1141]
+                  - generic [ref=e1143]: manhwa
+                - generic [ref=e1144]:
+                  - generic [ref=e1145]: Murim Login
+                  - generic [ref=e1146]: Chapter 251
+                  - generic [ref=e1147]:
+                    - generic [ref=e1148]:
+                      - generic [ref=e1149]:
+                        - img [ref=e1150]
+                        - img [ref=e1152]
+                        - img [ref=e1154]
+                        - img [ref=e1156]
+                        - img [ref=e1158]
+                      - generic [ref=e1160]:
+                        - img [ref=e1161]
+                        - img [ref=e1163]
+                        - img [ref=e1165]
+                        - img [ref=e1167]
+                        - img [ref=e1169]
+                    - generic [ref=e1171]: "9.8"
+              - link "Return of the Mount Hua Sect manhwa Return of the Mount Hua Sect Chapter 172 9.8" [ref=e1172] [cursor=pointer]:
+                - /url: /comics/return-of-the-mount-hua-sect
+                - generic [ref=e1173]:
+                  - img "Return of the Mount Hua Sect" [ref=e1174]
+                  - generic [ref=e1176]: manhwa
+                - generic [ref=e1177]:
+                  - generic [ref=e1178]: Return of the Mount Hua Sect
+                  - generic [ref=e1179]: Chapter 172
+                  - generic [ref=e1180]:
+                    - generic [ref=e1181]:
+                      - generic [ref=e1182]:
+                        - img [ref=e1183]
+                        - img [ref=e1185]
+                        - img [ref=e1187]
+                        - img [ref=e1189]
+                        - img [ref=e1191]
+                      - generic [ref=e1193]:
+                        - img [ref=e1194]
+                        - img [ref=e1196]
+                        - img [ref=e1198]
+                        - img [ref=e1200]
+                        - img [ref=e1202]
+                    - generic [ref=e1204]: "9.8"
+    - contentinfo [ref=e1205]:
+      - generic [ref=e1207]:
+        - generic [ref=e1209]:
+          - link "Go to home page" [ref=e1210] [cursor=pointer]:
+            - /url: /
+            - img "Asura Scans" [ref=e1211]
+            - generic [ref=e1212]: Asura Scans
+          - generic [ref=e1213]:
+            - link "Privacy Policy" [ref=e1214] [cursor=pointer]:
+              - /url: /privacy-policy
+            - link "Terms of Service" [ref=e1215] [cursor=pointer]:
+              - /url: /terms-of-service
+            - link "DMCA" [ref=e1216] [cursor=pointer]:
+              - /url: /dmca
+            - link "Status" [ref=e1217] [cursor=pointer]:
+              - /url: https://status.asurascans.com
+            - button "Report Issue" [ref=e1218] [cursor=pointer]
+          - link "Join our Discord" [ref=e1219] [cursor=pointer]:
+            - /url: /discord
+            - img [ref=e1220]
+            - generic [ref=e1222]: Join Discord
+        - generic [ref=e1224]: © 2026 Asura Scans. All rights reserved.
+        - link "Toraka Powered by Toraka" [ref=e1226] [cursor=pointer]:
+          - /url: https://toraka.com
+          - generic [ref=e1230]:
+            - img "Toraka" [ref=e1231]
+            - img [ref=e1233]
+          - generic [ref=e1234]:
+            - generic [ref=e1235]: Powered by
+            - generic [ref=e1236]: Toraka
+  - button "Return to top":
+    - img

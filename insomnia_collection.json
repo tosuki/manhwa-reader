@@ -1,0 +1,136 @@
+{
+	"_type": "export",
+	"__export_format": 4,
+	"__export_date": "2026-06-14T00:00:00.000Z",
+	"__export_source": "insomnia.desktop.app:v2023.5.8",
+	"resources": [
+		{
+			"_id": "wrk_asura_downloader",
+			"parentId": null,
+			"modified": 1686787200000,
+			"created": 1686787200000,
+			"name": "Asura Downloader API v2.2",
+			"description": "Orchestrated Crawler API with Dynamic Chaining",
+			"scope": "collection",
+			"_type": "workspace"
+		},
+		{
+			"_id": "env_base",
+			"parentId": "wrk_asura_downloader",
+			"modified": 1686787200000,
+			"created": 1686787200000,
+			"name": "Base Environment",
+			"data": {
+				"base_url": "http://localhost:3000"
+			},
+			"dataPropertyOrder": {
+				"&": [
+					"base_url"
+				]
+			},
+			"color": null,
+			"isPrivate": false,
+			"metaSortKey": 1686787200000,
+			"_type": "environment"
+		},
+		{
+			"_id": "fld_search",
+			"parentId": "wrk_asura_downloader",
+			"name": "1. Global Search",
+			"metaSortKey": -100,
+			"_type": "request_group"
+		},
+		{
+			"_id": "req_global_search",
+			"parentId": "fld_search",
+			"url": "{{ _.base_url }}/api/search",
+			"name": "Start Global Search",
+			"method": "POST",
+			"body": {
+				"mimeType": "application/json",
+				"text": "{\n  \"query\": \"Reaper\"\n}"
+			},
+			"headers": [{ "name": "Content-Type", "value": "application/json" }],
+			"_type": "request"
+		},
+		{
+			"_id": "req_get_search_result",
+			"parentId": "fld_search",
+			"url": "{{ _.base_url }}/api/search/{% response 'body', 'req_global_search', '$.id', 'never' %}",
+			"name": "Get Search Result",
+			"method": "GET",
+			"_type": "request"
+		},
+		{
+			"_id": "fld_details",
+			"parentId": "wrk_asura_downloader",
+			"name": "2. Manga Details",
+			"metaSortKey": -90,
+			"_type": "request_group"
+		},
+		{
+			"_id": "req_get_details",
+			"parentId": "fld_details",
+			"url": "{{ _.base_url }}/api/details",
+			"name": "Get Manga Info",
+			"method": "POST",
+			"body": {
+				"mimeType": "application/json",
+				"text": "{\n  \"source\": \"asurascans\",\n  \"slug\": \"{% response 'body', 'req_get_search_result', '$.results.asurascans.data[0].slug', 'never' %}\"\n}"
+			},
+			"headers": [{ "name": "Content-Type", "value": "application/json" }],
+			"_type": "request"
+		},
+		{
+			"_id": "req_poll_details",
+			"parentId": "fld_details",
+			"url": "{{ _.base_url }}/api/tasks/{% response 'body', 'req_get_details', '$.id', 'never' %}",
+			"name": "Poll Details Result",
+			"method": "GET",
+			"_type": "request"
+		},
+		{
+			"_id": "fld_chapters",
+			"parentId": "wrk_asura_downloader",
+			"name": "3. Chapters & Images",
+			"metaSortKey": -80,
+			"_type": "request_group"
+		},
+		{
+			"_id": "req_get_chapter",
+			"parentId": "fld_chapters",
+			"url": "{{ _.base_url }}/api/chapters",
+			"name": "Get Chapter Images",
+			"method": "POST",
+			"body": {
+				"mimeType": "application/json",
+				"text": "{\n  \"source\": \"asurascans\",\n  \"mangaSlug\": \"{% response 'body', 'req_get_search_result', '$.results.asurascans.data[0].slug', 'never' %}\",\n  \"chapter\": \"135\"\n}"
+			},
+			"headers": [{ "name": "Content-Type", "value": "application/json" }],
+			"_type": "request"
+		},
+		{
+			"_id": "req_poll_chapter",
+			"parentId": "fld_chapters",
+			"url": "{{ _.base_url }}/api/tasks/{% response 'body', 'req_get_chapter', '$.id', 'never' %}",
+			"name": "Poll Chapter Result",
+			"method": "GET",
+			"_type": "request"
+		},
+		{
+			"_id": "fld_admin",
+			"parentId": "wrk_asura_downloader",
+			"name": "Admin",
+			"metaSortKey": -50,
+			"_type": "request_group"
+		},
+		{
+			"_id": "req_admin_tasks",
+			"parentId": "fld_admin",
+			"url": "{{ _.base_url }}/admin/tasks",
+			"name": "List All Raw Tasks",
+			"method": "GET",
+			"_type": "request"
+		}
+	]
+}

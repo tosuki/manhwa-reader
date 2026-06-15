@@ -1,0 +1,90 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - link "Asura Scans Home" [ref=e7] [cursor=pointer]:
+            - /url: /
+            - img "Asura Scans" [ref=e8]
+          - navigation [ref=e9]:
+            - link "Home" [ref=e10] [cursor=pointer]:
+              - /url: /
+              - generic [ref=e11]: Home
+            - link "Bookmarks" [ref=e12] [cursor=pointer]:
+              - /url: /bookmarks
+              - generic [ref=e13]: Bookmarks
+            - link "Browse" [ref=e14] [cursor=pointer]:
+              - /url: /browse
+              - generic [ref=e15]: Browse
+            - button "Resources" [ref=e17] [cursor=pointer]:
+              - text: Resources
+              - img [ref=e18]
+        - generic [ref=e24]:
+          - img [ref=e25]
+          - textbox [ref=e27]:
+            - /placeholder: Search...
+    - main [ref=e34]:
+      - generic [ref=e38]:
+        - generic [ref=e40]:
+          - generic [ref=e41]:
+            - heading "Browse Series" [level=1] [ref=e42]
+            - generic [ref=e43]: "1"
+          - generic [ref=e45]:
+            - img [ref=e46]
+            - textbox [ref=e48]:
+              - /placeholder: Search series...
+              - text: Reaper
+            - button [ref=e49]:
+              - img [ref=e50]
+          - button "Filters" [ref=e54] [cursor=pointer]:
+            - generic [ref=e55]: Filters
+            - img [ref=e56]
+        - generic [ref=e60]:
+          - link "Reaper of the Drifting Moon 9.6" [ref=e61] [cursor=pointer]:
+            - /url: /comics/reaper-of-the-drifting-moon-89829cb7
+            - img "Reaper of the Drifting Moon" [ref=e62]
+            - generic [ref=e63]:
+              - img [ref=e64]
+              - generic [ref=e66]: "9.6"
+          - generic [ref=e67]:
+            - link "Reaper of the Drifting Moon" [ref=e68] [cursor=pointer]:
+              - /url: /comics/reaper-of-the-drifting-moon-89829cb7
+              - heading "Reaper of the Drifting Moon" [level=3] [ref=e69]
+            - generic [ref=e70]:
+              - generic [ref=e71]: 136 Chapters
+              - generic [ref=e72]: hiatus
+            - button "Bookmark" [ref=e74] [cursor=pointer]:
+              - img [ref=e75]
+              - generic [ref=e77]: Bookmark
+    - contentinfo [ref=e78]:
+      - generic [ref=e80]:
+        - generic [ref=e82]:
+          - link "Go to home page" [ref=e83] [cursor=pointer]:
+            - /url: /
+            - img "Asura Scans" [ref=e84]
+            - generic [ref=e85]: Asura Scans
+          - generic [ref=e86]:
+            - link "Privacy Policy" [ref=e87] [cursor=pointer]:
+              - /url: /privacy-policy
+            - link "Terms of Service" [ref=e88] [cursor=pointer]:
+              - /url: /terms-of-service
+            - link "DMCA" [ref=e89] [cursor=pointer]:
+              - /url: /dmca
+            - link "Status" [ref=e90] [cursor=pointer]:
+              - /url: https://status.asurascans.com
+            - button "Report Issue" [ref=e91] [cursor=pointer]
+          - link "Join our Discord" [ref=e92] [cursor=pointer]:
+            - /url: /discord
+            - img [ref=e93]
+            - generic [ref=e95]: Join Discord
+        - generic [ref=e97]: © 2026 Asura Scans. All rights reserved.
+        - link "Toraka Powered by Toraka" [ref=e99] [cursor=pointer]:
+          - /url: https://toraka.com
+          - generic [ref=e103]:
+            - img "Toraka" [ref=e104]
+            - img [ref=e106]
+          - generic [ref=e107]:
+            - generic [ref=e108]: Powered by
+            - generic [ref=e109]: Toraka
+  - button "Return to top":
+    - img
