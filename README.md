@@ -46,6 +46,21 @@ Get all image URLs for a specific chapter.
 Check result for Details or Chapter tasks.
 - **GET** `/api/tasks/:id`
 
+## 🖥️ Web Interface
+
+The project includes a centralized React-based frontend for a personal reading experience.
+
+### Features
+- **Global Search**: Search across all sources from a single bar.
+- **Manga Hub**: View metadata, synopsis, and full chapter lists.
+- **Modern Reader**: Distraction-free, scroll-based reading mode.
+- **Responsive**: Fully optimized for mobile and desktop.
+
+### How to Run
+1.  **Start the API**: `npm run dev`
+2.  **Start the Frontend**: `npm run web:dev`
+3.  Access at `http://localhost:5173`
+
 ## 🧪 Testing
 
 An Insomnia collection is provided in the root: `insomnia_collection.json`. 
